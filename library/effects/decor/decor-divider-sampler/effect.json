@@ -1,0 +1,12 @@
+{
+ "slug": "decor-divider-sampler",
+ "cat": "decor",
+ "name": "Shape Divider Sampler",
+ "zh": "区块分隔形状（五种对照）",
+ "tech": "css",
+ "tag": "Five shape dividers side by side — wave, slant, curve, zigzag, torn paper — to pick the edge that fits the brand.",
+ "bleed": true,
+ "css": ".fx-dvs{width:100%}\n.fx-dvs{display:grid;gap:0;background:var(--surface)}\n.fx-dvs .r{position:relative;background:var(--primary);color:var(--on-primary);padding:1.6em 1.25em 3.6em}\n.fx-dvs .r:nth-child(even){background:color-mix(in srgb,var(--accent) 80%,var(--primary))}\n.fx-dvs .r span{font-weight:700;letter-spacing:.04em}\n.fx-dvs svg{position:absolute;left:0;bottom:-1px;width:100%;height:clamp(28px,5vw,56px)}\n.fx-dvs svg path{fill:var(--surface)}\n.fx-dvs .r+.r{margin-top:0}",
+ "html": "<div class=\"fx fx-dvs\"><div class=\"r\"><span>波浪 Wave</span><svg viewBox=\"0 0 1200 80\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path d=\"M0 40 Q150 0 300 40 T600 40 T900 40 T1200 40 V80 H0Z\"/></svg></div><div class=\"r\"><span>斜切 Slant</span><svg viewBox=\"0 0 1200 80\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path d=\"M0 80 L1200 0 V80Z\"/></svg></div><div class=\"r\"><span>曲线 Curve</span><svg viewBox=\"0 0 1200 80\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path d=\"M0 80 Q600 -40 1200 80Z\"/></svg></div><div class=\"r\"><span>锯齿 Zigzag</span><svg viewBox=\"0 0 1200 80\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path d=\"M0 80 L0 0 L40 40 L80 0 L120 40 L160 0 L200 40 L240 0 L280 40 L320 0 L360 40 L400 0 L440 40 L480 0 L520 40 L560 0 L600 40 L640 0 L680 40 L720 0 L760 40 L800 0 L840 40 L880 0 L920 40 L960 0 L1000 40 L1040 0 L1080 40 L1120 0 L1160 40 L1200 0 L1200 80Z\"/></svg></div><div class=\"r\"><span>撕纸 Torn paper</span><svg viewBox=\"0 0 1200 80\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path d=\"M0 50 L40 38 L80 56 L120 30 L170 52 L210 34 L260 58 L300 40 L350 60 L390 32 L440 54 L480 36 L530 58 L570 30 L620 52 L660 40 L710 60 L750 34 L800 56 L840 38 L890 58 L930 30 L980 52 L1020 36 L1070 58 L1110 40 L1160 56 L1200 42 V80 H0Z\"/></svg></div></div>",
+ "js": ""
+}

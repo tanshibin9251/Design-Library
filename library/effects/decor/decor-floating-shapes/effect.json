@@ -1,0 +1,12 @@
+{
+ "slug": "decor-floating-shapes",
+ "cat": "decor",
+ "name": "Floating Shapes Background",
+ "zh": "动画背景（漂浮形状）",
+ "tech": "css",
+ "tag": "Simple geometric shapes — dots, rings, triangles, squiggles — drift slowly behind the content. Lighter than particles, no canvas.",
+ "bleed": true,
+ "css": ".fx-fls{width:100%}\n.fx-fls{position:relative;overflow:hidden;min-height:480px;display:grid;place-items:center;text-align:center;padding:4em 1.25em;background:color-mix(in srgb,var(--primary) 6%,var(--surface))}\n.fx-fls .in{position:relative;z-index:2;display:grid;gap:.9em;justify-items:center;max-width:36em}.fx-fls h2{font-size:clamp(1.8em,4.4vw,2.9em)}.fx-fls p{opacity:.78}.fx-fls .btn{display:inline-flex;align-items:center;min-height:44px;padding:.7em 1.4em;border-radius:999px;background:var(--primary);color:var(--on-primary);text-decoration:none;font-weight:600}\n.fx-fls .sh{position:absolute;left:var(--x);top:var(--y);width:calc(38px*var(--s));height:calc(38px*var(--s));opacity:.55;animation:fxfls calc(14s/var(--speed)) ease-in-out infinite alternate;animation-delay:var(--d)}\n.fx-fls .o{border-radius:50%;background:var(--accent)}\n.fx-fls .r{border-radius:50%;border:5px solid var(--primary)}\n.fx-fls .t{width:0;height:0;border-left:calc(20px*var(--s)) solid transparent;border-right:calc(20px*var(--s)) solid transparent;border-bottom:calc(34px*var(--s)) solid var(--secondary)}\n.fx-fls .q{height:calc(16px*var(--s));background:radial-gradient(circle at 10px 100%,transparent 8px,var(--accent) 8px 12px,transparent 12px) 0 0/20px 100% repeat-x}\n@keyframes fxfls{to{transform:translate(18px,-26px) rotate(40deg)}}\n@media(prefers-reduced-motion:reduce){.fx-fls .sh{animation:none}}",
+ "html": "<section class=\"fx fx-fls\"><i class=\"sh o\" style=\"--x:8%;--y:18%;--d:0s;--s:1\"></i><i class=\"sh r\" style=\"--x:84%;--y:14%;--d:-3s;--s:1.2\"></i><i class=\"sh t\" style=\"--x:72%;--y:70%;--d:-6s;--s:0.9\"></i><i class=\"sh q\" style=\"--x:18%;--y:74%;--d:-9s;--s:1.1\"></i><i class=\"sh o\" style=\"--x:50%;--y:8%;--d:-4s;--s:0.6\"></i><i class=\"sh r\" style=\"--x:30%;--y:44%;--d:-12s;--s:0.7\"></i><i class=\"sh t\" style=\"--x:90%;--y:48%;--d:-2s;--s:0.8\"></i><i class=\"sh q\" style=\"--x:62%;--y:88%;--d:-7s;--s:0.9\"></i><div class=\"in\"><h2>Quiet motion in the background</h2><p>A handful of shapes drifting slowly. Use it for a hero, a 404 page or an empty state.</p><a class=\"btn\" href=\"#\">Back to home</a></div></section>",
+ "js": ""
+}

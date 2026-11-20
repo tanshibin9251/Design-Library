@@ -1,0 +1,15 @@
+{
+  "new": [],
+  "modified": [
+    "api/website/templates/food/cafe-bakery/cafe-bakery-elementor-kit.zip",
+    "api/website/templates/food/cafe-bakery/cafe-bakery-html-site.zip",
+    "api/website/templates/food/cafe-bakery/cafe-bakery-php-site.zip",
+    "api/website/templates/food/cafe-bakery/cafe-bakery.json",
+    "api/website/templates/food/cafe-bakery/cafe-bakery.site.json",
+    "data/manifest.json",
+    "previews/website/templates/food/cafe-bakery.jpg"
+  ],
+  "deleted": [
+    ".gitignore"
+  ]
+}

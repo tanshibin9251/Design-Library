@@ -1,0 +1,12 @@
+{
+ "slug": "decor-gradient-trio",
+ "cat": "decor",
+ "name": "Gradient Backgrounds",
+ "zh": "渐层背景（线性 / 放射 / 网格）",
+ "tech": "css",
+ "tag": "Three gradient recipes side by side: linear, radial glow and mesh gradient, all from the theme colours.",
+ "bleed": true,
+ "css": ".fx-grd{width:100%}\n.fx-grd{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1em;padding:2em 1.25em;background:var(--surface)}\n.fx-grd .t{position:relative;min-height:240px;border-radius:var(--radius);padding:1.4em;display:flex;flex-direction:column;justify-content:flex-end;gap:.3em;color:var(--on-primary);overflow:hidden}\n.fx-grd .t b{font-family:var(--font-heading);font-size:1.4em}.fx-grd .t span{opacity:.85;font-size:.92em}\n.fx-grd .lin{background:linear-gradient(135deg,var(--primary),var(--accent))}\n.fx-grd .rad{background:radial-gradient(circle at 70% 25%,color-mix(in srgb,var(--accent) 80%,#fff) 0,transparent 45%),var(--primary)}\n.fx-grd .msh{color:var(--text);background:radial-gradient(at 15% 20%,color-mix(in srgb,var(--accent) 55%,transparent) 0,transparent 50%),radial-gradient(at 85% 10%,color-mix(in srgb,var(--primary) 45%,transparent) 0,transparent 50%),radial-gradient(at 70% 90%,color-mix(in srgb,var(--secondary) 45%,transparent) 0,transparent 55%),var(--surface);background-size:140% 140%;animation:fxgrd calc(16s/var(--speed)) ease-in-out infinite alternate}\n@keyframes fxgrd{to{background-position:100% 100%}}\n@media(prefers-reduced-motion:reduce){.fx-grd .msh{animation:none}}",
+ "html": "<div class=\"fx fx-grd\"><div class=\"t lin\"><b>Linear</b><span>线性渐层：CTA、按钮条、卡片顶部</span></div><div class=\"t rad\"><b>Radial glow</b><span>放射光晕：深色 hero、焦点背后</span></div><div class=\"t msh\"><b>Mesh</b><span>网格渐层：浅色 hero、大区块，可以慢慢流动</span></div></div>",
+ "js": ""
+}

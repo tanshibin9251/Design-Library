@@ -387,6 +387,25 @@
    "planned": []
   },
   {
+   "group": "Layout & Sections",
+   "id": "decor",
+   "name": "Page Decoration",
+   "zh": "网页点缀",
+   "desc": "Fluid and wave backgrounds, gradients, colour rhythm, shape dividers, custom illustrations and icons, animated scenes, slideshow and animated backgrounds.",
+   "planned": [
+    "photo-overlay",
+    "texture-grain",
+    "glassmorphism",
+    "glow",
+    "corner-ornaments",
+    "sticker-badges",
+    "hand-drawn-marks",
+    "parallax",
+    "video-bg",
+    "mascot"
+   ]
+  },
+  {
    "group": "Content",
    "id": "headings",
    "name": "Headings",

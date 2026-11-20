@@ -1,0 +1,37 @@
+<!-- Fluid Blob Background — paste where you want it -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:300,400,500,600,700|Mulish:300,400,500,600,700|Noto+Sans+SC:300,400,500,600,700&display=swap">
+<style>
+:root{
+  --primary: #1f2a44;
+  --secondary: #4b5675;
+  --text: #1f2328;
+  --accent: #e8590c;
+  --surface: #faf8f5;
+  --border: #e6e0d6;
+  --on-primary: #ffffff;
+  --on-accent: #ffffff;
+  --font-heading: 'Lora', 'Noto Serif SC', serif;
+  --font-body: 'Mulish', 'Noto Sans SC', sans-serif;
+  --radius: 12px;
+  --scale: 1;   /* text size multiplier */
+  --speed: 1;   /* animation speed multiplier */
+}
+
+.fx{font-family:var(--font-body);font-size:calc(16px*var(--scale,1));color:var(--text);line-height:1.55}
+.fx,.fx *,.fx *::before,.fx *::after{box-sizing:border-box}
+.fx{max-width:100%}
+@media (pointer:coarse){.fx :not(.dots)>button,.fx select,.fx summary,.fx [role=button],.fx input:not([type=checkbox]):not([type=radio]):not([type=range]){min-height:44px}.fx :not(.dots)>button{min-width:44px}.fx nav a,.fx footer a,.fx header a,.fx li>a{display:inline-flex;align-items:center;min-height:44px}.fx .dots button{min-width:28px;min-height:28px}}
+.fx h1,.fx h2,.fx h3{font-family:var(--font-heading);margin:0;font-weight:600;letter-spacing:-.01em;line-height:1.12}
+.fx p{margin:0}
+.fx-flu{width:100%}
+.fx-flu{position:relative;overflow:hidden;min-height:520px;display:grid;place-items:center;padding:4em 1.25em;text-align:center;background:var(--surface)}
+.fx-flu .in{position:relative;z-index:2;display:grid;gap:.9em;justify-items:center;max-width:36em}.fx-flu h2{font-size:clamp(1.8em,4.4vw,2.9em)}.fx-flu p{opacity:.78}.fx-flu .btn{display:inline-flex;align-items:center;min-height:44px;padding:.7em 1.4em;border-radius:999px;background:var(--primary);color:var(--on-primary);text-decoration:none;font-weight:600}
+.fx-flu .bl{position:absolute;pointer-events:none;animation:fxflu calc(26s/var(--speed)) ease-in-out infinite alternate}
+.fx-flu .b1{width:min(62vw,560px);right:-14%;top:-24%}.fx-flu .b2{width:min(52vw,460px);left:-14%;bottom:-26%;animation-delay:-8s}
+.fx-flu .b3{width:min(14vw,110px);right:5%;bottom:6%;opacity:.6;animation-duration:calc(18s/var(--speed))}
+.fx-flu .st0{stop-color:var(--primary)}.fx-flu .st1{stop-color:var(--accent)}
+@keyframes fxflu{to{transform:rotate(18deg) scale(1.06)}}
+@media(prefers-reduced-motion:reduce){.fx-flu .bl{animation:none}}
+</style>
+
+<section class="fx fx-flu"><svg class="bl b1" viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="fxflu-g" x1="0" y1="0" x2="1" y2="1"><stop class="st0" offset="0"/><stop class="st1" offset="1"/></linearGradient></defs><path fill="url(#fxflu-g)" opacity=".85" d="M44 -8C70 -22 120 -10 150 18C182 48 206 92 186 128C166 166 118 158 86 176C52 196 10 182 2 146C-6 110 22 92 20 60C18 30 18 6 44 -8Z"/></svg><svg class="bl b2" viewBox="0 0 200 200" aria-hidden="true"><path fill="url(#fxflu-g)" opacity=".55" d="M60 12C96 -2 150 14 170 50C190 86 168 122 176 156C184 190 140 206 104 192C70 178 40 196 16 168C-8 140 12 104 10 74C8 44 24 26 60 12Z"/></svg><svg class="bl b3" viewBox="0 0 200 200" aria-hidden="true"><path fill="url(#fxflu-g)" d="M100 6C150 6 194 44 194 98C194 150 152 194 100 194C48 194 6 156 6 102C6 50 50 6 100 6Z"/></svg><div class="in"><h2>Organic shapes, calm motion</h2><p>Fluid blobs give a hero or CTA warmth without a photo. Keep them in the corners so the text stays clear.</p><a class="btn" href="#">See how it works</a></div></section>

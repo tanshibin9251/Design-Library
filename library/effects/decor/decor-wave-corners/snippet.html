@@ -1,0 +1,38 @@
+<!-- Wave Corner Background — paste where you want it -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:300,400,500,600,700|Mulish:300,400,500,600,700|Noto+Sans+SC:300,400,500,600,700&display=swap">
+<style>
+:root{
+  --primary: #1f2a44;
+  --secondary: #4b5675;
+  --text: #1f2328;
+  --accent: #e8590c;
+  --surface: #faf8f5;
+  --border: #e6e0d6;
+  --on-primary: #ffffff;
+  --on-accent: #ffffff;
+  --font-heading: 'Lora', 'Noto Serif SC', serif;
+  --font-body: 'Mulish', 'Noto Sans SC', sans-serif;
+  --radius: 12px;
+  --scale: 1;   /* text size multiplier */
+  --speed: 1;   /* animation speed multiplier */
+}
+
+.fx{font-family:var(--font-body);font-size:calc(16px*var(--scale,1));color:var(--text);line-height:1.55}
+.fx,.fx *,.fx *::before,.fx *::after{box-sizing:border-box}
+.fx{max-width:100%}
+@media (pointer:coarse){.fx :not(.dots)>button,.fx select,.fx summary,.fx [role=button],.fx input:not([type=checkbox]):not([type=radio]):not([type=range]){min-height:44px}.fx :not(.dots)>button{min-width:44px}.fx nav a,.fx footer a,.fx header a,.fx li>a{display:inline-flex;align-items:center;min-height:44px}.fx .dots button{min-width:28px;min-height:28px}}
+.fx h1,.fx h2,.fx h3{font-family:var(--font-heading);margin:0;font-weight:600;letter-spacing:-.01em;line-height:1.12}
+.fx p{margin:0}
+.fx-wvc{width:100%}
+.fx-wvc{position:relative;overflow:hidden;min-height:480px;display:grid;place-items:center;padding:4em 1.25em;background:var(--surface);text-align:center}
+.fx-wvc .in{position:relative;z-index:2;display:grid;gap:.9em;justify-items:center;max-width:36em}.fx-wvc h2{font-size:clamp(1.8em,4.4vw,2.9em)}.fx-wvc p{opacity:.78}.fx-wvc .btn{display:inline-flex;align-items:center;min-height:44px;padding:.7em 1.4em;border-radius:999px;background:var(--primary);color:var(--on-primary);text-decoration:none;font-weight:600}
+.fx-wvc .wv{position:absolute;width:min(60vw,560px);height:auto;pointer-events:none;opacity:.75}
+.fx-wvc .tr{right:0;top:0}.fx-wvc .bl{left:0;bottom:0;transform:rotate(180deg)}
+.fx-wvc .l1{fill:color-mix(in srgb,var(--accent) 22%,var(--surface))}.fx-wvc .l2{fill:var(--accent);opacity:.5}.fx-wvc .l3{fill:var(--primary);opacity:.85}
+.fx-wvc .sp{fill:none;stroke:var(--primary);stroke-width:5;stroke-linecap:round;opacity:.45}.fx-wvc .sp.s2{stroke:var(--accent);stroke-width:3}
+.fx-wvc .wv{animation:fxwvc calc(12s/var(--speed)) ease-in-out infinite alternate}.fx-wvc .bl{animation-name:fxwvc2}
+@keyframes fxwvc{to{transform:translate(8px,-6px)}}@keyframes fxwvc2{to{transform:rotate(180deg) translate(8px,-6px)}}
+@media(prefers-reduced-motion:reduce){.fx-wvc .wv{animation:none}}
+</style>
+
+<section class="fx fx-wvc"><svg class="wv tr" viewBox="0 0 640 440" aria-hidden="true"><path class="l1" d="M640 0H150C222 72 248 148 340 192C430 232 470 330 640 404Z"/><path class="sp" d="M190 -10C252 120 330 226 640 330"/><path class="sp s2" d="M212 -6C274 124 352 234 640 352"/><path class="sp" d="M230 0C292 128 370 244 640 372"/><path class="l2" d="M640 0H290C330 60 360 110 430 140C500 170 540 250 640 290Z"/><path class="l3" d="M640 0H430C450 40 490 80 540 96C580 110 610 150 640 170Z"/></svg><svg class="wv bl" viewBox="0 0 640 440" aria-hidden="true"><path class="l1" d="M640 0H150C222 72 248 148 340 192C430 232 470 330 640 404Z"/><path class="sp" d="M190 -10C252 120 330 226 640 330"/><path class="sp s2" d="M212 -6C274 124 352 234 640 352"/><path class="sp" d="M230 0C292 128 370 244 640 372"/><path class="l2" d="M640 0H290C330 60 360 110 430 140C500 170 540 250 640 290Z"/><path class="l3" d="M640 0H430C450 40 490 80 540 96C580 110 610 150 640 170Z"/></svg><div class="in"><h2>Waves frame the corners</h2><p>Two corners, a few parallel stripes and the rest of the page stays quiet. Change the colours per page or category.</p><a class="btn" href="#">Read the guide</a></div></section>

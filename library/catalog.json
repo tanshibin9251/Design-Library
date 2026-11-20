@@ -3,7 +3,7 @@
  "generated_by": "build/catalog.py",
  "counts": {
   "template": 82,
-  "effect": 122,
+  "effect": 133,
   "transition": 22,
   "graphic": 5,
   "asset": 74,
@@ -12,12 +12,12 @@
   "palette": 100
  },
  "by_track": {
-  "web": 226,
-  "elementor": 255,
+  "web": 237,
+  "elementor": 266,
   "graphic": 79
  },
  "by_domain": {
-  "website": 255,
+  "website": 266,
   "graphic": 79
  },
  "taxonomy": {
@@ -407,6 +407,25 @@
     "zh": "分隔线",
     "desc": "Waves, slants, curves between sections.",
     "planned": []
+   },
+   {
+    "group": "Layout & Sections",
+    "id": "decor",
+    "name": "Page Decoration",
+    "zh": "网页点缀",
+    "desc": "Fluid and wave backgrounds, gradients, colour rhythm, shape dividers, custom illustrations and icons, animated scenes, slideshow and animated backgrounds.",
+    "planned": [
+     "photo-overlay",
+     "texture-grain",
+     "glassmorphism",
+     "glow",
+     "corner-ornaments",
+     "sticker-badges",
+     "hand-drawn-marks",
+     "parallax",
+     "video-bg",
+     "mascot"
+    ]
    },
    {
     "group": "Content",
@@ -18907,6 +18926,413 @@
     "snippet": "/api/website/effects/content/buttons/button-pointer-fill.html"
    },
    "preview": "/#/effect/button-pointer-fill",
+   "usage": {
+    "web": "æŠŠ snippet.html æ•´æ®µè´´è¿›é¡µé¢ï¼›é¢œè‰²/å­—ä½“/åœ†è§’/å­—å·/é€Ÿåº¦éƒ½æ¥è‡ªé¡¶éƒ¨ :root å˜é‡ã€‚",
+    "elementor": "è´´è¿› HTML widget æˆ– WPCodeï¼›å˜é‡æ”¾è¿› Site Settings â€º Custom CSS å¯å…¨ç«™å…±ç”¨ã€‚"
+   },
+   "domain": "website"
+  },
+  {
+   "id": "effect:decor-wave-corners",
+   "kind": "effect",
+   "slug": "decor-wave-corners",
+   "name": "Wave Corner Background",
+   "name_zh": "波浪背景",
+   "tracks": [
+    "web",
+    "elementor"
+   ],
+   "summary": "Layered waves with fine parallel stripes in the top-right and bottom-left corners of a section or card.",
+   "tags": [
+    "decor",
+    "css"
+   ],
+   "category": "decor",
+   "category_name": "Page Decoration",
+   "tech": "css",
+   "needs": [
+    "çº¯ CSS"
+   ],
+   "license": "è‡ªå†™ï¼Œæ— ç¬¬ä¸‰æ–¹ä»£ç ï¼Œå¯ç”¨äºŽä»»ä½•å®¢æˆ·ç«™",
+   "files": {
+    "doc": "library/effects/decor/decor-wave-corners/EFFECT.md",
+    "snippet": "library/effects/decor/decor-wave-corners/snippet.html",
+    "json": "library/effects/decor/decor-wave-corners/effect.json"
+   },
+   "api": {
+    "snippet": "/api/website/effects/layout-sections/decor/decor-wave-corners.html"
+   },
+   "preview": "/#/effect/decor-wave-corners",
+   "usage": {
+    "web": "æŠŠ snippet.html æ•´æ®µè´´è¿›é¡µé¢ï¼›é¢œè‰²/å­—ä½“/åœ†è§’/å­—å·/é€Ÿåº¦éƒ½æ¥è‡ªé¡¶éƒ¨ :root å˜é‡ã€‚",
+    "elementor": "è´´è¿› HTML widget æˆ– WPCodeï¼›å˜é‡æ”¾è¿› Site Settings â€º Custom CSS å¯å…¨ç«™å…±ç”¨ã€‚"
+   },
+   "domain": "website"
+  },
+  {
+   "id": "effect:decor-fluid-blobs",
+   "kind": "effect",
+   "slug": "decor-fluid-blobs",
+   "name": "Fluid Blob Background",
+   "name_zh": "流体背景",
+   "tracks": [
+    "web",
+    "elementor"
+   ],
+   "summary": "Soft organic blobs in two corners, slowly turning behind the content.",
+   "tags": [
+    "decor",
+    "css"
+   ],
+   "category": "decor",
+   "category_name": "Page Decoration",
+   "tech": "css",
+   "needs": [
+    "çº¯ CSS"
+   ],
+   "license": "è‡ªå†™ï¼Œæ— ç¬¬ä¸‰æ–¹ä»£ç ï¼Œå¯ç”¨äºŽä»»ä½•å®¢æˆ·ç«™",
+   "files": {
+    "doc": "library/effects/decor/decor-fluid-blobs/EFFECT.md",
+    "snippet": "library/effects/decor/decor-fluid-blobs/snippet.html",
+    "json": "library/effects/decor/decor-fluid-blobs/effect.json"
+   },
+   "api": {
+    "snippet": "/api/website/effects/layout-sections/decor/decor-fluid-blobs.html"
+   },
+   "preview": "/#/effect/decor-fluid-blobs",
+   "usage": {
+    "web": "æŠŠ snippet.html æ•´æ®µè´´è¿›é¡µé¢ï¼›é¢œè‰²/å­—ä½“/åœ†è§’/å­—å·/é€Ÿåº¦éƒ½æ¥è‡ªé¡¶éƒ¨ :root å˜é‡ã€‚",
+    "elementor": "è´´è¿› HTML widget æˆ– WPCodeï¼›å˜é‡æ”¾è¿› Site Settings â€º Custom CSS å¯å…¨ç«™å…±ç”¨ã€‚"
+   },
+   "domain": "website"
+  },
+  {
+   "id": "effect:decor-gradient-trio",
+   "kind": "effect",
+   "slug": "decor-gradient-trio",
+   "name": "Gradient Backgrounds",
+   "name_zh": "渐层背景（线性 / 放射 / 网格）",
+   "tracks": [
+    "web",
+    "elementor"
+   ],
+   "summary": "Three gradient recipes side by side: linear, radial glow and mesh gradient, all from the theme colours.",
+   "tags": [
+    "decor",
+    "css"
+   ],
+   "category": "decor",
+   "category_name": "Page Decoration",
+   "tech": "css",
+   "needs": [
+    "çº¯ CSS"
+   ],
+   "license": "è‡ªå†™ï¼Œæ— ç¬¬ä¸‰æ–¹ä»£ç ï¼Œå¯ç”¨äºŽä»»ä½•å®¢æˆ·ç«™",
+   "files": {
+    "doc": "library/effects/decor/decor-gradient-trio/EFFECT.md",
+    "snippet": "library/effects/decor/decor-gradient-trio/snippet.html",
+    "json": "library/effects/decor/decor-gradient-trio/effect.json"
+   },
+   "api": {
+    "snippet": "/api/website/effects/layout-sections/decor/decor-gradient-trio.html"
+   },
+   "preview": "/#/effect/decor-gradient-trio",
+   "usage": {
+    "web": "æŠŠ snippet.html æ•´æ®µè´´è¿›é¡µé¢ï¼›é¢œè‰²/å­—ä½“/åœ†è§’/å­—å·/é€Ÿåº¦éƒ½æ¥è‡ªé¡¶éƒ¨ :root å˜é‡ã€‚",
+    "elementor": "è´´è¿› HTML widget æˆ– WPCodeï¼›å˜é‡æ”¾è¿› Site Settings â€º Custom CSS å¯å…¨ç«™å…±ç”¨ã€‚"
+   },
+   "domain": "website"
+  },
+  {
+   "id": "effect:decor-color-rhythm",
+   "kind": "effect",
+   "slug": "decor-color-rhythm",
+   "name": "Colour Block Rhythm",
+   "name_zh": "颜色背景（区块节奏）",
+   "tracks": [
+    "web",
+    "elementor"
+   ],
+   "summary": "Sections alternate light, brand, tinted and dark backgrounds so a long page has rhythm.",
+   "tags": [
+    "decor",
+    "css"
+   ],
+   "category": "decor",
+   "category_name": "Page Decoration",
+   "tech": "css",
+   "needs": [
+    "çº¯ CSS"
+   ],
+   "license": "è‡ªå†™ï¼Œæ— ç¬¬ä¸‰æ–¹ä»£ç ï¼Œå¯ç”¨äºŽä»»ä½•å®¢æˆ·ç«™",
+   "files": {
+    "doc": "library/effects/decor/decor-color-rhythm/EFFECT.md",
+    "snippet": "library/effects/decor/decor-color-rhythm/snippet.html",
+    "json": "library/effects/decor/decor-color-rhythm/effect.json"
+   },
+   "api": {
+    "snippet": "/api/website/effects/layout-sections/decor/decor-color-rhythm.html"
+   },
+   "preview": "/#/effect/decor-color-rhythm",
+   "usage": {
+    "web": "æŠŠ snippet.html æ•´æ®µè´´è¿›é¡µé¢ï¼›é¢œè‰²/å­—ä½“/åœ†è§’/å­—å·/é€Ÿåº¦éƒ½æ¥è‡ªé¡¶éƒ¨ :root å˜é‡ã€‚",
+    "elementor": "è´´è¿› HTML widget æˆ– WPCodeï¼›å˜é‡æ”¾è¿› Site Settings â€º Custom CSS å¯å…¨ç«™å…±ç”¨ã€‚"
+   },
+   "domain": "website"
+  },
+  {
+   "id": "effect:decor-divider-sampler",
+   "kind": "effect",
+   "slug": "decor-divider-sampler",
+   "name": "Shape Divider Sampler",
+   "name_zh": "区块分隔形状（五种对照）",
+   "tracks": [
+    "web",
+    "elementor"
+   ],
+   "summary": "Five shape dividers side by side — wave, slant, curve, zigzag, torn paper — to pick the edge that fits the brand.",
+   "tags": [
+    "decor",
+    "css"
+   ],
+   "category": "decor",
+   "category_name": "Page Decoration",
+   "tech": "css",
+   "needs": [
+    "çº¯ CSS"
+   ],
+   "license": "è‡ªå†™ï¼Œæ— ç¬¬ä¸‰æ–¹ä»£ç ï¼Œå¯ç”¨äºŽä»»ä½•å®¢æˆ·ç«™",
+   "files": {
+    "doc": "library/effects/decor/decor-divider-sampler/EFFECT.md",
+    "snippet": "library/effects/decor/decor-divider-sampler/snippet.html",
+    "json": "library/effects/decor/decor-divider-sampler/effect.json"
+   },
+   "api": {
+    "snippet": "/api/website/effects/layout-sections/decor/decor-divider-sampler.html"
+   },
+   "preview": "/#/effect/decor-divider-sampler",
+   "usage": {
+    "web": "æŠŠ snippet.html æ•´æ®µè´´è¿›é¡µé¢ï¼›é¢œè‰²/å­—ä½“/åœ†è§’/å­—å·/é€Ÿåº¦éƒ½æ¥è‡ªé¡¶éƒ¨ :root å˜é‡ã€‚",
+    "elementor": "è´´è¿› HTML widget æˆ– WPCodeï¼›å˜é‡æ”¾è¿› Site Settings â€º Custom CSS å¯å…¨ç«™å…±ç”¨ã€‚"
+   },
+   "domain": "website"
+  },
+  {
+   "id": "effect:decor-spot-illustration",
+   "kind": "effect",
+   "slug": "decor-spot-illustration",
+   "name": "Custom Spot Illustrations",
+   "name_zh": "特制插画（点插画）",
+   "tracks": [
+    "web",
+    "elementor"
+   ],
+   "summary": "A matching set of self-drawn flat illustrations (black outline + theme colours) on feature cards, with a small one beside the section title.",
+   "tags": [
+    "decor",
+    "css"
+   ],
+   "category": "decor",
+   "category_name": "Page Decoration",
+   "tech": "css",
+   "needs": [
+    "çº¯ CSS"
+   ],
+   "license": "è‡ªå†™ï¼Œæ— ç¬¬ä¸‰æ–¹ä»£ç ï¼Œå¯ç”¨äºŽä»»ä½•å®¢æˆ·ç«™",
+   "files": {
+    "doc": "library/effects/decor/decor-spot-illustration/EFFECT.md",
+    "snippet": "library/effects/decor/decor-spot-illustration/snippet.html",
+    "json": "library/effects/decor/decor-spot-illustration/effect.json"
+   },
+   "api": {
+    "snippet": "/api/website/effects/layout-sections/decor/decor-spot-illustration.html"
+   },
+   "preview": "/#/effect/decor-spot-illustration",
+   "usage": {
+    "web": "æŠŠ snippet.html æ•´æ®µè´´è¿›é¡µé¢ï¼›é¢œè‰²/å­—ä½“/åœ†è§’/å­—å·/é€Ÿåº¦éƒ½æ¥è‡ªé¡¶éƒ¨ :root å˜é‡ã€‚",
+    "elementor": "è´´è¿› HTML widget æˆ– WPCodeï¼›å˜é‡æ”¾è¿› Site Settings â€º Custom CSS å¯å…¨ç«™å…±ç”¨ã€‚"
+   },
+   "domain": "website"
+  },
+  {
+   "id": "effect:decor-illustration-motion",
+   "kind": "effect",
+   "slug": "decor-illustration-motion",
+   "name": "Animated Illustration (scroll-triggered)",
+   "name_zh": "特制动画（插画动画）",
+   "tracks": [
+    "web",
+    "elementor"
+   ],
+   "summary": "A self-drawn scene that plays once when scrolled into view: items drop in, steam rises, a sparkle pops. Stops on the final frame.",
+   "tags": [
+    "decor",
+    "css + js"
+   ],
+   "category": "decor",
+   "category_name": "Page Decoration",
+   "tech": "css + js",
+   "needs": [
+    "CSS + åŽŸç”Ÿ JS"
+   ],
+   "license": "è‡ªå†™ï¼Œæ— ç¬¬ä¸‰æ–¹ä»£ç ï¼Œå¯ç”¨äºŽä»»ä½•å®¢æˆ·ç«™",
+   "files": {
+    "doc": "library/effects/decor/decor-illustration-motion/EFFECT.md",
+    "snippet": "library/effects/decor/decor-illustration-motion/snippet.html",
+    "json": "library/effects/decor/decor-illustration-motion/effect.json"
+   },
+   "api": {
+    "snippet": "/api/website/effects/layout-sections/decor/decor-illustration-motion.html"
+   },
+   "preview": "/#/effect/decor-illustration-motion",
+   "usage": {
+    "web": "æŠŠ snippet.html æ•´æ®µè´´è¿›é¡µé¢ï¼›é¢œè‰²/å­—ä½“/åœ†è§’/å­—å·/é€Ÿåº¦éƒ½æ¥è‡ªé¡¶éƒ¨ :root å˜é‡ã€‚",
+    "elementor": "è´´è¿› HTML widget æˆ– WPCodeï¼›å˜é‡æ”¾è¿› Site Settings â€º Custom CSS å¯å…¨ç«™å…±ç”¨ã€‚"
+   },
+   "domain": "website"
+  },
+  {
+   "id": "effect:decor-icon-set",
+   "kind": "effect",
+   "slug": "decor-icon-set",
+   "name": "Custom Duotone Icon Set",
+   "name_zh": "特制图标（一套）",
+   "tracks": [
+    "web",
+    "elementor"
+   ],
+   "summary": "Eight icons drawn with the same stroke, corners and a soft accent blob behind each — one consistent set for nav, features and contact.",
+   "tags": [
+    "decor",
+    "css"
+   ],
+   "category": "decor",
+   "category_name": "Page Decoration",
+   "tech": "css",
+   "needs": [
+    "çº¯ CSS"
+   ],
+   "license": "è‡ªå†™ï¼Œæ— ç¬¬ä¸‰æ–¹ä»£ç ï¼Œå¯ç”¨äºŽä»»ä½•å®¢æˆ·ç«™",
+   "files": {
+    "doc": "library/effects/decor/decor-icon-set/EFFECT.md",
+    "snippet": "library/effects/decor/decor-icon-set/snippet.html",
+    "json": "library/effects/decor/decor-icon-set/effect.json"
+   },
+   "api": {
+    "snippet": "/api/website/effects/layout-sections/decor/decor-icon-set.html"
+   },
+   "preview": "/#/effect/decor-icon-set",
+   "usage": {
+    "web": "æŠŠ snippet.html æ•´æ®µè´´è¿›é¡µé¢ï¼›é¢œè‰²/å­—ä½“/åœ†è§’/å­—å·/é€Ÿåº¦éƒ½æ¥è‡ªé¡¶éƒ¨ :root å˜é‡ã€‚",
+    "elementor": "è´´è¿› HTML widget æˆ– WPCodeï¼›å˜é‡æ”¾è¿› Site Settings â€º Custom CSS å¯å…¨ç«™å…±ç”¨ã€‚"
+   },
+   "domain": "website"
+  },
+  {
+   "id": "effect:decor-line-doodles",
+   "kind": "effect",
+   "slug": "decor-line-doodles",
+   "name": "Line Doodle Band",
+   "name_zh": "线描花纹",
+   "tracks": [
+    "web",
+    "elementor"
+   ],
+   "summary": "Single-colour line doodles fill the right side of a title area and fade out with a mask, each doodle used once.",
+   "tags": [
+    "decor",
+    "css"
+   ],
+   "category": "decor",
+   "category_name": "Page Decoration",
+   "tech": "css",
+   "needs": [
+    "çº¯ CSS"
+   ],
+   "license": "è‡ªå†™ï¼Œæ— ç¬¬ä¸‰æ–¹ä»£ç ï¼Œå¯ç”¨äºŽä»»ä½•å®¢æˆ·ç«™",
+   "files": {
+    "doc": "library/effects/decor/decor-line-doodles/EFFECT.md",
+    "snippet": "library/effects/decor/decor-line-doodles/snippet.html",
+    "json": "library/effects/decor/decor-line-doodles/effect.json"
+   },
+   "api": {
+    "snippet": "/api/website/effects/layout-sections/decor/decor-line-doodles.html"
+   },
+   "preview": "/#/effect/decor-line-doodles",
+   "usage": {
+    "web": "æŠŠ snippet.html æ•´æ®µè´´è¿›é¡µé¢ï¼›é¢œè‰²/å­—ä½“/åœ†è§’/å­—å·/é€Ÿåº¦éƒ½æ¥è‡ªé¡¶éƒ¨ :root å˜é‡ã€‚",
+    "elementor": "è´´è¿› HTML widget æˆ– WPCodeï¼›å˜é‡æ”¾è¿› Site Settings â€º Custom CSS å¯å…¨ç«™å…±ç”¨ã€‚"
+   },
+   "domain": "website"
+  },
+  {
+   "id": "effect:decor-slideshow-bg",
+   "kind": "effect",
+   "slug": "decor-slideshow-bg",
+   "name": "Background Slideshow",
+   "name_zh": "轮播图背景",
+   "tracks": [
+    "web",
+    "elementor"
+   ],
+   "summary": "Three background slides cross-fade behind a hero with a colour overlay so the headline stays readable. Placeholders are marked 缺图.",
+   "tags": [
+    "decor",
+    "css"
+   ],
+   "category": "decor",
+   "category_name": "Page Decoration",
+   "tech": "css",
+   "needs": [
+    "çº¯ CSS"
+   ],
+   "license": "è‡ªå†™ï¼Œæ— ç¬¬ä¸‰æ–¹ä»£ç ï¼Œå¯ç”¨äºŽä»»ä½•å®¢æˆ·ç«™",
+   "files": {
+    "doc": "library/effects/decor/decor-slideshow-bg/EFFECT.md",
+    "snippet": "library/effects/decor/decor-slideshow-bg/snippet.html",
+    "json": "library/effects/decor/decor-slideshow-bg/effect.json"
+   },
+   "api": {
+    "snippet": "/api/website/effects/layout-sections/decor/decor-slideshow-bg.html"
+   },
+   "preview": "/#/effect/decor-slideshow-bg",
+   "usage": {
+    "web": "æŠŠ snippet.html æ•´æ®µè´´è¿›é¡µé¢ï¼›é¢œè‰²/å­—ä½“/åœ†è§’/å­—å·/é€Ÿåº¦éƒ½æ¥è‡ªé¡¶éƒ¨ :root å˜é‡ã€‚",
+    "elementor": "è´´è¿› HTML widget æˆ– WPCodeï¼›å˜é‡æ”¾è¿› Site Settings â€º Custom CSS å¯å…¨ç«™å…±ç”¨ã€‚"
+   },
+   "domain": "website"
+  },
+  {
+   "id": "effect:decor-floating-shapes",
+   "kind": "effect",
+   "slug": "decor-floating-shapes",
+   "name": "Floating Shapes Background",
+   "name_zh": "动画背景（漂浮形状）",
+   "tracks": [
+    "web",
+    "elementor"
+   ],
+   "summary": "Simple geometric shapes — dots, rings, triangles, squiggles — drift slowly behind the content. Lighter than particles, no canvas.",
+   "tags": [
+    "decor",
+    "css"
+   ],
+   "category": "decor",
+   "category_name": "Page Decoration",
+   "tech": "css",
+   "needs": [
+    "çº¯ CSS"
+   ],
+   "license": "è‡ªå†™ï¼Œæ— ç¬¬ä¸‰æ–¹ä»£ç ï¼Œå¯ç”¨äºŽä»»ä½•å®¢æˆ·ç«™",
+   "files": {
+    "doc": "library/effects/decor/decor-floating-shapes/EFFECT.md",
+    "snippet": "library/effects/decor/decor-floating-shapes/snippet.html",
+    "json": "library/effects/decor/decor-floating-shapes/effect.json"
+   },
+   "api": {
+    "snippet": "/api/website/effects/layout-sections/decor/decor-floating-shapes.html"
+   },
+   "preview": "/#/effect/decor-floating-shapes",
    "usage": {
     "web": "æŠŠ snippet.html æ•´æ®µè´´è¿›é¡µé¢ï¼›é¢œè‰²/å­—ä½“/åœ†è§’/å­—å·/é€Ÿåº¦éƒ½æ¥è‡ªé¡¶éƒ¨ :root å˜é‡ã€‚",
     "elementor": "è´´è¿› HTML widget æˆ– WPCodeï¼›å˜é‡æ”¾è¿› Site Settings â€º Custom CSS å¯å…¨ç«™å…±ç”¨ã€‚"

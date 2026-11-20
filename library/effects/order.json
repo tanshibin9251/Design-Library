@@ -120,5 +120,16 @@
  "scroll-path-draw",
  "text-scramble",
  "smooth-scroll-lite",
- "button-pointer-fill"
+ "button-pointer-fill",
+ "decor-wave-corners",
+ "decor-fluid-blobs",
+ "decor-gradient-trio",
+ "decor-color-rhythm",
+ "decor-divider-sampler",
+ "decor-spot-illustration",
+ "decor-illustration-motion",
+ "decor-icon-set",
+ "decor-line-doodles",
+ "decor-slideshow-bg",
+ "decor-floating-shapes"
 ]

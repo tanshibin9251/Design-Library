@@ -1,5 +1,12 @@
 # Design Library 上传记录（流水账）
 
+## 2026-11-11 · 新增效果分类「网页点缀」（本地完成，未推送）
+
+- 内容源：`taxonomy.json` 新增效果分类 `decor`（Page Decoration / 网页点缀，Layout & Sections 组），11 个库内自有条目：波浪背景、流体背景、渐层背景（线性 / 放射 / 网格）、颜色背景节奏、区块分隔形状对照、特制点插画、插画动画（滑到才播）、特制图标、线描花纹、轮播图背景（缺图占位）、漂浮形状动画背景；`effects/order.json` 追加；`planned` 列了下一批（照片遮罩、纹理、玻璃拟态、光晕、角落装饰、贴纸、手绘标注、视差、视频背景、吉祥物）。
+- 缩略图：11 张 640×400 在云端 Chromium 按 `gen_previews.py` 同样的外壳和尺寸生成，`previews/hashes.json` 未更新，下次在本机运行 gen_previews 会重新渲染这 11 张。
+- 验证：每个 snippet 在 1100px 与 390px 无横向溢出；动画等待播完后截图检查；`build.py` 本地构建通过（INDEX 显示 decor 11 项，public_html 生成 11 个 demo）。未运行 mobile_audit（这台机器没有 Chrome），未做键盘逐项检查（条目没有可操作的交互）。
+- 发布：需要用户决定是否 push main（会触发 Actions → deploy）。未运行 FTP、deploy.py 或 --mark-uploaded。
+
 ## 2026-11-07 · 资源库与全库模板升级（GitHub 发布批次）
 
 - 内容源：保留已批准 café 示范；其余 81 套基础交互/导航/页脚升级，64 套按行业配置外链摄影，另外 17 套保留插画/图解。修复重点模板的 CTA、产品演示、数量/费用/结账与规格缺货状态；更新 82 张生成缩略图。没有下载原始照片到库中。
