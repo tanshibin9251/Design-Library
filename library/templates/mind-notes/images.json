@@ -1,16 +1,47 @@
 {
-  "purpose": "Curated external stock references for template demonstrations. Replace with project-specific imagery. No photo binaries stored.",
-  "license_url": "https://unsplash.com/license",
-  "checked_at": "2026-11-07",
+  "purpose": "Curated external stock references for template demonstrations (Unsplash and Pexels, hot-linked, no binaries stored). Replace with project-specific imagery.",
+  "license_url": "https://unsplash.com/license ; https://www.pexels.com/license/",
+  "checked_at": "2026-11-20",
   "images": [
     {
+      "id": "forest",
       "source": "https://unsplash.com/photos/sunlight-filtering-through-dense-green-forest-canopy-d1fCH5ngIMs",
       "author": "Ian Murray",
       "alt": "Sunlight filtering through dense green forest canopy",
-      "id": "forest",
       "url": "https://images.unsplash.com/photo-1769954305876-248e4d4cef76",
+      "provider": "unsplash",
       "original_width": 3966,
       "original_height": 2389
+    },
+    {
+      "id": "habits",
+      "source": "https://www.pexels.com/photo/a-woman-lying-on-the-bed-while-using-her-mobile-phone-8070525/",
+      "author": "Ron Lach",
+      "alt": "A woman lying in bed at night using a smartphone, lit by a bedside lamp",
+      "url": "https://images.pexels.com/photos/8070525/pexels-photo-8070525.jpeg",
+      "provider": "pexels",
+      "original_width": 3804,
+      "original_height": 2536
+    },
+    {
+      "id": "spotlight",
+      "source": "https://www.pexels.com/photo/solo-performer-under-dramatic-stage-lighting-33625502/",
+      "author": "Ayyeee Ayyeee",
+      "alt": "A lone person standing small beneath many stage spotlights",
+      "url": "https://images.pexels.com/photos/33625502/pexels-photo-33625502.jpeg",
+      "provider": "pexels",
+      "original_width": 5472,
+      "original_height": 3648
+    },
+    {
+      "id": "burnout",
+      "source": "https://www.pexels.com/photo/woman-resting-at-a-table-beside-a-laptop-6028547/",
+      "author": "karola-g (kaboompics)",
+      "alt": "Tired woman resting her head on her arms at a desk beside a laptop",
+      "url": "https://images.pexels.com/photos/6028547/pexels-photo-6028547.jpeg",
+      "provider": "pexels",
+      "original_width": 6716,
+      "original_height": 4477
     }
   ]
 }

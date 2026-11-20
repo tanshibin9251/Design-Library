@@ -47,8 +47,12 @@ class TemplateUpgrades(unittest.TestCase):
             for photo in m['images']:
                 self.assertGreaterEqual(min(photo['original_width'],photo['original_height']),1080,p)
                 self.assertGreaterEqual(max(photo['original_width'],photo['original_height']),1920,p)
-                self.assertTrue(photo['url'].startswith('https://images.unsplash.com/'))
-                self.assertTrue(photo['source'].startswith('https://unsplash.com/photos/'))
+                if photo.get('provider')=='pexels':
+                    self.assertTrue(photo['url'].startswith('https://images.pexels.com/photos/'))
+                    self.assertTrue(photo['source'].startswith('https://www.pexels.com/photo/'))
+                else:
+                    self.assertTrue(photo['url'].startswith('https://images.unsplash.com/'))
+                    self.assertTrue(photo['source'].startswith('https://unsplash.com/photos/'))
                 self.assertTrue(photo['author'])
             x=dlib.load_template(p.parent.name)
             for photo in m['images']:

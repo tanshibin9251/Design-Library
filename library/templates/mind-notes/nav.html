@@ -106,4 +106,29 @@
 @media(max-width:800px){.mn-foot .top{grid-template-columns:1fr}}
 html,body{overflow-x:clip}img,svg{max-width:100%}
 @media(prefers-reduced-motion:reduce){.mn-breath .o,.mn-breath .i{animation:none}.mn-flip .in,.mn-big .o{transition:none}}
+/* mind-notes layout */
+.mn-flip{display:block;width:100%}
+.mn-flip .in{display:block}
+.mn-foot .cols{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mn-foot .wrap{padding:0;max-width:none;margin:0}
+.mn-foot .copy{max-width:78ch}
+.mn-foot .dl-credits{margin-top:16px}
+@media(max-width:900px){.mn-foot .cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.mn-foot .cols{grid-template-columns:1fr}}
+.mn-band{position:relative;display:block;width:auto;box-sizing:border-box;margin:0 clamp(18px,5vw,72px);border-radius:26px;overflow:hidden;height:clamp(260px,31vw,440px);background:color-mix(in srgb,var(--c-primary) 18%,var(--c-surface))}
+.mn-band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mn-band:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--c-primary) 78%,transparent) 0,color-mix(in srgb,var(--c-primary) 30%,transparent) 55%,transparent 100%)}
+.mn-band figcaption{position:absolute;z-index:1;left:clamp(22px,4vw,56px);bottom:clamp(22px,4vw,52px);max-width:34ch;color:#fff}
+.mn-band h2{font:500 clamp(28px,3.6vw,46px)/1.15 var(--f-head);color:#fff}
+.mn-band p{font:400 17px/1.7 var(--f-body);margin-top:10px;color:rgba(255,255,255,.88)}
+.mn-list a[data-ph]{grid-template-columns:auto 176px 1fr auto;align-items:center}
+.mn-list .th{display:block;width:176px;aspect-ratio:3/2;border-radius:14px;overflow:hidden;background:color-mix(in srgb,var(--c-secondary) 25%,var(--c-surface))}
+.mn-list .th img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.mn-list a:hover .th img{transform:scale(1.06)}
+@media(max-width:700px){.mn-list a[data-ph]{grid-template-columns:96px 1fr;gap:6px 16px}.mn-list a[data-ph] .n{display:none}.mn-list a[data-ph] .th{width:96px;grid-row:1/3}.mn-list a[data-ph] .m{grid-column:2}.mn-band{height:300px}}
+.pagehead+.mn-sec{padding-top:clamp(28px,4vw,56px)!important}
+.pagehead .wrap{max-width:none;padding-left:clamp(18px,5vw,72px);padding-right:clamp(18px,5vw,72px)}
+.mn-lead{margin:1.6em 0 1.9em;border-radius:20px;overflow:hidden;aspect-ratio:16/9;background:color-mix(in srgb,var(--c-secondary) 25%,var(--c-surface))}
+.mn-lead img{width:100%;height:100%;object-fit:cover;display:block}
+@media(prefers-reduced-motion:reduce){.mn-list .th img,.mn-list a:hover .th img{transition:none;transform:none}}
 </style><div class="mn-prog" id="mn-prog"></div><header class="mn-head"><a class="mn-logo" href="{{p:home}}">mind notes<i>.</i></a><ul class="mn-nav"><li><a href="{{p:concepts}}">Concepts</a></li><li><a href="{{p:checkin}}">Check-in</a></li><li><a href="{{p:breathe}}">Breathe</a></li><li><a href="{{p:books}}">Books</a></li><li class="more"><a href="#" tabindex="0">More</a><div class="dd"><div><h4>Read</h4><a href="{{p:home}}">Home</a><a href="{{p:concepts}}">Concept cards</a><a href="{{p:article}}">Article: Why we keep doing what we regret</a></div><div><h4>Practise</h4><a href="{{p:checkin}}">Stress check-in</a><a href="{{p:breathe}}">Breathing space</a><a href="{{p:books}}">Reading list</a></div><div><h4>About</h4><a href="{{p:support}}">Getting support</a><a href="{{p:about}}">About</a></div><div><h4>Utility</h4><a href="{{p:privacy}}">Privacy policy</a><a href="{{p:404}}">404 error</a></div></div></li><li><a href="{{p:support}}">Support</a></li></ul><details class="mn-m"><summary>MENU</summary><nav><a href="{{p:home}}">Home</a><a href="{{p:concepts}}">Concept cards</a><a href="{{p:article}}">Article: Why we keep doing what we regret</a><a href="{{p:checkin}}">Stress check-in</a><a href="{{p:breathe}}">Breathing space</a><a href="{{p:books}}">Reading list</a><a href="{{p:support}}">Getting support</a><a href="{{p:about}}">About</a><a href="{{p:privacy}}">Privacy policy</a><a href="{{p:404}}">404 error</a></nav></details></header><script>(function(){var b=document.getElementById("mn-prog");if(!b)return;function u(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;b.style.setProperty("--p",(m>0?h.scrollTop/m*100:0)+"%")}addEventListener("scroll",u,{passive:true});u()})();</script>

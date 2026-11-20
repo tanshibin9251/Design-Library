@@ -169,15 +169,10 @@ Neutral & Mono 6、Blue & Corporate 5、Green & Nature 5、Warm & Sunset 5、Ros
 | part | skeleton-title-content |  |
 | part | luxenest-single-post-layout-01 |  |
 
-## 🖼 Graphic 平面设计（5）
+## 🖼 Graphic 平面设计（0）
 
 | 设计 | 类型 | 尺寸 | 风格 | 行业 |
 |---|---|---|---|---|
-| [Swiss Event Poster](./graphics/swiss-event-poster/DESIGN.md)（`swiss-event-poster`） | Poster | 1200×1697 | Swiss & Grid, Typographic | Events & Weddings, Arts & Design Courses |
-| [GPU Expo Poster](./graphics/gpu-expo-poster/DESIGN.md)（`gpu-expo-poster`） | Poster | 1080×1350 | Futuristic & Gradient, Dark & Moody, Bold & Brutalist | Gaming & Esports, IT & Technology, Events & Weddings |
-| [Neobrutal Tutorial Thumbnail](./graphics/neobrutal-tutorial-thumb/DESIGN.md)（`neobrutal-tutorial-thumb`） | Thumbnail | 1280×720 | Neo-Brutalism, Bold & Brutalist, Playful & Colorful | Coding & Tech Skills, Education & Courses |
-| [Dark Luxury Launch Banner](./graphics/darkluxury-launch-banner/DESIGN.md)（`darkluxury-launch-banner`） | Banner | 1500×500 | Dark Luxury, Art Deco, Elegant & Luxury | Fashion & Beauty, Beauty & Salon |
-| [Clay Studio Product Card](./graphics/clay-studio-product-card/DESIGN.md)（`clay-studio-product-card`） | Product image | 1080×1080 | Claymorphism, Pastel & Soft, Minimal & Clean | Beauty & Salon, Life Skills & Know-how |
 
 ### 素材库 Assets（74，Graphic 领域）
 
