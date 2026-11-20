@@ -92,6 +92,7 @@ RewriteRule ^effects/header/(.*)$ website/effects/layout-sections/header/$1 [R=3
 RewriteRule ^effects/footer/(.*)$ website/effects/layout-sections/footer/$1 [R=301,L]
 RewriteRule ^effects/backgrounds/(.*)$ website/effects/layout-sections/backgrounds/$1 [R=301,L]
 RewriteRule ^effects/dividers/(.*)$ website/effects/layout-sections/dividers/$1 [R=301,L]
+RewriteRule ^effects/decor/(.*)$ website/effects/layout-sections/decor/$1 [R=301,L]
 RewriteRule ^effects/headings/(.*)$ website/effects/content/headings/$1 [R=301,L]
 RewriteRule ^effects/text/(.*)$ website/effects/content/text/$1 [R=301,L]
 RewriteRule ^effects/buttons/(.*)$ website/effects/content/buttons/$1 [R=301,L]
