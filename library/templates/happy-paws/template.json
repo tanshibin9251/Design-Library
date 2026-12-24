@@ -30,18 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "26px"
  },
- "types": [
-  "company",
-  "landing"
- ],
- "industries": [
-  "pets"
- ],
- "styles": [
-  "playful",
-  "warm",
-  "pastel"
- ],
+ "types": ["booking"],
+ "industries": ["pets"],
+ "styles": ["playful"],
  "license": "库内自有",
  "pages": [
   {

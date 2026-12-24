@@ -1,49 +1,49 @@
-# Fine Dining（高端餐饮）
+# Auberge Noir（高端餐饮，黑房间一盏灯）
 
-> 起点母版。色板与字体来自 EMCP Tools 的免费 brand kit（GPL-2.0-or-later）；「Feel / 形状 / 构图特征 / 不要」由我们自己补充，是**待你验证的起点**，不是定案。用过一两个客户后请回来改成你自己的版本。
-
-- **适合**：餐厅 / 酒吧 / 高端外烩；Company 或 Landing
-- **适合站型**：landing, company
+- **适合**：高端餐厅 / 无菜单料理 / 私厨 / 酒吧餐厅
+- **适合站型**：booking, company
 
 ## Feel
-安静、奢华、克制。像一张排版精致的菜单。
+走进一间关了灯的餐厅，只有自己那张桌子是亮的。安静，但说话有人味。
 
 ## 调色（角色 → 色号）
 | 角色 | HEX | 用在哪 |
 |---|---|---|
-| Primary | `#1C1917` | 主标题、主要按钮、深色区块 |
-| Secondary | `#44403C` | 副标题、次要按钮、页脚 |
-| Text | `#292524` | 正文 |
-| Accent | `#A16207` | **只用在**：主 CTA、关键数字、链接 hover（每屏不超过 2 处） |
-| Surface | `#FAFAF9` | 底色 / 分隔线 / 状态色 |
-| Border | `#E7E5E4` | 底色 / 分隔线 / 状态色 |
-| Gold | `#C9A227` | 底色 / 分隔线 / 状态色 |
-| Champagne | `#D4A373` | 底色 / 分隔线 / 状态色 |
+| Primary | `#090A0A` | 黑房间：页首、页尾、照片区 |
+| Secondary | `#B9CB3C` | 圆叶当归油的绿：菜园、礼券、找到我们 |
+| Text | `#1A1C1B` | 正文，也是版画的墨色 |
+| Accent | `#97123F` | 洛神花的红：主按钮、常见问题 |
+| Surface | `#EEF0F2` | 灯下的白桌布 |
+| Border | `#C9CDD1` | 分隔线 |
+| 标签纸 | `#EFC03C` `#E7B8B4` `#B4234F` `#D8D2C5` `#B9C5C9` | 只用在自制食品的标签和礼券 |
+
+菜名的颜色从那道菜的照片里取，不另外发明。
 
 ## 字体
 | 角色 | 字体 | 字重 | 桌面字号 |
 |---|---|---|---|
-| Primary Headings | Cormorant Garamond | 600 | 56px |
-| Secondary Headings | Cormorant Garamond | 600 | 30px |
-| Body | EB Garamond | 400 | 16px |
-| Accent | EB Garamond | 500 | 14px |
+| Primary Headings | Sorts Mill Goudy | 400 | 96px |
+| Secondary Headings | Sorts Mill Goudy | 400 | 62px |
+| 菜名、价钱、时间 | Sorts Mill Goudy（时间用斜体） | 400 | 19 至 38px |
+| Body | Ysabeau Office | 400 | 19px |
 
-Google Fonts：Cormorant Garamond, EB Garamond
-**中文内容必须加中文 fallback**：无衬线标题/正文配 `Noto Sans SC`；衬线标题配 `Noto Serif SC`。中文标题不要用斜体。
+Google Fonts：Sorts Mill Goudy（正体和斜体都有）, Ysabeau Office
+**中文内容必须加中文 fallback**：标题配 `Noto Serif SC`，正文配 `Noto Sans SC`。中文不要用斜体。
 
 ## 形状与质感
-直角或极小圆角；金色细线；大量留白；图片满版、色调统一偏暗。
+直角，没有卡片，没有阴影框。黑和白整块交替，白色区块像一张桌布的边。盘子直接放在桌布上，影子是照片里原本的影子。插画只用同一本 1904 年图鉴的木刻版画，单色黑墨，可以放大到出血。
 
 ## 构图特征（Design signature）
-1. 首屏全屏氛围视频/照片，仅一行品牌名 + 一个「预订」按钮。
-2. 菜单用真正的菜单排版：菜名 + 点线 + 价格，不用卡片。
-3. 预订区放在页面固定位置（WhatsApp 预订按钮），营业时间和地址清楚。
+1. 店名的 O 是一张被灯照亮的桌子；404 的 0 和礼券上的小标志用同一个做法。
+2. 菜按上菜时间排列，一道大、一道小，不做成格子。
+3. 订位是在平面图上点亮一张桌子。
+4. 箭头是一支叉子，全站只用这一个。
+5. 页尾上面站着一排菜园里的菜。
 
-## 不要（这套母版最容易变普通的地方）
-金色渐变文字；每个区块都加动画；照片风格不统一。
+## 不要（这套最容易变普通的地方）
+黑底加金线；Playfair 或 Cormorant 这类常见的高级感字体；把菜放进圆角卡片；另外画一套扁平图标或插画混进来；用别家餐厅的门面、招牌或菜单当照片；「极致味蕾之旅」这类空话。
 
 ## Elementor 落地提示
-- 全局色/字体由使用者在 Elementor Site Settings 手动设定，Claude 只读 `design.md` 里登记的值，不代改。
-- 版式用 Container（flex）+ 原生 widget；分隔线用 Divider 或 Container border，不用自定义 CSS 硬堆。
-- 动效只用 Elementor 原生 Motion Effects / Entrance Animation，每页不超过两种。
-- 参考页面样式见 `Design Library/README.md` 的「反普通清单」。
+- 全局色和字体在 Site Settings 手动设定。
+- 首页店名、平面图选桌、礼券用 HTML widget 放入模板的代码；其余版面用 Container 和原生 widget。
+- 去背的菜照片设 Blend Mode 为 Multiply，外层 Container 要有桌布底色，否则会看到白框。

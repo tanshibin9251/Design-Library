@@ -2,7 +2,7 @@
  "version": 2,
  "generated_by": "build/catalog.py",
  "counts": {
-  "template": 77,
+  "template": 75,
   "effect": 133,
   "transition": 22,
   "asset": 74,
@@ -11,12 +11,12 @@
   "palette": 97
  },
  "by_track": {
-  "web": 232,
-  "elementor": 261,
+  "web": 230,
+  "elementor": 259,
   "graphic": 74
  },
  "by_domain": {
-  "website": 261,
+  "website": 259,
   "graphic": 74
  },
  "taxonomy": {
@@ -24,12 +24,12 @@
    {
     "id": "company",
     "name": "Company Website",
-    "zh": "公司网站"
+    "zh": "公司和店面介绍"
    },
    {
-    "id": "landing",
-    "name": "Landing Page",
-    "zh": "单页宣传"
+    "id": "booking",
+    "name": "Booking & Reservations",
+    "zh": "预约和订位"
    },
    {
     "id": "ecommerce",
@@ -37,14 +37,24 @@
     "zh": "网店"
    },
    {
+    "id": "course",
+    "name": "Courses & Classes",
+    "zh": "课程"
+   },
+   {
+    "id": "blog",
+    "name": "Blog & Magazine",
+    "zh": "文章和杂志"
+   },
+   {
     "id": "portfolio",
     "name": "Portfolio",
     "zh": "作品集"
    },
    {
-    "id": "blog",
-    "name": "Blog & Magazine",
-    "zh": "博客和杂志"
+    "id": "landing",
+    "name": "Product & Event Promotion",
+    "zh": "产品和活动宣传"
    }
   ],
   "industries": [
@@ -254,46 +264,196 @@
     "zh": "心理"
    }
   ],
+  "client_groups": [
+   {
+    "id": "food",
+    "name": "Restaurants, Cafes & Food",
+    "zh": "餐厅、咖啡店和食品",
+    "industries": [
+     "restaurant",
+     "agriculture"
+    ]
+   },
+   {
+    "id": "beauty",
+    "name": "Fashion & Beauty",
+    "zh": "时装和美容",
+    "industries": [
+     "fashion",
+     "beauty"
+    ]
+   },
+   {
+    "id": "decor",
+    "name": "Furniture & Interiors",
+    "zh": "家具和室内设计",
+    "industries": [
+     "furniture",
+     "interior"
+    ]
+   },
+   {
+    "id": "home",
+    "name": "Building & Repairs",
+    "zh": "装修、工程和维修",
+    "industries": [
+     "construction",
+     "homeservices"
+    ]
+   },
+   {
+    "id": "health",
+    "name": "Clinics, Massage & Wellness",
+    "zh": "诊所、按摩和养生",
+    "industries": [
+     "health",
+     "medical",
+     "massage",
+     "psychology"
+    ]
+   },
+   {
+    "id": "edu",
+    "name": "Tuition & Courses",
+    "zh": "补习和课程",
+    "industries": [
+     "education",
+     "language",
+     "coding",
+     "arts",
+     "exam"
+    ]
+   },
+   {
+    "id": "corp",
+    "name": "Companies & Firms",
+    "zh": "公司和事务所",
+    "industries": [
+     "corporate",
+     "legal",
+     "finance",
+     "logistics",
+     "coworking"
+    ]
+   },
+   {
+    "id": "tech",
+    "name": "Software & Technology",
+    "zh": "软件和科技",
+    "industries": [
+     "saas",
+     "tech"
+    ]
+   },
+   {
+    "id": "media",
+    "name": "Magazines, Recipes & Know-how",
+    "zh": "杂志、食谱和知识分享",
+    "industries": [
+     "media",
+     "culinary",
+     "lifestyle"
+    ]
+   },
+   {
+    "id": "stay",
+    "name": "Travel, Stays & Property",
+    "zh": "旅游、民宿和房产",
+    "industries": [
+     "travel",
+     "realestate"
+    ]
+   },
+   {
+    "id": "sport",
+    "name": "Fitness & Sports",
+    "zh": "健身和运动",
+    "industries": [
+     "fitness",
+     "sports"
+    ]
+   },
+   {
+    "id": "event",
+    "name": "Weddings, Events & Entertainment",
+    "zh": "婚礼、活动和娱乐",
+    "industries": [
+     "events",
+     "music",
+     "gaming"
+    ]
+   },
+   {
+    "id": "folio",
+    "name": "Designers & Studios",
+    "zh": "设计师和工作室",
+    "industries": [
+     "agency",
+     "photography"
+    ]
+   },
+   {
+    "id": "ngo",
+    "name": "Community & Government",
+    "zh": "公益、社团和政府",
+    "industries": [
+     "nonprofit",
+     "faith",
+     "government"
+    ]
+   },
+   {
+    "id": "pet",
+    "name": "Pets",
+    "zh": "宠物店",
+    "industries": [
+     "pets"
+    ]
+   },
+   {
+    "id": "car",
+    "name": "Automotive",
+    "zh": "汽车行",
+    "industries": [
+     "automotive"
+    ]
+   }
+  ],
   "styles": [
+   {
+    "id": "warm",
+    "name": "Warm & Natural",
+    "zh": "温暖亲切"
+   },
    {
     "id": "minimal",
     "name": "Minimal & Clean",
-    "zh": "简洁"
-   },
-   {
-    "id": "editorial",
-    "name": "Editorial & Magazine",
-    "zh": "杂志"
-   },
-   {
-    "id": "bold",
-    "name": "Bold & Brutalist",
-    "zh": "大胆"
+    "zh": "干净简单"
    },
    {
     "id": "elegant",
     "name": "Elegant & Luxury",
-    "zh": "优雅"
+    "zh": "高级优雅"
    },
    {
-    "id": "corporate",
-    "name": "Corporate & Professional",
-    "zh": "商务"
+    "id": "bold",
+    "name": "Bold & Loud",
+    "zh": "大胆抢眼"
    },
    {
     "id": "playful",
     "name": "Playful & Colorful",
-    "zh": "活泼"
+    "zh": "活泼可爱"
    },
    {
-    "id": "dark",
-    "name": "Dark & Moody",
-    "zh": "深色"
+    "id": "corporate",
+    "name": "Corporate & Professional",
+    "zh": "专业稳重"
    },
    {
-    "id": "organic",
-    "name": "Organic & Natural",
-    "zh": "自然"
+    "id": "japanese",
+    "name": "Japanese",
+    "zh": "日式"
    },
    {
     "id": "retro",
@@ -301,44 +461,19 @@
     "zh": "复古"
    },
    {
-    "id": "neobrutal",
-    "name": "Neo-Brutalism",
-    "zh": "粗线条"
-   },
-   {
-    "id": "geometric",
-    "name": "Geometric & Memphis",
-    "zh": "几何"
-   },
-   {
-    "id": "warm",
-    "name": "Warm & Handcrafted",
-    "zh": "温暖"
+    "id": "editorial",
+    "name": "Editorial & Magazine",
+    "zh": "像杂志"
    },
    {
     "id": "futuristic",
-    "name": "Futuristic & Gradient",
-    "zh": "科技"
+    "name": "Futuristic & Technical",
+    "zh": "有科技感"
    },
    {
-    "id": "typographic",
-    "name": "Typographic",
-    "zh": "大字排版"
-   },
-   {
-    "id": "pastel",
-    "name": "Pastel & Soft",
-    "zh": "粉彩"
-   },
-   {
-    "id": "maximal",
-    "name": "Maximalist",
-    "zh": "热闹"
-   },
-   {
-    "id": "japanese",
-    "name": "Japanese Minimal",
-    "zh": "日式"
+    "id": "dark",
+    "name": "Dark & Moody",
+    "zh": "深色有气氛"
    }
   ],
   "effect_groups": [
@@ -1076,23 +1211,17 @@
    "summary_zh": "首屏就摆出产品看板，适合软件和订阅服务",
    "tags": [
     "landing",
-    "company",
     "saas",
-    "tech",
-    "minimal",
-    "corporate"
+    "minimal"
    ],
    "types": [
-    "landing",
-    "company"
+    "landing"
    ],
    "industries": [
-    "saas",
-    "tech"
+    "saas"
    ],
    "styles": [
-    "minimal",
-    "corporate"
+    "minimal"
    ],
    "page_count": 23,
    "pages": [
@@ -1275,23 +1404,17 @@
    "summary_zh": "蓝白稳重，用四个阶段说明怎么合作",
    "tags": [
     "company",
-    "landing",
     "corporate",
-    "tech",
-    "corporate",
-    "typographic"
+    "corporate"
    ],
    "types": [
-    "company",
-    "landing"
+    "company"
    ],
    "industries": [
-    "corporate",
-    "tech"
+    "corporate"
    ],
    "styles": [
-    "corporate",
-    "typographic"
+    "corporate"
    ],
    "page_count": 21,
    "pages": [
@@ -1453,153 +1576,124 @@
    "id": "template:fine-dining",
    "kind": "template",
    "slug": "fine-dining",
-   "name": "Fine Dining",
+   "name": "Auberge Noir",
    "name_zh": "高端餐饮",
    "tracks": [
     "web",
     "elementor"
    ],
    "local_only": false,
-   "summary": "Hushed, dark and restrained. Like a printed tasting menu.",
-   "summary_zh": "深色菜单式首屏，适合要订位的餐厅",
+   "summary": "The room is dark and one lamp hangs over each table. The lit table is the O in the name, dishes lie straight on the page, engravings from 1904 do the drawing.",
+   "summary_zh": "全黑的餐厅只亮一盏灯：桌子就是店名里的 O，可以先选一张桌子再订位",
    "tags": [
-    "company",
-    "landing",
+    "booking",
     "restaurant",
-    "elegant",
     "dark"
    ],
    "types": [
-    "company",
-    "landing"
+    "booking"
    ],
    "industries": [
     "restaurant"
    ],
    "styles": [
-    "elegant",
     "dark"
    ],
-   "page_count": 26,
+   "page_count": 21,
    "pages": [
     {
      "slug": "home",
      "label": "Home",
-     "group": "Main"
-    },
-    {
-     "slug": "about",
-     "label": "About",
-     "group": "Main"
-    },
-    {
-     "slug": "services",
-     "label": "Experiences",
-     "group": "Main"
-    },
-    {
-     "slug": "service",
-     "label": "Single service",
-     "group": "Main"
-    },
-    {
-     "slug": "pricing",
-     "label": "Gift Vouchers",
-     "group": "Main"
-    },
-    {
-     "slug": "contact",
-     "label": "Contact",
-     "group": "Main"
-    },
-    {
-     "slug": "shop",
-     "label": "Cellar Shop",
-     "group": "Shop"
-    },
-    {
-     "slug": "product",
-     "label": "Single Bottle",
-     "group": "Shop"
-    },
-    {
-     "slug": "cart",
-     "label": "Cart",
-     "group": "Shop"
-    },
-    {
-     "slug": "checkout",
-     "label": "Checkout",
-     "group": "Shop"
-    },
-    {
-     "slug": "testimonials",
-     "label": "Testimonials",
-     "group": "Proof"
-    },
-    {
-     "slug": "team",
-     "label": "Team",
-     "group": "Proof"
-    },
-    {
-     "slug": "projects",
-     "label": "Press",
-     "group": "Proof"
-    },
-    {
-     "slug": "project",
-     "label": "Single Feature",
-     "group": "Proof"
-    },
-    {
-     "slug": "gallery",
-     "label": "Gallery",
-     "group": "Proof"
-    },
-    {
-     "slug": "blog",
-     "label": "Journal",
-     "group": "Content"
-    },
-    {
-     "slug": "post",
-     "label": "Single post",
-     "group": "Content"
-    },
-    {
-     "slug": "faq",
-     "label": "FAQ",
-     "group": "Content"
+     "group": "Dinner"
     },
     {
      "slug": "menu",
      "label": "Menu",
-     "group": "Special"
+     "group": "Dinner"
     },
     {
      "slug": "wine",
-     "label": "Wine list",
-     "group": "Special"
+     "label": "Wine",
+     "group": "Dinner"
+    },
+    {
+     "slug": "reservations",
+     "label": "Book a table",
+     "group": "Dinner"
     },
     {
      "slug": "private-dining",
      "label": "Private dining",
-     "group": "Special"
+     "group": "Dinner"
     },
     {
-     "slug": "reservations",
-     "label": "Reservations",
-     "group": "Special"
+     "slug": "about",
+     "label": "The room",
+     "group": "The house"
+    },
+    {
+     "slug": "team",
+     "label": "The kitchen",
+     "group": "The house"
+    },
+    {
+     "slug": "gallery",
+     "label": "One evening",
+     "group": "The house"
+    },
+    {
+     "slug": "blog",
+     "label": "Journal",
+     "group": "The house"
+    },
+    {
+     "slug": "post",
+     "label": "Journal entry",
+     "group": "The house"
+    },
+    {
+     "slug": "shop",
+     "label": "The larder",
+     "group": "Take home"
+    },
+    {
+     "slug": "product",
+     "label": "One jar",
+     "group": "Take home"
+    },
+    {
+     "slug": "cart",
+     "label": "Basket",
+     "group": "Take home"
+    },
+    {
+     "slug": "checkout",
+     "label": "Checkout",
+     "group": "Take home"
+    },
+    {
+     "slug": "pricing",
+     "label": "Gift cards",
+     "group": "Take home"
+    },
+    {
+     "slug": "contact",
+     "label": "Find us",
+     "group": "Come over"
+    },
+    {
+     "slug": "faq",
+     "label": "Before you come",
+     "group": "Come over"
     },
     {
      "slug": "careers",
-     "label": "Careers",
-     "group": "Utility"
+     "label": "Work with us",
+     "group": "Come over"
     },
     {
      "slug": "privacy",
-     "label": "Privacy policy",
+     "label": "Privacy",
      "group": "Utility"
     },
     {
@@ -1609,7 +1703,7 @@
     },
     {
      "slug": "coming-soon",
-     "label": "Coming soon",
+     "label": "Closed for the season",
      "group": "Utility"
     }
    ],
@@ -1620,29 +1714,30 @@
    "format": "fragments",
    "tokens": {
     "colors": {
-     "primary": "#1C1917",
-     "secondary": "#44403C",
-     "text": "#292524",
-     "accent": "#A16207",
-     "surface": "#FAFAF9",
-     "border": "#E7E5E4"
+     "primary": "#090a0a",
+     "secondary": "#b9cb3c",
+     "text": "#1a1c1b",
+     "accent": "#97123f",
+     "surface": "#eef0f2",
+     "border": "#c9cdd1"
     },
     "fonts": {
-     "head": "Cormorant Garamond",
-     "body": "EB Garamond"
+     "head": "Sorts Mill Goudy",
+     "body": "Ysabeau Office"
     },
     "tok": {
-     "radius": "0",
-     "hlh": "1.08",
-     "hw": "600",
+     "radius": "0px",
+     "hlh": "1.04",
+     "hw": "400",
      "hcase": "none",
-     "hls": ".01em",
-     "h1": "76px",
-     "h2": "48px",
-     "h3": "28px",
-     "pad": "104px",
-     "ew": "500",
-     "stat": "var(--c-accent)"
+     "hls": "-.012em",
+     "h1": "96px",
+     "h2": "62px",
+     "h3": "32px",
+     "pad": "128px",
+     "ew": "600",
+     "stat": "var(--c-accent)",
+     "fsb": "19px"
     }
    },
    "files": {
@@ -1662,6 +1757,145 @@
    "domain": "website"
   },
   {
+   "id": "template:hap-lok",
+   "kind": "template",
+   "slug": "hap-lok",
+   "name": "Hap Lok Lau",
+   "name_zh": "合乐楼",
+   "tracks": [
+    "web",
+    "elementor"
+   ],
+   "local_only": false,
+   "summary": "Chinese restaurant seen from above: choose how many people and the round table fills with real dishes, a turntable you can spin, a menu that opens like a book.",
+   "summary_zh": "中餐厅：选几个人，圆桌就摆好菜，可以转、可以换",
+   "tags": [
+    "booking",
+    "restaurant",
+    "retro"
+   ],
+   "types": [
+    "booking"
+   ],
+   "industries": [
+    "restaurant"
+   ],
+   "styles": [
+    "retro"
+   ],
+   "page_count": 12,
+   "pages": [
+    {
+     "slug": "home",
+     "label": "Home",
+     "group": "Eat"
+    },
+    {
+     "slug": "menu",
+     "label": "Menu book",
+     "group": "Eat"
+    },
+    {
+     "slug": "table",
+     "label": "Build your table",
+     "group": "Eat"
+    },
+    {
+     "slug": "sets",
+     "label": "Set tables",
+     "group": "Eat"
+    },
+    {
+     "slug": "roast",
+     "label": "Roast shop",
+     "group": "Eat"
+    },
+    {
+     "slug": "rooms",
+     "label": "Private rooms",
+     "group": "Come over"
+    },
+    {
+     "slug": "reservations",
+     "label": "Book a table",
+     "group": "Come over"
+    },
+    {
+     "slug": "about",
+     "label": "About us",
+     "group": "The house"
+    },
+    {
+     "slug": "visit",
+     "label": "Find us",
+     "group": "Come over"
+    },
+    {
+     "slug": "faq",
+     "label": "Questions",
+     "group": "The house"
+    },
+    {
+     "slug": "privacy",
+     "label": "Privacy",
+     "group": "Utility"
+    },
+    {
+     "slug": "404",
+     "label": "404 error",
+     "group": "Utility"
+    }
+   ],
+   "needs": [
+    "免费"
+   ],
+   "license": "库内自有",
+   "format": "fragments",
+   "tokens": {
+    "colors": {
+     "primary": "#1f4a3f",
+     "secondary": "#efb9ae",
+     "text": "#2b211c",
+     "accent": "#b5301f",
+     "surface": "#fbf4ec",
+     "border": "#e4d4c5"
+    },
+    "fonts": {
+     "head": "Chonburi",
+     "body": "Commissioner"
+    },
+    "tok": {
+     "hlh": "1.1",
+     "hw": "400",
+     "hcase": "none",
+     "hls": "-.005em",
+     "h1": "76px",
+     "h2": "44px",
+     "h3": "25px",
+     "pad": "104px",
+     "ew": "600",
+     "stat": "var(--c-accent)",
+     "radius": "6px",
+     "fsb": "16.5px"
+    }
+   },
+   "files": {
+    "dir": "library/templates/hap-lok",
+    "meta": "library/templates/hap-lok/template.json",
+    "doc": "library/templates/hap-lok/TEMPLATE.md",
+    "pages": "library/templates/hap-lok/pages",
+    "design_doc": "library/styles/hap-lok/DESIGN.md"
+   },
+   "api": {
+    "full": "/api/website/templates/food/hap-lok/hap-lok.json",
+    "site_json": "/api/website/templates/food/hap-lok/hap-lok.site.json",
+    "html_zip": "/api/website/templates/food/hap-lok/hap-lok-html-site.zip",
+    "php_zip": "/api/website/templates/food/hap-lok/hap-lok-php-site.zip"
+   },
+   "preview": "/#/template/hap-lok",
+   "domain": "website"
+  },
+  {
    "id": "template:boutique-rose",
    "kind": "template",
    "slug": "boutique-rose",
@@ -1677,9 +1911,7 @@
    "tags": [
     "ecommerce",
     "fashion",
-    "elegant",
-    "editorial",
-    "minimal"
+    "elegant"
    ],
    "types": [
     "ecommerce"
@@ -1688,9 +1920,7 @@
     "fashion"
    ],
    "styles": [
-    "elegant",
-    "editorial",
-    "minimal"
+    "elegant"
    ],
    "page_count": 24,
    "pages": [
@@ -1878,21 +2108,17 @@
    "summary_zh": "超大黑字占满首屏，一开口就很有态度",
    "tags": [
     "portfolio",
-    "company",
     "agency",
-    "bold",
-    "typographic"
+    "bold"
    ],
    "types": [
-    "portfolio",
-    "company"
+    "portfolio"
    ],
    "industries": [
     "agency"
    ],
    "styles": [
-    "bold",
-    "typographic"
+    "bold"
    ],
    "page_count": 24,
    "pages": [
@@ -2081,21 +2307,17 @@
    "summary_zh": "报纸式分栏，头条和次要新闻分得清楚",
    "tags": [
     "blog",
-    "company",
     "media",
-    "editorial",
-    "typographic"
+    "editorial"
    ],
    "types": [
-    "blog",
-    "company"
+    "blog"
    ],
    "industries": [
     "media"
    ],
    "styles": [
-    "editorial",
-    "typographic"
+    "editorial"
    ],
    "page_count": 25,
    "pages": [
@@ -2278,163 +2500,130 @@
    "id": "template:restaurant-warm",
    "kind": "template",
    "slug": "restaurant-warm",
-   "name": "Restaurant Warm",
+   "name": "Kopi & Kaya",
    "name_zh": "温暖餐饮",
    "tracks": [
     "web",
     "elementor"
    ],
    "local_only": false,
-   "summary": "Family kitchen: dotted-stitch header with live open/closed pill, an interactive rice-set builder and a spice-dot menu.",
-   "summary_zh": "客人可以自己配一份饭，马上看到价钱",
+   "summary": "A kopitiam seen from above: every section is a table top and the plates stand straight on it. The flowers come off the old coffee cup and go on the walls, the footer and the gift cards.",
+   "summary_zh": "马来西亚老咖啡店：每一段是一张桌面，可以自己点一杯 kopi、自己配一盘椰浆饭，马上看到样子和价钱",
    "tags": [
-    "company",
-    "landing",
-    "ecommerce",
+    "booking",
     "restaurant",
-    "warm",
-    "playful",
-    "organic"
+    "warm"
    ],
    "types": [
-    "company",
-    "landing",
-    "ecommerce"
+    "booking"
    ],
    "industries": [
     "restaurant"
    ],
    "styles": [
-    "warm",
-    "playful",
-    "organic"
+    "warm"
    ],
-   "page_count": 25,
+   "page_count": 20,
    "pages": [
     {
      "slug": "home",
      "label": "Home",
-     "group": "Main"
-    },
-    {
-     "slug": "about",
-     "label": "About",
-     "group": "Main"
-    },
-    {
-     "slug": "services",
-     "label": "Catering",
-     "group": "Main"
-    },
-    {
-     "slug": "service",
-     "label": "Single service",
-     "group": "Main"
-    },
-    {
-     "slug": "pricing",
-     "label": "Catering Packages",
-     "group": "Main"
-    },
-    {
-     "slug": "contact",
-     "label": "Contact",
-     "group": "Main"
-    },
-    {
-     "slug": "shop",
-     "label": "Order Online",
-     "group": "Shop"
-    },
-    {
-     "slug": "product",
-     "label": "Single Dish",
-     "group": "Shop"
-    },
-    {
-     "slug": "cart",
-     "label": "Cart",
-     "group": "Shop"
-    },
-    {
-     "slug": "checkout",
-     "label": "Checkout",
-     "group": "Shop"
-    },
-    {
-     "slug": "testimonials",
-     "label": "Testimonials",
-     "group": "Proof"
-    },
-    {
-     "slug": "team",
-     "label": "Team",
-     "group": "Proof"
-    },
-    {
-     "slug": "projects",
-     "label": "Our Dishes",
-     "group": "Proof"
-    },
-    {
-     "slug": "project",
-     "label": "Dish story",
-     "group": "Proof"
-    },
-    {
-     "slug": "gallery",
-     "label": "Gallery",
-     "group": "Proof"
-    },
-    {
-     "slug": "blog",
-     "label": "Stories",
-     "group": "Content"
-    },
-    {
-     "slug": "post",
-     "label": "Single post",
-     "group": "Content"
-    },
-    {
-     "slug": "faq",
-     "label": "FAQ",
-     "group": "Content"
+     "group": "Eat and drink"
     },
     {
      "slug": "menu",
      "label": "Menu",
-     "group": "Special"
+     "group": "Eat and drink"
+    },
+    {
+     "slug": "kopi",
+     "label": "How to order kopi",
+     "group": "Eat and drink"
     },
     {
      "slug": "reservations",
-     "label": "Book a table",
-     "group": "Special"
+     "label": "Keep a table",
+     "group": "Eat and drink"
     },
     {
      "slug": "catering",
      "label": "Catering",
-     "group": "Special"
+     "group": "Eat and drink"
+    },
+    {
+     "slug": "shop",
+     "label": "To take away",
+     "group": "Take away"
+    },
+    {
+     "slug": "product",
+     "label": "Dish",
+     "group": "Take away"
+    },
+    {
+     "slug": "cart",
+     "label": "Your order",
+     "group": "Take away"
+    },
+    {
+     "slug": "checkout",
+     "label": "Pick-up",
+     "group": "Take away"
+    },
+    {
+     "slug": "pricing",
+     "label": "Kopi cards",
+     "group": "Take away"
+    },
+    {
+     "slug": "about",
+     "label": "Our story",
+     "group": "The shop"
+    },
+    {
+     "slug": "gallery",
+     "label": "A day at the shop",
+     "group": "The shop"
+    },
+    {
+     "slug": "contact",
+     "label": "Find us",
+     "group": "The shop"
+    },
+    {
+     "slug": "blog",
+     "label": "Stories",
+     "group": "The shop"
+    },
+    {
+     "slug": "post",
+     "label": "Story",
+     "group": "The shop"
+    },
+    {
+     "slug": "faq",
+     "label": "Questions",
+     "group": "The shop"
     },
     {
      "slug": "careers",
-     "label": "Careers",
-     "group": "Utility"
+     "label": "Work with us",
+     "group": "The shop"
     },
     {
      "slug": "privacy",
-     "label": "Privacy policy",
-     "group": "Utility"
+     "label": "Privacy",
+     "group": "More"
     },
     {
      "slug": "404",
-     "label": "404 error",
-     "group": "Utility"
+     "label": "Page not found",
+     "group": "More"
     },
     {
      "slug": "coming-soon",
-     "label": "Coming soon",
-     "group": "Utility"
+     "label": "Second shop",
+     "group": "More"
     }
    ],
    "needs": [
@@ -2444,29 +2633,30 @@
    "format": "fragments",
    "tokens": {
     "colors": {
-     "primary": "#a31f2e",
-     "secondary": "#5c7a3a",
-     "text": "#2d1a12",
-     "accent": "#f4b942",
-     "surface": "#fff7e6",
-     "border": "#ecd9b0"
+     "primary": "#2b140c",
+     "secondary": "#8fc1de",
+     "text": "#2b140c",
+     "accent": "#cf2f1b",
+     "surface": "#f3f3f1",
+     "border": "#cfd3d4"
     },
     "fonts": {
-     "head": "Bree Serif",
-     "body": "Mukta"
+     "head": "Bowlby One",
+     "body": "Anek Latin"
     },
     "tok": {
-     "hlh": "1.1",
+     "radius": "8px",
+     "hlh": "1",
      "hw": "400",
      "hcase": "none",
-     "hls": "0",
-     "h1": "84px",
-     "h2": "44px",
-     "h3": "24px",
-     "pad": "76px",
+     "hls": "-.005em",
+     "h1": "124px",
+     "h2": "76px",
+     "h3": "30px",
+     "pad": "112px",
      "ew": "700",
-     "stat": "var(--c-primary)",
-     "radius": "22px"
+     "stat": "var(--c-accent)",
+     "fsb": "18.5px"
     }
    },
    "files": {
@@ -2500,23 +2690,17 @@
    "summary_zh": "工程进度表放在首屏，工期和预算一起算",
    "tags": [
     "company",
-    "landing",
     "construction",
-    "bold",
-    "corporate",
-    "geometric"
+    "bold"
    ],
    "types": [
-    "company",
-    "landing"
+    "company"
    ],
    "industries": [
     "construction"
    ],
    "styles": [
-    "bold",
-    "corporate",
-    "geometric"
+    "bold"
    ],
    "page_count": 21,
    "pages": [
@@ -2688,26 +2872,18 @@
    "summary": "Strength gym: pulsing live-count header, class board with spots-left bars you can book, and a heart-rate zone calculator driven by an age slider.",
    "summary_zh": "今天有什么课、剩几个位子，一眼看完",
    "tags": [
-    "company",
-    "landing",
-    "ecommerce",
+    "booking",
     "fitness",
-    "bold",
-    "dark",
-    "geometric"
+    "bold"
    ],
    "types": [
-    "company",
-    "landing",
-    "ecommerce"
+    "booking"
    ],
    "industries": [
     "fitness"
    ],
    "styles": [
-    "bold",
-    "dark",
-    "geometric"
+    "bold"
    ],
    "page_count": 24,
    "pages": [
@@ -2895,25 +3071,17 @@
    "summary_zh": "白底技术风，首屏直接试用接口",
    "tags": [
     "landing",
-    "company",
     "tech",
-    "saas",
-    "minimal",
-    "typographic",
-    "editorial"
+    "minimal"
    ],
    "types": [
-    "landing",
-    "company"
+    "landing"
    ],
    "industries": [
-    "tech",
-    "saas"
+    "tech"
    ],
    "styles": [
-    "minimal",
-    "typographic",
-    "editorial"
+    "minimal"
    ],
    "page_count": 22,
    "pages": [
@@ -3091,23 +3259,17 @@
    "summary_zh": "先搜房子，旁边就能算每月供多少",
    "tags": [
     "company",
-    "landing",
     "realestate",
-    "corporate",
-    "editorial",
-    "warm"
+    "corporate"
    ],
    "types": [
-    "company",
-    "landing"
+    "company"
    ],
    "industries": [
     "realestate"
    ],
    "styles": [
-    "corporate",
-    "editorial",
-    "warm"
+    "corporate"
    ],
    "page_count": 24,
    "pages": [
@@ -3281,199 +3443,6 @@
    "domain": "website"
   },
   {
-   "id": "template:lens-light",
-   "kind": "template",
-   "slug": "lens-light",
-   "name": "Lens & Light",
-   "name_zh": "镜头与光",
-   "tracks": [
-    "web",
-    "elementor"
-   ],
-   "local_only": false,
-   "summary": "Proof-sheet photographer portfolio: numbered contact-sheet frames that colour on hover, click-to-pull large frame with EXIF panel, mono caption typography.",
-   "summary_zh": "像摄影底片一样排作品，点一格放大看",
-   "tags": [
-    "portfolio",
-    "photography",
-    "typographic"
-   ],
-   "types": [
-    "portfolio"
-   ],
-   "industries": [
-    "photography"
-   ],
-   "styles": [
-    "typographic"
-   ],
-   "page_count": 23,
-   "pages": [
-    {
-     "slug": "home",
-     "label": "Home",
-     "group": "Main"
-    },
-    {
-     "slug": "about",
-     "label": "About",
-     "group": "Main"
-    },
-    {
-     "slug": "services",
-     "label": "Services",
-     "group": "Main"
-    },
-    {
-     "slug": "service",
-     "label": "Single Service",
-     "group": "Main"
-    },
-    {
-     "slug": "pricing",
-     "label": "Packages",
-     "group": "Main"
-    },
-    {
-     "slug": "contact",
-     "label": "Contact",
-     "group": "Main"
-    },
-    {
-     "slug": "shop",
-     "label": "Prints",
-     "group": "Shop"
-    },
-    {
-     "slug": "product",
-     "label": "Single Print",
-     "group": "Shop"
-    },
-    {
-     "slug": "cart",
-     "label": "Cart",
-     "group": "Shop"
-    },
-    {
-     "slug": "checkout",
-     "label": "Checkout",
-     "group": "Shop"
-    },
-    {
-     "slug": "testimonials",
-     "label": "Testimonials",
-     "group": "Proof"
-    },
-    {
-     "slug": "team",
-     "label": "Team",
-     "group": "Proof"
-    },
-    {
-     "slug": "projects",
-     "label": "Portfolio",
-     "group": "Proof"
-    },
-    {
-     "slug": "project",
-     "label": "Single Gallery",
-     "group": "Proof"
-    },
-    {
-     "slug": "gallery",
-     "label": "Gallery",
-     "group": "Proof"
-    },
-    {
-     "slug": "blog",
-     "label": "Journal",
-     "group": "Content"
-    },
-    {
-     "slug": "post",
-     "label": "Single post",
-     "group": "Content"
-    },
-    {
-     "slug": "faq",
-     "label": "FAQ",
-     "group": "Content"
-    },
-    {
-     "slug": "booking",
-     "label": "Book a shoot",
-     "group": "Special"
-    },
-    {
-     "slug": "careers",
-     "label": "Careers",
-     "group": "Utility"
-    },
-    {
-     "slug": "privacy",
-     "label": "Privacy policy",
-     "group": "Utility"
-    },
-    {
-     "slug": "404",
-     "label": "404 error",
-     "group": "Utility"
-    },
-    {
-     "slug": "coming-soon",
-     "label": "Coming soon",
-     "group": "Utility"
-    }
-   ],
-   "needs": [
-    "免费"
-   ],
-   "license": "库内自有",
-   "format": "fragments",
-   "tokens": {
-    "colors": {
-     "primary": "#151413",
-     "secondary": "#8c877b",
-     "text": "#24221f",
-     "accent": "#d6322a",
-     "surface": "#f1efe9",
-     "border": "#d4d0c5"
-    },
-    "fonts": {
-     "head": "DM Mono",
-     "body": "Albert Sans"
-    },
-    "tok": {
-     "hlh": "1",
-     "hw": "500",
-     "hcase": "uppercase",
-     "hls": "-.02em",
-     "h1": "88px",
-     "h2": "44px",
-     "h3": "22px",
-     "pad": "80px",
-     "ew": "500",
-     "stat": "var(--c-accent)",
-     "radius": "0"
-    }
-   },
-   "files": {
-    "dir": "library/templates/lens-light",
-    "meta": "library/templates/lens-light/template.json",
-    "doc": "library/templates/lens-light/TEMPLATE.md",
-    "pages": "library/templates/lens-light/pages",
-    "design_doc": "library/styles/lens-light/DESIGN.md"
-   },
-   "api": {
-    "full": "/api/website/templates/creative-media/lens-light/lens-light.json",
-    "site_json": "/api/website/templates/creative-media/lens-light/lens-light.site.json",
-    "html_zip": "/api/website/templates/creative-media/lens-light/lens-light-html-site.zip",
-    "php_zip": "/api/website/templates/creative-media/lens-light/lens-light-php-site.zip"
-   },
-   "preview": "/#/template/lens-light",
-   "domain": "website"
-  },
-  {
    "id": "template:dental-care",
    "kind": "template",
    "slug": "dental-care",
@@ -3487,26 +3456,18 @@
    "summary": "Appointment-first dental site: booking bar under the headline with earliest slots, before/after slider, tick-box cost guide and initial-avatar dentists.",
    "summary_zh": "标题下面就能挑看诊时段",
    "tags": [
-    "company",
-    "landing",
+    "booking",
     "medical",
-    "health",
-    "minimal",
-    "pastel",
-    "playful"
+    "minimal"
    ],
    "types": [
-    "company",
-    "landing"
+    "booking"
    ],
    "industries": [
-    "medical",
-    "health"
+    "medical"
    ],
    "styles": [
-    "minimal",
-    "pastel",
-    "playful"
+    "minimal"
    ],
    "page_count": 19,
    "pages": [
@@ -3668,26 +3629,18 @@
    "summary": "1950s diner: chequerboard band, red counter header, tap-to-order printed receipt pad with serrated edge and milkshake of the month.",
    "summary_zh": "美式老餐馆，点餐会写进一张小票",
    "tags": [
-    "company",
-    "landing",
-    "ecommerce",
+    "booking",
     "restaurant",
-    "retro",
-    "playful",
-    "bold"
+    "retro"
    ],
    "types": [
-    "company",
-    "landing",
-    "ecommerce"
+    "booking"
    ],
    "industries": [
     "restaurant"
    ],
    "styles": [
-    "retro",
-    "playful",
-    "bold"
+    "retro"
    ],
    "page_count": 24,
    "pages": [
@@ -3874,24 +3827,18 @@
    "summary": "Tuition centre with folder-tab nav and a hands-on weekly timetable builder that totals classes and monthly fee, plus a one-page parent report.",
    "summary_zh": "家长自己排课表，学费当场算出来",
    "tags": [
-    "landing",
-    "company",
+    "course",
     "education",
-    "bold",
-    "geometric",
-    "minimal"
+    "playful"
    ],
    "types": [
-    "landing",
-    "company"
+    "course"
    ],
    "industries": [
     "education"
    ],
    "styles": [
-    "bold",
-    "geometric",
-    "minimal"
+    "playful"
    ],
    "page_count": 20,
    "pages": [
@@ -4058,25 +4005,17 @@
    "summary": "Skin-first beauty brand: arch-shaped shade finder that recolours a swatch by undertone and depth, arch product frames and an announcement bar.",
    "summary_zh": "拉一下滑杆就找到自己的粉底色号",
    "tags": [
-    "company",
     "ecommerce",
     "beauty",
-    "fashion",
-    "playful",
-    "pastel",
     "elegant"
    ],
    "types": [
-    "company",
     "ecommerce"
    ],
    "industries": [
-    "beauty",
-    "fashion"
+    "beauty"
    ],
    "styles": [
-    "playful",
-    "pastel",
     "elegant"
    ],
    "page_count": 25,
@@ -4270,21 +4209,17 @@
    "summary_zh": "用材质色板讲空间，安静耐看",
    "tags": [
     "portfolio",
-    "company",
     "interior",
-    "minimal",
-    "organic"
+    "minimal"
    ],
    "types": [
-    "portfolio",
-    "company"
+    "portfolio"
    ],
    "industries": [
     "interior"
    ],
    "styles": [
-    "minimal",
-    "organic"
+    "minimal"
    ],
    "page_count": 21,
    "pages": [
@@ -4456,26 +4391,18 @@
    "summary": "Chunky, loud esports and gaming-cafe theme: lilac, bubblegum and violet with big rounded type.",
    "summary_zh": "紫色电竞风，标题又大又吵",
    "tags": [
-    "landing",
-    "company",
-    "ecommerce",
+    "booking",
     "gaming",
-    "playful",
-    "neobrutal",
-    "maximal"
+    "bold"
    ],
    "types": [
-    "landing",
-    "company",
-    "ecommerce"
+    "booking"
    ],
    "industries": [
     "gaming"
    ],
    "styles": [
-    "playful",
-    "neobrutal",
-    "maximal"
+    "bold"
    ],
    "page_count": 25,
    "pages": [
@@ -4667,23 +4594,17 @@
    "summary": "Warm light coworking site: floating pill nav, a clickable floor plan with prices, membership 'keys' and a week-at-a-glance events strip.",
    "summary_zh": "在平面图上点座位，价钱跟着出来",
    "tags": [
-    "landing",
-    "company",
+    "booking",
     "coworking",
-    "tech",
-    "playful",
     "warm"
    ],
    "types": [
-    "landing",
-    "company"
+    "booking"
    ],
    "industries": [
-    "coworking",
-    "tech"
+    "coworking"
    ],
    "styles": [
-    "playful",
     "warm"
    ],
    "page_count": 22,
@@ -4862,25 +4783,17 @@
    "summary_zh": "像一张聚会程序单，适合教会和社区",
    "tags": [
     "company",
-    "blog",
     "faith",
-    "nonprofit",
-    "warm",
-    "editorial",
-    "minimal"
+    "warm"
    ],
    "types": [
-    "company",
-    "blog"
+    "company"
    ],
    "industries": [
-    "faith",
-    "nonprofit"
+    "faith"
    ],
    "styles": [
-    "warm",
-    "editorial",
-    "minimal"
+    "warm"
    ],
    "page_count": 20,
    "pages": [
@@ -5047,21 +4960,17 @@
    "summary": "Farm shop: crate-edge double rules, a veg-box builder that lists what is in season this month, and a 12-month harvest calendar with the current month marked.",
    "summary_zh": "自己配一箱蔬菜，列出当季有什么",
    "tags": [
-    "company",
     "ecommerce",
     "agriculture",
-    "organic",
     "warm"
    ],
    "types": [
-    "company",
     "ecommerce"
    ],
    "industries": [
     "agriculture"
    ],
    "styles": [
-    "organic",
     "warm"
    ],
    "page_count": 26,
@@ -5260,23 +5169,17 @@
    "summary_zh": "首屏输入单号就能查包裹",
    "tags": [
     "company",
-    "landing",
     "logistics",
-    "corporate",
-    "futuristic",
-    "bold"
+    "corporate"
    ],
    "types": [
-    "company",
-    "landing"
+    "company"
    ],
    "industries": [
     "logistics"
    ],
    "styles": [
-    "corporate",
-    "futuristic",
-    "bold"
+    "corporate"
    ],
    "page_count": 23,
    "pages": [
@@ -5458,24 +5361,18 @@
    "summary": "Pet care with a tilted polaroid wall of pets, pill nav with dotted underline, monthly care-plan cards and a pet-age calculator.",
    "summary_zh": "一排宠物拍立得照片，亲切好玩",
    "tags": [
-    "company",
-    "landing",
+    "booking",
     "pets",
-    "playful",
-    "warm",
-    "pastel"
+    "playful"
    ],
    "types": [
-    "company",
-    "landing"
+    "booking"
    ],
    "industries": [
     "pets"
    ],
    "styles": [
-    "playful",
-    "warm",
-    "pastel"
+    "playful"
    ],
    "page_count": 25,
    "pages": [
@@ -5667,26 +5564,18 @@
    "summary": "Handyman service: phone bar header, a three-tap job estimator that returns a price range, and job-ticket price cards with punched edges.",
    "summary_zh": "点三下就知道维修大概多少钱",
    "tags": [
-    "company",
-    "landing",
+    "booking",
     "homeservices",
-    "construction",
-    "playful",
-    "bold",
-    "warm"
+    "bold"
    ],
    "types": [
-    "company",
-    "landing"
+    "booking"
    ],
    "industries": [
-    "homeservices",
-    "construction"
+    "homeservices"
    ],
    "styles": [
-    "playful",
-    "bold",
-    "warm"
+    "bold"
    ],
    "page_count": 25,
    "pages": [
@@ -5879,23 +5768,17 @@
    "summary_zh": "办事项目排在最前面，字体可以放大",
    "tags": [
     "company",
-    "blog",
     "government",
-    "corporate",
-    "minimal",
-    "typographic"
+    "corporate"
    ],
    "types": [
-    "company",
-    "blog"
+    "company"
    ],
    "industries": [
     "government"
    ],
    "styles": [
-    "corporate",
-    "minimal",
-    "typographic"
+    "corporate"
    ],
    "page_count": 21,
    "pages": [
@@ -6068,23 +5951,17 @@
    "summary_zh": "捐多少钱能帮到什么，写得很具体",
    "tags": [
     "company",
-    "landing",
     "nonprofit",
-    "warm",
-    "editorial",
-    "minimal"
+    "warm"
    ],
    "types": [
-    "company",
-    "landing"
+    "company"
    ],
    "industries": [
     "nonprofit"
    ],
    "styles": [
-    "warm",
-    "editorial",
-    "minimal"
+    "warm"
    ],
    "page_count": 18,
    "pages": [
@@ -6242,23 +6119,17 @@
    "summary_zh": "整个首屏就是一张喜帖，带倒数日期",
    "tags": [
     "company",
-    "landing",
     "events",
-    "elegant",
-    "minimal",
-    "organic"
+    "elegant"
    ],
    "types": [
-    "company",
-    "landing"
+    "company"
    ],
    "industries": [
     "events"
    ],
    "styles": [
-    "elegant",
-    "minimal",
-    "organic"
+    "elegant"
    ],
    "page_count": 23,
    "pages": [
@@ -6440,23 +6311,17 @@
    "summary": "Small-group travel: boarding-pass header, clickable route map with day-by-day stops, pace/type filters and a departures table with seats left.",
    "summary_zh": "点路线图上的站，看每天去哪里",
    "tags": [
-    "company",
-    "landing",
-    "ecommerce",
+    "booking",
     "travel",
-    "warm",
     "retro"
    ],
    "types": [
-    "company",
-    "landing",
-    "ecommerce"
+    "booking"
    ],
    "industries": [
     "travel"
    ],
    "styles": [
-    "warm",
     "retro"
    ],
    "page_count": 23,
@@ -6640,21 +6505,17 @@
    "summary_zh": "勾两台车就能并排比较规格",
    "tags": [
     "company",
-    "ecommerce",
     "automotive",
-    "corporate",
-    "futuristic"
+    "corporate"
    ],
    "types": [
-    "company",
-    "ecommerce"
+    "company"
    ],
    "industries": [
     "automotive"
    ],
    "styles": [
-    "corporate",
-    "futuristic"
+    "corporate"
    ],
    "page_count": 24,
    "pages": [
@@ -6843,9 +6704,7 @@
    "tags": [
     "company",
     "legal",
-    "editorial",
-    "corporate",
-    "typographic"
+    "editorial"
    ],
    "types": [
     "company"
@@ -6854,9 +6713,7 @@
     "legal"
    ],
    "styles": [
-    "editorial",
-    "corporate",
-    "typographic"
+    "editorial"
    ],
    "page_count": 19,
    "pages": [
@@ -7018,24 +6875,18 @@
    "summary": "Record-label shop with a CSS turntable that spins with 33/45 RPM, a sideways scroll record crate with price stickers and catalogue-number rows.",
    "summary_zh": "会转的黑胶唱机，加一箱可以翻的唱片",
    "tags": [
-    "portfolio",
     "ecommerce",
     "music",
-    "neobrutal",
-    "playful",
-    "retro"
+    "bold"
    ],
    "types": [
-    "portfolio",
     "ecommerce"
    ],
    "industries": [
     "music"
    ],
    "styles": [
-    "neobrutal",
-    "playful",
-    "retro"
+    "bold"
    ],
    "page_count": 24,
    "pages": [
@@ -7224,20 +7075,16 @@
    "tags": [
     "ecommerce",
     "furniture",
-    "interior",
-    "minimal",
-    "organic"
+    "warm"
    ],
    "types": [
     "ecommerce"
    ],
    "industries": [
-    "furniture",
-    "interior"
+    "furniture"
    ],
    "styles": [
-    "minimal",
-    "organic"
+    "warm"
    ],
    "page_count": 13,
    "pages": [
@@ -7371,20 +7218,16 @@
    "tags": [
     "ecommerce",
     "furniture",
-    "interior",
-    "dark",
-    "maximal"
+    "dark"
    ],
    "types": [
     "ecommerce"
    ],
    "industries": [
-    "furniture",
-    "interior"
+    "furniture"
    ],
    "styles": [
-    "dark",
-    "maximal"
+    "dark"
    ],
    "page_count": 13,
    "pages": [
@@ -7518,8 +7361,7 @@
    "tags": [
     "ecommerce",
     "furniture",
-    "playful",
-    "maximal"
+    "playful"
    ],
    "types": [
     "ecommerce"
@@ -7528,8 +7370,7 @@
     "furniture"
    ],
    "styles": [
-    "playful",
-    "maximal"
+    "playful"
    ],
    "page_count": 13,
    "pages": [
@@ -7663,23 +7504,17 @@
    "summary_zh": "金线框和罗马数字，适合订制家具",
    "tags": [
     "company",
-    "ecommerce",
     "furniture",
-    "interior",
-    "elegant",
-    "editorial"
+    "elegant"
    ],
    "types": [
-    "company",
-    "ecommerce"
+    "company"
    ],
    "industries": [
-    "furniture",
-    "interior"
+    "furniture"
    ],
    "styles": [
-    "elegant",
-    "editorial"
+    "elegant"
    ],
    "page_count": 13,
    "pages": [
@@ -7813,22 +7648,16 @@
    "tags": [
     "ecommerce",
     "sports",
-    "fitness",
-    "neobrutal",
-    "bold",
-    "maximal"
+    "bold"
    ],
    "types": [
     "ecommerce"
    ],
    "industries": [
-    "sports",
-    "fitness"
+    "sports"
    ],
    "styles": [
-    "neobrutal",
-    "bold",
-    "maximal"
+    "bold"
    ],
    "page_count": 12,
    "pages": [
@@ -7957,18 +7786,16 @@
    "tags": [
     "ecommerce",
     "sports",
-    "travel",
-    "organic"
+    "warm"
    ],
    "types": [
     "ecommerce"
    ],
    "industries": [
-    "sports",
-    "travel"
+    "sports"
    ],
    "styles": [
-    "organic"
+    "warm"
    ],
    "page_count": 13,
    "pages": [
@@ -8102,19 +7929,15 @@
    "tags": [
     "ecommerce",
     "sports",
-    "tech",
-    "dark",
     "futuristic"
    ],
    "types": [
     "ecommerce"
    ],
    "industries": [
-    "sports",
-    "tech"
+    "sports"
    ],
    "styles": [
-    "dark",
     "futuristic"
    ],
    "page_count": 13,
@@ -8247,24 +8070,18 @@
    "summary": "Editorial design-and-build renovation studio: magazine masthead, project index with spec lists, before/after slider and an open investment guide.",
    "summary_zh": "装修案例排成杂志，字大图大",
    "tags": [
-    "company",
     "portfolio",
     "interior",
-    "construction",
-    "editorial",
-    "typographic"
+    "editorial"
    ],
    "types": [
-    "company",
     "portfolio"
    ],
    "industries": [
-    "interior",
-    "construction"
+    "interior"
    ],
    "styles": [
-    "editorial",
-    "typographic"
+    "editorial"
    ],
    "page_count": 12,
    "pages": [
@@ -8393,21 +8210,15 @@
    "tags": [
     "company",
     "construction",
-    "homeservices",
-    "typographic",
-    "geometric",
     "futuristic"
    ],
    "types": [
     "company"
    ],
    "industries": [
-    "construction",
-    "homeservices"
+    "construction"
    ],
    "styles": [
-    "typographic",
-    "geometric",
     "futuristic"
    ],
    "page_count": 12,
@@ -8536,22 +8347,16 @@
    "summary_zh": "粉色和紫色的居家改造，配套价格公开",
    "tags": [
     "company",
-    "landing",
     "homeservices",
-    "interior",
-    "pastel",
     "playful"
    ],
    "types": [
-    "company",
-    "landing"
+    "company"
    ],
    "industries": [
-    "homeservices",
-    "interior"
+    "homeservices"
    ],
    "styles": [
-    "pastel",
     "playful"
    ],
    "page_count": 11,
@@ -8674,24 +8479,18 @@
    "summary": "Warm hand-drawn Thai massage site: arched photography, dotted-leader treatment menu, therapist profiles and gift vouchers.",
    "summary_zh": "拱形照片和点线价目表，温暖有手感",
    "tags": [
-    "company",
-    "landing",
+    "booking",
     "massage",
-    "health",
-    "warm",
-    "organic"
+    "warm"
    ],
    "types": [
-    "company",
-    "landing"
+    "booking"
    ],
    "industries": [
-    "massage",
-    "health"
+    "massage"
    ],
    "styles": [
-    "warm",
-    "organic"
+    "warm"
    ],
    "page_count": 12,
    "pages": [
@@ -8818,26 +8617,18 @@
    "summary": "Minimal Japanese reflexology studio: fixed vertical sidebar, vertical headline, interactive foot reflex map and course tickets.",
    "summary_zh": "直排日文和竖向导航，留白很多",
    "tags": [
-    "company",
-    "landing",
+    "booking",
     "massage",
-    "health",
-    "japanese",
-    "minimal",
-    "typographic"
+    "japanese"
    ],
    "types": [
-    "company",
-    "landing"
+    "booking"
    ],
    "industries": [
-    "massage",
-    "health"
+    "massage"
    ],
    "styles": [
-    "japanese",
-    "minimal",
-    "typographic"
+    "japanese"
    ],
    "page_count": 11,
    "pages": [
@@ -8959,24 +8750,18 @@
    "summary": "Art deco Chinese medical massage clinic: vermilion hero with radiating gold lines, hanzi cards, master profile and a body-constitution check.",
    "summary_zh": "朱红底加金色放射线，老字号的气派",
    "tags": [
-    "company",
-    "landing",
+    "booking",
     "massage",
-    "health",
-    "elegant",
-    "organic"
+    "retro"
    ],
    "types": [
-    "company",
-    "landing"
+    "booking"
    ],
    "industries": [
-    "massage",
-    "health"
+    "massage"
    ],
    "styles": [
-    "elegant",
-    "organic"
+    "retro"
    ],
    "page_count": 12,
    "pages": [
@@ -9104,21 +8889,17 @@
    "summary_zh": "拱形照片旁边挂着今天出炉的面包",
    "tags": [
     "company",
-    "landing",
     "restaurant",
-    "warm",
-    "playful"
+    "warm"
    ],
    "types": [
-    "company",
-    "landing"
+    "company"
    ],
    "industries": [
     "restaurant"
    ],
    "styles": [
-    "warm",
-    "playful"
+    "warm"
    ],
    "page_count": 10,
    "pages": [
@@ -9235,26 +9016,18 @@
    "summary": "Bold hair-salon site with an arched photo collage, expandable price list, stylist cards with next-available chips and a before/after slider.",
    "summary_zh": "绿色配粉色，发型照片拼成拱形",
    "tags": [
-    "company",
-    "landing",
+    "booking",
     "beauty",
-    "fashion",
-    "bold",
-    "playful",
-    "pastel"
+    "bold"
    ],
    "types": [
-    "company",
-    "landing"
+    "booking"
    ],
    "industries": [
-    "beauty",
-    "fashion"
+    "beauty"
    ],
    "styles": [
-    "bold",
-    "playful",
-    "pastel"
+    "bold"
    ],
    "page_count": 11,
    "pages": [
@@ -9376,24 +9149,18 @@
    "summary": "Honest workshop site with a licence-plate status lookup, size-based service packages and a job-card progress tracker.",
    "summary_zh": "输入车牌就知道车修到哪里",
    "tags": [
-    "company",
+    "booking",
     "automotive",
-    "homeservices",
-    "bold",
-    "corporate",
-    "geometric"
+    "bold"
    ],
    "types": [
-    "company"
+    "booking"
    ],
    "industries": [
-    "automotive",
-    "homeservices"
+    "automotive"
    ],
    "styles": [
-    "bold",
-    "corporate",
-    "geometric"
+    "bold"
    ],
    "page_count": 10,
    "pages": [
@@ -9510,24 +9277,18 @@
    "summary": "Warm homestay booking site with a floating search bar, stay cards with amenity chips, a photo-mosaic detail page and a real availability calendar.",
    "summary_zh": "满版房间照片，直接选日期查空房",
    "tags": [
-    "company",
-    "landing",
+    "booking",
     "travel",
-    "realestate",
-    "warm",
-    "organic"
+    "warm"
    ],
    "types": [
-    "company",
-    "landing"
+    "booking"
    ],
    "industries": [
-    "travel",
-    "realestate"
+    "travel"
    ],
    "styles": [
-    "warm",
-    "organic"
+    "warm"
    ],
    "page_count": 10,
    "pages": [
@@ -9646,21 +9407,15 @@
    "tags": [
     "portfolio",
     "agency",
-    "photography",
-    "minimal",
-    "typographic",
     "editorial"
    ],
    "types": [
     "portfolio"
    ],
    "industries": [
-    "agency",
-    "photography"
+    "agency"
    ],
    "styles": [
-    "minimal",
-    "typographic",
     "editorial"
    ],
    "page_count": 7,
@@ -9765,22 +9520,16 @@
    "tags": [
     "company",
     "finance",
-    "legal",
-    "corporate",
-    "editorial",
-    "minimal"
+    "corporate"
    ],
    "types": [
     "company"
    ],
    "industries": [
-    "finance",
-    "legal"
+    "finance"
    ],
    "styles": [
-    "corporate",
-    "editorial",
-    "minimal"
+    "corporate"
    ],
    "page_count": 11,
    "pages": [
@@ -9902,24 +9651,18 @@
    "summary": "Bilingual TCM clinic site with a herb-drawer cabinet hero, 四诊 consultation flow, one-character condition cards and physician profiles.",
    "summary_zh": "一整面药材抽屉，中英双语",
    "tags": [
-    "company",
-    "landing",
+    "booking",
     "medical",
-    "health",
-    "organic",
-    "minimal"
+    "warm"
    ],
    "types": [
-    "company",
-    "landing"
+    "booking"
    ],
    "industries": [
-    "medical",
-    "health"
+    "medical"
    ],
    "styles": [
-    "organic",
-    "minimal"
+    "warm"
    ],
    "page_count": 10,
    "pages": [
@@ -10037,23 +9780,17 @@
    "summary_zh": "照片铺满整个画面，字放得很轻",
    "tags": [
     "portfolio",
-    "company",
     "events",
-    "photography",
-    "elegant",
-    "minimal"
+    "elegant"
    ],
    "types": [
-    "portfolio",
-    "company"
+    "portfolio"
    ],
    "industries": [
-    "events",
-    "photography"
+    "events"
    ],
    "styles": [
-    "elegant",
-    "minimal"
+    "elegant"
    ],
    "page_count": 9,
    "pages": [
@@ -10167,22 +9904,16 @@
    "tags": [
     "landing",
     "events",
-    "media",
-    "bold",
-    "maximal",
-    "playful"
+    "futuristic"
    ],
    "types": [
     "landing"
    ],
    "industries": [
-    "events",
-    "media"
+    "events"
    ],
    "styles": [
-    "bold",
-    "maximal",
-    "playful"
+    "futuristic"
    ],
    "page_count": 10,
    "pages": [
@@ -10300,23 +10031,17 @@
    "summary_zh": "墨绿底配圆形照片，走精品路线",
    "tags": [
     "ecommerce",
-    "company",
     "pets",
-    "pastel",
-    "minimal",
-    "organic"
+    "elegant"
    ],
    "types": [
-    "ecommerce",
-    "company"
+    "ecommerce"
    ],
    "industries": [
     "pets"
    ],
    "styles": [
-    "pastel",
-    "minimal",
-    "organic"
+    "elegant"
    ],
    "page_count": 10,
    "pages": [
@@ -10434,23 +10159,17 @@
    "summary_zh": "用羽毛球场的线条排版，只有黑白灰",
    "tags": [
     "company",
-    "ecommerce",
     "sports",
-    "minimal",
-    "geometric",
-    "typographic"
+    "minimal"
    ],
    "types": [
-    "company",
-    "ecommerce"
+    "company"
    ],
    "industries": [
     "sports"
    ],
    "styles": [
-    "minimal",
-    "geometric",
-    "typographic"
+    "minimal"
    ],
    "page_count": 9,
    "pages": [
@@ -10564,25 +10283,17 @@
    "summary_zh": "首屏垂下五片蓝染暖帘，每片是一个分类",
    "tags": [
     "ecommerce",
-    "company",
     "fashion",
-    "interior",
-    "japanese",
-    "organic",
-    "typographic"
+    "japanese"
    ],
    "types": [
-    "ecommerce",
-    "company"
+    "ecommerce"
    ],
    "industries": [
-    "fashion",
-    "interior"
+    "fashion"
    ],
    "styles": [
-    "japanese",
-    "organic",
-    "typographic"
+    "japanese"
    ],
    "page_count": 13,
    "pages": [
@@ -10714,26 +10425,18 @@
    "summary": "Japanese night inn: live moon-phase hero behind a shoji lattice, sliding fusuma room panels, kaiseki timeline.",
    "summary_zh": "深夜的格子窗和当天的月相",
    "tags": [
-    "company",
-    "landing",
+    "booking",
     "travel",
-    "health",
-    "japanese",
-    "dark",
-    "elegant"
+    "japanese"
    ],
    "types": [
-    "company",
-    "landing"
+    "booking"
    ],
    "industries": [
-    "travel",
-    "health"
+    "travel"
    ],
    "styles": [
-    "japanese",
-    "dark",
-    "elegant"
+    "japanese"
    ],
    "page_count": 13,
    "pages": [
@@ -10866,23 +10569,17 @@
    "summary_zh": "黑底配红色，适合卖球拍和球鞋",
    "tags": [
     "ecommerce",
-    "company",
     "sports",
-    "bold",
-    "geometric",
-    "playful"
+    "bold"
    ],
    "types": [
-    "ecommerce",
-    "company"
+    "ecommerce"
    ],
    "industries": [
     "sports"
    ],
    "styles": [
-    "bold",
-    "geometric",
-    "playful"
+    "bold"
    ],
    "page_count": 15,
    "pages": [
@@ -11026,23 +10723,17 @@
    "summary_zh": "昭和老咖啡店，菜单板直接当首屏",
    "tags": [
     "company",
-    "landing",
     "restaurant",
-    "japanese",
-    "retro",
-    "warm"
+    "japanese"
    ],
    "types": [
-    "company",
-    "landing"
+    "company"
    ],
    "industries": [
     "restaurant"
    ],
    "styles": [
-    "japanese",
-    "retro",
-    "warm"
+    "japanese"
    ],
    "page_count": 11,
    "pages": [
@@ -11164,22 +10855,18 @@
    "summary": "Japanese martial-arts dojo: brush-drawn enso hero, caution-yellow tape, belt-rank ladder and a filterable weekly timetable.",
    "summary_zh": "毛笔大字配黄色，适合武术馆",
    "tags": [
-    "company",
-    "landing",
+    "booking",
     "fitness",
-    "japanese",
-    "bold"
+    "japanese"
    ],
    "types": [
-    "company",
-    "landing"
+    "booking"
    ],
    "industries": [
     "fitness"
    ],
    "styles": [
-    "japanese",
-    "bold"
+    "japanese"
    ],
    "page_count": 12,
    "pages": [
@@ -11308,9 +10995,7 @@
    "tags": [
     "landing",
     "events",
-    "japanese",
-    "playful",
-    "maximal"
+    "japanese"
    ],
    "types": [
     "landing"
@@ -11319,9 +11004,7 @@
     "events"
    ],
    "styles": [
-    "japanese",
-    "playful",
-    "maximal"
+    "japanese"
    ],
    "page_count": 11,
    "pages": [
@@ -11443,23 +11126,17 @@
    "summary": "Online coding bootcamp platform in an IDE shell: file-tree navigation, terminal hero, git-log roadmap and a live HTML/CSS playground.",
    "summary_zh": "整个网站做成写程序的编辑器",
    "tags": [
-    "landing",
-    "company",
+    "course",
     "coding",
-    "education",
-    "dark",
     "futuristic"
    ],
    "types": [
-    "landing",
-    "company"
+    "course"
    ],
    "industries": [
-    "coding",
-    "education"
+    "coding"
    ],
    "styles": [
-    "dark",
     "futuristic"
    ],
    "page_count": 11,
@@ -11582,23 +11259,17 @@
    "summary": "Swiss-grid online English school: numbered 12-column header, giant wordmark hero, table-row course list and a one-question-at-a-time CEFR level check.",
    "summary_zh": "黑白大字加一点红，干脆利落",
    "tags": [
-    "landing",
-    "company",
+    "course",
     "language",
-    "education",
-    "typographic",
     "minimal"
    ],
    "types": [
-    "landing",
-    "company"
+    "course"
    ],
    "industries": [
-    "language",
-    "education"
+    "language"
    ],
    "styles": [
-    "typographic",
     "minimal"
    ],
    "page_count": 11,
@@ -11721,26 +11392,18 @@
    "summary": "Playful pastel Japanese-learning platform: floating pill nav, kana tile hero, winding learning-path map with tap-to-open units and a hiragana chart with quiz.",
    "summary_zh": "假名方块和学习路线，轻松好亲近",
    "tags": [
-    "landing",
-    "company",
+    "course",
     "language",
-    "education",
-    "japanese",
-    "playful",
-    "pastel"
+    "playful"
    ],
    "types": [
-    "landing",
-    "company"
+    "course"
    ],
    "industries": [
-    "language",
-    "education"
+    "language"
    ],
    "styles": [
-    "japanese",
-    "playful",
-    "pastel"
+    "playful"
    ],
    "page_count": 11,
    "pages": [
@@ -11862,26 +11525,18 @@
    "summary": "Online piano school on sheet-music paper: five-line staff header with notes as nav links, playable on-page keyboard, concert-programme course list and a metronome.",
    "summary_zh": "导航排在五线谱上，琴键可以弹",
    "tags": [
-    "landing",
-    "company",
-    "music",
-    "education",
-    "elegant",
-    "editorial",
-    "typographic"
+    "course",
+    "arts",
+    "elegant"
    ],
    "types": [
-    "landing",
-    "company"
+    "course"
    ],
    "industries": [
-    "music",
-    "education"
+    "arts"
    ],
    "styles": [
-    "elegant",
-    "editorial",
-    "typographic"
+    "elegant"
    ],
    "page_count": 10,
    "pages": [
@@ -11998,26 +11653,18 @@
    "summary": "Online art school as a gallery: symmetric header, hung-works wall with museum labels and filters, numbered studios and a drag-to-compare before/after slider.",
    "summary_zh": "像走进画廊，作品旁边挂说明牌",
    "tags": [
-    "landing",
-    "company",
-    "portfolio",
+    "course",
     "arts",
-    "education",
-    "minimal",
-    "editorial"
+    "minimal"
    ],
    "types": [
-    "landing",
-    "company",
-    "portfolio"
+    "course"
    ],
    "industries": [
-    "arts",
-    "education"
+    "arts"
    ],
    "styles": [
-    "minimal",
-    "editorial"
+    "minimal"
    ],
    "page_count": 10,
    "pages": [
@@ -12134,24 +11781,18 @@
    "summary": "Exam & certification prep dashboard: announcement bar, readiness gauge hero, pass-rate cards, timed practice quiz with explanations and a live study-plan builder.",
    "summary_zh": "首屏就是考试准备度的仪表",
    "tags": [
-    "landing",
-    "company",
+    "course",
     "exam",
-    "education",
-    "corporate",
-    "minimal"
+    "corporate"
    ],
    "types": [
-    "landing",
-    "company"
+    "course"
    ],
    "industries": [
-    "exam",
-    "education"
+    "exam"
    ],
    "styles": [
-    "corporate",
-    "minimal"
+    "corporate"
    ],
    "page_count": 10,
    "pages": [
@@ -12269,23 +11910,17 @@
    "summary_zh": "中餐食谱，还能帮你抽今晚吃什么",
    "tags": [
     "blog",
-    "company",
     "culinary",
-    "restaurant",
-    "warm",
-    "organic"
+    "warm"
    ],
    "types": [
-    "blog",
-    "company"
+    "blog"
    ],
    "industries": [
-    "culinary",
-    "restaurant"
+    "culinary"
    ],
    "styles": [
-    "warm",
-    "organic"
+    "warm"
    ],
    "page_count": 10,
    "pages": [
@@ -12403,25 +12038,17 @@
    "summary_zh": "方格笔记本贴着食谱便条",
    "tags": [
     "blog",
-    "company",
     "culinary",
-    "restaurant",
-    "japanese",
-    "warm",
-    "organic"
+    "japanese"
    ],
    "types": [
-    "blog",
-    "company"
+    "blog"
    ],
    "industries": [
-    "culinary",
-    "restaurant"
+    "culinary"
    ],
    "styles": [
-    "japanese",
-    "warm",
-    "organic"
+    "japanese"
    ],
    "page_count": 10,
    "pages": [
@@ -12539,22 +12166,16 @@
    "summary_zh": "蛋糕插画和糖粒底纹，适合甜点",
    "tags": [
     "blog",
-    "company",
     "culinary",
-    "restaurant",
-    "pastel",
     "playful"
    ],
    "types": [
-    "blog",
-    "company"
+    "blog"
    ],
    "industries": [
-    "culinary",
-    "restaurant"
+    "culinary"
    ],
    "styles": [
-    "pastel",
     "playful"
    ],
    "page_count": 10,
@@ -12673,25 +12294,17 @@
    "summary_zh": "一周菜单排好，购物清单自动合并",
    "tags": [
     "blog",
-    "company",
     "culinary",
-    "lifestyle",
-    "editorial",
-    "warm",
-    "minimal"
+    "warm"
    ],
    "types": [
-    "blog",
-    "company"
+    "blog"
    ],
    "industries": [
-    "culinary",
-    "lifestyle"
+    "culinary"
    ],
    "styles": [
-    "editorial",
-    "warm",
-    "minimal"
+    "warm"
    ],
    "page_count": 10,
    "pages": [
@@ -12809,22 +12422,16 @@
    "summary_zh": "一个大搜索框，生活问题直接查",
    "tags": [
     "blog",
-    "company",
     "lifestyle",
-    "education",
-    "playful",
     "minimal"
    ],
    "types": [
-    "blog",
-    "company"
+    "blog"
    ],
    "industries": [
-    "lifestyle",
-    "education"
+    "lifestyle"
    ],
    "styles": [
-    "playful",
     "minimal"
    ],
    "page_count": 9,
@@ -12938,25 +12545,17 @@
    "summary_zh": "跟着圆圈呼吸，语气很温和",
    "tags": [
     "blog",
-    "company",
     "psychology",
-    "health",
-    "minimal",
-    "organic",
-    "editorial"
+    "warm"
    ],
    "types": [
-    "blog",
-    "company"
+    "blog"
    ],
    "industries": [
-    "psychology",
-    "health"
+    "psychology"
    ],
    "styles": [
-    "minimal",
-    "organic",
-    "editorial"
+    "warm"
    ],
    "page_count": 10,
    "pages": [
@@ -13074,27 +12673,17 @@
    "summary_zh": "酒红色的接案工作台，一周事情摊开看",
    "tags": [
     "landing",
-    "company",
-    "agency",
     "saas",
-    "homeservices",
-    "warm",
-    "organic",
-    "editorial"
+    "warm"
    ],
    "types": [
-    "landing",
-    "company"
+    "landing"
    ],
    "industries": [
-    "agency",
-    "saas",
-    "homeservices"
+    "saas"
    ],
    "styles": [
-    "warm",
-    "organic",
-    "editorial"
+    "warm"
    ],
    "page_count": 9,
    "pages": [
@@ -13193,146 +12782,6 @@
    "domain": "website"
   },
   {
-   "id": "template:job-atlas",
-   "kind": "template",
-   "slug": "job-atlas",
-   "name": "Job Atlas",
-   "name_zh": "职业图鉴",
-   "tracks": [
-    "web",
-    "elementor"
-   ],
-   "local_only": false,
-   "summary": "A field guide to every job: specimen plates for 24 fields, a sundial for the working day, salary ladders, subway career paths, role compare, interest match and career-switch map.",
-   "summary_zh": "二十四个行业做成一整柜图标",
-   "tags": [
-    "blog",
-    "company",
-    "education",
-    "lifestyle",
-    "media",
-    "editorial",
-    "retro",
-    "typographic",
-    "warm"
-   ],
-   "types": [
-    "blog",
-    "company"
-   ],
-   "industries": [
-    "education",
-    "lifestyle",
-    "media"
-   ],
-   "styles": [
-    "editorial",
-    "retro",
-    "typographic",
-    "warm"
-   ],
-   "page_count": 10,
-   "pages": [
-    {
-     "slug": "home",
-     "label": "Home: the atlas",
-     "group": "Explore"
-    },
-    {
-     "slug": "browse",
-     "label": "All fields (plates)",
-     "group": "Explore"
-    },
-    {
-     "slug": "domain",
-     "label": "Field: Banking",
-     "group": "Explore"
-    },
-    {
-     "slug": "role",
-     "label": "Role profile: Credit Analyst",
-     "group": "Explore"
-    },
-    {
-     "slug": "search",
-     "label": "Search roles",
-     "group": "Explore"
-    },
-    {
-     "slug": "match",
-     "label": "Match me",
-     "group": "Tools"
-    },
-    {
-     "slug": "compare",
-     "label": "Compare two roles",
-     "group": "Tools"
-    },
-    {
-     "slug": "switch",
-     "label": "Switch careers",
-     "group": "Tools"
-    },
-    {
-     "slug": "method",
-     "label": "Method & sources",
-     "group": "About"
-    },
-    {
-     "slug": "404",
-     "label": "404 error",
-     "group": "Utility"
-    }
-   ],
-   "needs": [
-    "免费"
-   ],
-   "license": "库内自有",
-   "format": "fragments",
-   "tokens": {
-    "colors": {
-     "primary": "#1b3a4b",
-     "secondary": "#5b57a6",
-     "text": "#22303a",
-     "accent": "#c98a1b",
-     "surface": "#f4eee2",
-     "border": "#d9cfbd"
-    },
-    "fonts": {
-     "head": "Zilla Slab",
-     "body": "Lato"
-    },
-    "tok": {
-     "hlh": "1.08",
-     "hw": "600",
-     "hcase": "none",
-     "hls": "-.015em",
-     "h1": "72px",
-     "h2": "42px",
-     "h3": "22px",
-     "pad": "72px",
-     "ew": "700",
-     "stat": "var(--c-accent)",
-     "radius": "10px"
-    }
-   },
-   "files": {
-    "dir": "library/templates/job-atlas",
-    "meta": "library/templates/job-atlas/template.json",
-    "doc": "library/templates/job-atlas/TEMPLATE.md",
-    "pages": "library/templates/job-atlas/pages",
-    "design_doc": "library/styles/job-atlas/DESIGN.md"
-   },
-   "api": {
-    "full": "/api/website/templates/learning/job-atlas/job-atlas.json",
-    "site_json": "/api/website/templates/learning/job-atlas/job-atlas.site.json",
-    "html_zip": "/api/website/templates/learning/job-atlas/job-atlas-html-site.zip",
-    "php_zip": "/api/website/templates/learning/job-atlas/job-atlas-php-site.zip"
-   },
-   "preview": "/#/template/job-atlas",
-   "domain": "website"
-  },
-  {
    "id": "template:blue-hour",
    "kind": "template",
    "slug": "blue-hour",
@@ -13346,28 +12795,18 @@
    "summary": "An immersive photo-expedition site: type that holds a moving picture, a pinned scene stack, an image that follows your cursor, a route that draws itself and prints that ripple. Night-violet with first-light gold.",
    "summary_zh": "文字里会流动画面，滚动很有电影感",
    "tags": [
-    "portfolio",
     "company",
-    "blog",
     "travel",
-    "photography",
-    "dark",
-    "typographic",
-    "futuristic"
+    "dark"
    ],
    "types": [
-    "portfolio",
-    "company",
-    "blog"
+    "company"
    ],
    "industries": [
-    "travel",
-    "photography"
+    "travel"
    ],
    "styles": [
-    "dark",
-    "typographic",
-    "futuristic"
+    "dark"
    ],
    "page_count": 9,
    "pages": [
@@ -13463,148 +12902,6 @@
     "php_zip": "/api/website/templates/travel-events-property/blue-hour/blue-hour-php-site.zip"
    },
    "preview": "/#/template/blue-hour",
-   "domain": "website"
-  },
-  {
-   "id": "template:grownotic",
-   "kind": "template",
-   "slug": "grownotic",
-   "name": "Grow Notic",
-   "name_zh": "成长轨道",
-   "tracks": [
-    "web",
-    "elementor"
-   ],
-   "local_only": false,
-   "summary": "Orbit: an open ring and a rising arrow, taken from a wordmark. Near-black and warm white in alternating bands, one orange, wide-tracked caps.",
-   "summary_zh": "黑底配橘色圆环，品牌感很强",
-   "tags": [
-    "company",
-    "portfolio",
-    "agency",
-    "tech",
-    "dark",
-    "geometric",
-    "typographic"
-   ],
-   "types": [
-    "company",
-    "portfolio"
-   ],
-   "industries": [
-    "agency",
-    "tech"
-   ],
-   "styles": [
-    "dark",
-    "geometric",
-    "typographic"
-   ],
-   "page_count": 11,
-   "pages": [
-    {
-     "slug": "home",
-     "label": "Home",
-     "group": "Main"
-    },
-    {
-     "slug": "services",
-     "label": "Services",
-     "group": "Main"
-    },
-    {
-     "slug": "about",
-     "label": "About",
-     "group": "Main"
-    },
-    {
-     "slug": "contact",
-     "label": "Contact",
-     "group": "Main"
-    },
-    {
-     "slug": "portfolio",
-     "label": "Portfolio",
-     "group": "Work"
-    },
-    {
-     "slug": "case",
-     "label": "Case study",
-     "group": "Work"
-    },
-    {
-     "slug": "blog",
-     "label": "Blog",
-     "group": "Content"
-    },
-    {
-     "slug": "post",
-     "label": "Single post",
-     "group": "Content"
-    },
-    {
-     "slug": "learning",
-     "label": "Learning",
-     "group": "Content"
-    },
-    {
-     "slug": "privacy",
-     "label": "Privacy & Cookies",
-     "group": "Utility"
-    },
-    {
-     "slug": "404",
-     "label": "404 error",
-     "group": "Utility"
-    }
-   ],
-   "needs": [
-    "免费"
-   ],
-   "license": "库内自有",
-   "format": "fragments",
-   "tokens": {
-    "colors": {
-     "primary": "#141310",
-     "secondary": "#C2410C",
-     "text": "#1C1A15",
-     "accent": "#F96405",
-     "surface": "#F6F5F2",
-     "border": "#DAD7CF"
-    },
-    "fonts": {
-     "head": "Montserrat",
-     "body": "DM Sans"
-    },
-    "tok": {
-     "hlh": "1.04",
-     "hw": "600",
-     "hcase": "none",
-     "hls": "-.02em",
-     "h1": "112px",
-     "h2": "60px",
-     "h3": "26px",
-     "pad": "112px",
-     "ew": "600",
-     "stat": "var(--c-accent)",
-     "radius": "6px",
-     "fsb": "17px",
-     "h1big": "140px"
-    }
-   },
-   "files": {
-    "dir": "library/templates/grownotic",
-    "meta": "library/templates/grownotic/template.json",
-    "doc": "library/templates/grownotic/TEMPLATE.md",
-    "pages": "library/templates/grownotic/pages"
-   },
-   "api": {
-    "full": "/api/website/templates/business/grownotic/grownotic.json",
-    "site_json": "/api/website/templates/business/grownotic/grownotic.site.json",
-    "html_zip": "/api/website/templates/business/grownotic/grownotic-html-site.zip",
-    "php_zip": "/api/website/templates/business/grownotic/grownotic-php-site.zip"
-   },
-   "preview": "/#/template/grownotic",
    "domain": "website"
   },
   {

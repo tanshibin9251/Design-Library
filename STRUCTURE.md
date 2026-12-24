@@ -54,7 +54,7 @@ UPLOAD_LOG.md             人工维护的变更/上传交接记录
 | 网站使用说明 | `build/src/guide.html`；构建时注入数量 |
 | 模板内容、品牌变量 | `library/templates/<slug>/` |
 | 效果的实现和使用说明 | `library/effects/<cat>/<slug>/` |
-| 分类名称与分组 | `library/taxonomy.json`（`zh` 就是网站上的按钮名称），同时检查 paths 和 app.js 的 WHO / FEEL / STY_OLD |
+| 分类名称与分组 | `library/taxonomy.json`（`zh` 就是网站上的按钮名称），行业组在 `client_groups`；同时检查 paths 和 app.js 的 STY_OLD |
 | 目录字段与公开过滤 | `build/catalog.py`、`build/build.py` |
 | AI 读取和导出行为 | `mcp-server/server.py`、共用 dlib / site_export |
 | GitHub 自动部署 | `.github/workflows/deploy.yml`、`tools/check_public_build.py`、`tools/publish_deploy.py` |

@@ -30,19 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "18px"
  },
- "types": [
-  "company",
-  "landing"
- ],
- "industries": [
-  "medical",
-  "health"
- ],
- "styles": [
-  "minimal",
-  "pastel",
-  "playful"
- ],
+ "types": ["booking"],
+ "industries": ["medical"],
+ "styles": ["minimal"],
  "license": "库内自有",
  "pages": [
   {

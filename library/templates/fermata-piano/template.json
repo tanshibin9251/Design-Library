@@ -30,19 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "0"
  },
- "types": [
-  "landing",
-  "company"
- ],
- "industries": [
-  "music",
-  "education"
- ],
- "styles": [
-  "elegant",
-  "editorial",
-  "typographic"
- ],
+ "types": ["course"],
+ "industries": ["arts"],
+ "styles": ["elegant"],
  "license": "库内自有",
  "pages": [
   {

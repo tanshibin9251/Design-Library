@@ -31,17 +31,9 @@
   "stat": "var(--c-accent)",
   "h1big": "170px"
  },
- "types": [
-  "portfolio",
-  "company"
- ],
- "industries": [
-  "agency"
- ],
- "styles": [
-  "bold",
-  "typographic"
- ],
+ "types": ["portfolio"],
+ "industries": ["agency"],
+ "styles": ["bold"],
  "license": "库内自有",
  "pages": [
   {

@@ -30,19 +30,9 @@
   "stat": "var(--c-primary)",
   "radius": "24px"
  },
- "types": [
-  "landing",
-  "company"
- ],
- "industries": [
-  "language",
-  "education"
- ],
- "styles": [
-  "japanese",
-  "playful",
-  "pastel"
- ],
+ "types": ["course"],
+ "industries": ["language"],
+ "styles": ["playful"],
  "license": "库内自有",
  "pages": [
   {

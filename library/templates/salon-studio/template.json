@@ -30,19 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "16px"
  },
- "types": [
-  "company",
-  "landing"
- ],
- "industries": [
-  "beauty",
-  "fashion"
- ],
- "styles": [
-  "bold",
-  "playful",
-  "pastel"
- ],
+ "types": ["booking"],
+ "industries": ["beauty"],
+ "styles": ["bold"],
  "license": "库内自有",
  "pages": [
   {

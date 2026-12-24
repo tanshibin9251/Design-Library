@@ -30,18 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "20px"
  },
- "types": [
-  "ecommerce",
-  "company"
- ],
- "industries": [
-  "pets"
- ],
- "styles": [
-  "pastel",
-  "minimal",
-  "organic"
- ],
+ "types": ["ecommerce"],
+ "industries": ["pets"],
+ "styles": ["elegant"],
  "license": "库内自有",
  "pages": [
   {

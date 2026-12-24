@@ -30,18 +30,9 @@
   "stat": "var(--c-primary)",
   "radius": "18px"
  },
- "types": [
-  "company",
-  "landing",
-  "ecommerce"
- ],
- "industries": [
-  "travel"
- ],
- "styles": [
-  "warm",
-  "retro"
- ],
+ "types": ["booking"],
+ "industries": ["travel"],
+ "styles": ["retro"],
  "license": "库内自有",
  "pages": [
   {

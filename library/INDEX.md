@@ -4,87 +4,85 @@
 
 ## 🌐 Website 网站（模板 · 效果 · 页面转场 · Elementor）
 
-### 模板（77）
+### 模板（75）
 
 | 模板 | 页数 | 行业 | 风格 | 格式 |
 |---|---|---|---|---|
-| [Modern SaaS](./templates/modern-saas/TEMPLATE.md)（`modern-saas`） | 23 | SaaS & Startup, IT & Technology | Minimal & Clean, Corporate & Professional | 完整可定制 |
-| [Enterprise Blue](./templates/enterprise-blue/TEMPLATE.md)（`enterprise-blue`） | 21 | Business & Consulting, IT & Technology | Corporate & Professional, Typographic | 完整可定制 |
-| [Fine Dining](./templates/fine-dining/TEMPLATE.md)（`fine-dining`） | 26 | Restaurant & Cafe | Elegant & Luxury, Dark & Moody | 完整可定制 |
-| [Boutique Rose](./templates/boutique-rose/TEMPLATE.md)（`boutique-rose`） | 24 | Fashion & Beauty | Elegant & Luxury, Editorial & Magazine, Minimal & Clean | 完整可定制 |
-| [Bold Studio](./templates/bold-studio/TEMPLATE.md)（`bold-studio`） | 24 | Agency & Studio | Bold & Brutalist, Typographic | 完整可定制 |
-| [Magazine Classic](./templates/magazine-classic/TEMPLATE.md)（`magazine-classic`） | 25 | News & Magazine | Editorial & Magazine, Typographic | 完整可定制 |
-| [Restaurant Warm](./templates/restaurant-warm/TEMPLATE.md)（`restaurant-warm`） | 25 | Restaurant & Cafe | Warm & Handcrafted, Playful & Colorful, Organic & Natural | 完整可定制 |
-| [Construction Pro](./templates/construction-pro/TEMPLATE.md)（`construction-pro`） | 21 | Construction & Trades | Bold & Brutalist, Corporate & Professional, Geometric & Memphis | 完整可定制 |
-| [Fitness Energy](./templates/fitness-energy/TEMPLATE.md)（`fitness-energy`） | 24 | Fitness & Sports | Bold & Brutalist, Dark & Moody, Geometric & Memphis | 完整可定制 |
-| [Nexus AI](./templates/neon-nexus/TEMPLATE.md)（`neon-nexus`） | 22 | IT & Technology, SaaS & Startup | Minimal & Clean, Typographic, Editorial & Magazine | 完整可定制 |
-| [Estate Prime](./templates/estate-prime/TEMPLATE.md)（`estate-prime`） | 24 | Real Estate | Corporate & Professional, Editorial & Magazine, Warm & Handcrafted | 完整可定制 |
-| [Lens & Light](./templates/lens-light/TEMPLATE.md)（`lens-light`） | 23 | Photography | Typographic | 完整可定制 |
-| [Smile Dental](./templates/dental-care/TEMPLATE.md)（`dental-care`） | 19 | Medical & Dental, Health & Wellness | Minimal & Clean, Pastel & Soft, Playful & Colorful | 完整可定制 |
-| [Sunny's Diner](./templates/retro-diner/TEMPLATE.md)（`retro-diner`） | 24 | Restaurant & Cafe | Retro & Vintage, Playful & Colorful, Bold & Brutalist | 完整可定制 |
-| [Bright Academy](./templates/bright-academy/TEMPLATE.md)（`bright-academy`） | 20 | Education & Courses | Bold & Brutalist, Geometric & Memphis, Minimal & Clean | 完整可定制 |
-| [Clay Beauty Studio](./templates/clay-beauty/TEMPLATE.md)（`clay-beauty`） | 25 | Beauty & Salon, Fashion & Beauty | Playful & Colorful, Pastel & Soft, Elegant & Luxury | 完整可定制 |
-| [Nordic Interiors](./templates/nordic-interiors/TEMPLATE.md)（`nordic-interiors`） | 21 | Interior Design | Minimal & Clean, Organic & Natural | 完整可定制 |
-| [Pixel Arena](./templates/pixel-arena/TEMPLATE.md)（`pixel-arena`） | 25 | Gaming & Esports | Playful & Colorful, Neo-Brutalism, Maximalist | 完整可定制 |
-| [Aurora Cowork](./templates/aurora-cowork/TEMPLATE.md)（`aurora-cowork`） | 22 | Coworking & Offices, IT & Technology | Playful & Colorful, Warm & Handcrafted | 完整可定制 |
-| [Quiet Grace Community](./templates/quiet-grace/TEMPLATE.md)（`quiet-grace`） | 20 | Church & Faith, Non-profit & Charity | Warm & Handcrafted, Editorial & Magazine, Minimal & Clean | 完整可定制 |
-| [Green Acre Farm](./templates/green-acre/TEMPLATE.md)（`green-acre`） | 26 | Agriculture & Farming | Organic & Natural, Warm & Handcrafted | 完整可定制 |
-| [Swiftline Logistics](./templates/swiftline/TEMPLATE.md)（`swiftline`） | 23 | Logistics & Transport | Corporate & Professional, Futuristic & Gradient, Bold & Brutalist | 完整可定制 |
-| [Happy Paws](./templates/happy-paws/TEMPLATE.md)（`happy-paws`） | 25 | Pets & Veterinary | Playful & Colorful, Warm & Handcrafted, Pastel & Soft | 完整可定制 |
-| [FixIt Home Services](./templates/fixit-home/TEMPLATE.md)（`fixit-home`） | 25 | Home Services, Construction & Trades | Playful & Colorful, Bold & Brutalist, Warm & Handcrafted | 完整可定制 |
-| [Civic Hall](./templates/civic-hall/TEMPLATE.md)（`civic-hall`） | 21 | Government & Community | Corporate & Professional, Minimal & Clean, Typographic | 完整可定制 |
-| [Hope Foundation](./templates/hope-foundation/TEMPLATE.md)（`hope-foundation`） | 18 | Non-profit & Charity | Warm & Handcrafted, Editorial & Magazine, Minimal & Clean | 完整可定制 |
-| [Evergreen Weddings](./templates/evergreen-weddings/TEMPLATE.md)（`evergreen-weddings`） | 23 | Events & Weddings | Elegant & Luxury, Minimal & Clean, Organic & Natural | 完整可定制 |
-| [Wanderlust](./templates/wanderlust-travel/TEMPLATE.md)（`wanderlust-travel`） | 23 | Travel & Hotels | Warm & Handcrafted, Retro & Vintage | 完整可定制 |
-| [Autoline Motors](./templates/autoline-motors/TEMPLATE.md)（`autoline-motors`） | 24 | Automotive | Corporate & Professional, Futuristic & Gradient | 完整可定制 |
-| [Lexington & Co](./templates/lexington-law/TEMPLATE.md)（`lexington-law`） | 19 | Legal & Finance | Editorial & Magazine, Corporate & Professional, Typographic | 完整可定制 |
-| [Pulse Records](./templates/pulse-records/TEMPLATE.md)（`pulse-records`） | 24 | Music & Entertainment | Neo-Brutalism, Playful & Colorful, Retro & Vintage | 完整可定制 |
-| [Oakline Furniture](./templates/oakline-furniture/TEMPLATE.md)（`oakline-furniture`） | 13 | Furniture & Home Decor, Interior Design | Minimal & Clean, Organic & Natural | 完整可定制 |
-| [Loft Industrial](./templates/loft-industrial/TEMPLATE.md)（`loft-industrial`） | 13 | Furniture & Home Decor, Interior Design | Dark & Moody, Maximalist | 完整可定制 |
-| [Curve Modern](./templates/curve-modern/TEMPLATE.md)（`curve-modern`） | 13 | Furniture & Home Decor | Playful & Colorful, Maximalist | 完整可定制 |
-| [Heirloom Classic](./templates/heirloom-classic/TEMPLATE.md)（`heirloom-classic`） | 13 | Furniture & Home Decor, Interior Design | Elegant & Luxury, Editorial & Magazine | 完整可定制 |
-| [Sprint Gear](./templates/sprint-gear/TEMPLATE.md)（`sprint-gear`） | 12 | Sports & Outdoor Gear, Fitness & Sports | Neo-Brutalism, Bold & Brutalist, Maximalist | 完整可定制 |
-| [Trailhead Outdoor](./templates/trailhead-outdoor/TEMPLATE.md)（`trailhead-outdoor`） | 13 | Sports & Outdoor Gear, Travel & Hotels | Organic & Natural | 完整可定制 |
-| [Peak Performance](./templates/peak-performance/TEMPLATE.md)（`peak-performance`） | 13 | Sports & Outdoor Gear, IT & Technology | Dark & Moody, Futuristic & Gradient | 完整可定制 |
-| [Renovo Studio](./templates/renovo-studio/TEMPLATE.md)（`renovo-studio`） | 12 | Interior Design, Construction & Trades | Editorial & Magazine, Typographic | 完整可定制 |
-| [Blueprint Build](./templates/blueprint-build/TEMPLATE.md)（`blueprint-build`） | 12 | Construction & Trades, Home Services | Typographic, Geometric & Memphis, Futuristic & Gradient | 完整可定制 |
-| [Casa Makeover](./templates/casa-makeover/TEMPLATE.md)（`casa-makeover`） | 11 | Home Services, Interior Design | Pastel & Soft, Playful & Colorful | 完整可定制 |
-| [Thai Touch](./templates/thai-touch/TEMPLATE.md)（`thai-touch`） | 12 | Massage & Wellness, Health & Wellness | Warm & Handcrafted, Organic & Natural | 完整可定制 |
-| [Reflex Point](./templates/reflex-point/TEMPLATE.md)（`reflex-point`） | 11 | Massage & Wellness, Health & Wellness | Japanese Minimal, Minimal & Clean, Typographic | 完整可定制 |
-| [Tuina Heritage](./templates/tuina-heritage/TEMPLATE.md)（`tuina-heritage`） | 12 | Massage & Wellness, Health & Wellness | Elegant & Luxury, Organic & Natural | 完整可定制 |
-| [Crumb & Co](./templates/cafe-bakery/TEMPLATE.md)（`cafe-bakery`） | 10 | Restaurant & Cafe | Warm & Handcrafted, Playful & Colorful | 完整可定制 |
-| [Maison Verde](./templates/salon-studio/TEMPLATE.md)（`salon-studio`） | 11 | Beauty & Salon, Fashion & Beauty | Bold & Brutalist, Playful & Colorful, Pastel & Soft | 完整可定制 |
-| [Torque Garage](./templates/auto-workshop/TEMPLATE.md)（`auto-workshop`） | 10 | Automotive, Home Services | Bold & Brutalist, Corporate & Professional, Geometric & Memphis | 完整可定制 |
-| [Rumah Singgah](./templates/homestay-stays/TEMPLATE.md)（`homestay-stays`） | 10 | Travel & Hotels, Real Estate | Warm & Handcrafted, Organic & Natural | 完整可定制 |
-| [Aria Lim Portfolio](./templates/folio-portfolio/TEMPLATE.md)（`folio-portfolio`） | 7 | Agency & Studio, Photography | Minimal & Clean, Typographic, Editorial & Magazine | 完整可定制 |
-| [Verde & Co. Accountants](./templates/accounting-firm/TEMPLATE.md)（`accounting-firm`） | 11 | Finance & Banking, Legal & Finance | Corporate & Professional, Editorial & Magazine, Minimal & Clean | 完整可定制 |
-| [Baoshan Herbal Clinic](./templates/herbal-clinic/TEMPLATE.md)（`herbal-clinic`） | 10 | Medical & Dental, Health & Wellness | Organic & Natural, Minimal & Clean | 完整可定制 |
-| [Frame & Vow](./templates/wedding-photo/TEMPLATE.md)（`wedding-photo`） | 9 | Events & Weddings, Photography | Elegant & Luxury, Minimal & Clean | 完整可定制 |
-| [Nexus Summit](./templates/expo-summit/TEMPLATE.md)（`expo-summit`） | 10 | Events & Weddings, News & Magazine | Bold & Brutalist, Maximalist, Playful & Colorful | 完整可定制 |
-| [Pawsh Pet Boutique](./templates/pet-boutique/TEMPLATE.md)（`pet-boutique`） | 10 | Pets & Veterinary | Pastel & Soft, Minimal & Clean, Organic & Natural | 完整可定制 |
-| [Court Line](./templates/court-line/TEMPLATE.md)（`court-line`） | 9 | Sports & Outdoor Gear | Minimal & Clean, Geometric & Memphis, Typographic | 完整可定制 |
-| [Aizome Goods](./templates/aizome-goods/TEMPLATE.md)（`aizome-goods`） | 13 | Fashion & Beauty, Interior Design | Japanese Minimal, Organic & Natural, Typographic | 完整可定制 |
-| [Tsukimi Ryokan](./templates/tsukimi-ryokan/TEMPLATE.md)（`tsukimi-ryokan`） | 13 | Travel & Hotels, Health & Wellness | Japanese Minimal, Dark & Moody, Elegant & Luxury | 完整可定制 |
-| [Diamond Shop](./templates/diamond-shop/TEMPLATE.md)（`diamond-shop`） | 15 | Sports & Outdoor Gear | Bold & Brutalist, Geometric & Memphis, Playful & Colorful | 完整可定制 |
-| [Kissa Maruyo](./templates/kissa-showa/TEMPLATE.md)（`kissa-showa`） | 11 | Restaurant & Cafe | Japanese Minimal, Retro & Vintage, Warm & Handcrafted | 完整可定制 |
-| [Ippon Dojo](./templates/ippon-dojo/TEMPLATE.md)（`ippon-dojo`） | 12 | Fitness & Sports | Japanese Minimal, Bold & Brutalist | 完整可定制 |
-| [Hanabi Matsuri](./templates/hanabi-matsuri/TEMPLATE.md)（`hanabi-matsuri`） | 11 | Events & Weddings | Japanese Minimal, Playful & Colorful, Maximalist | 完整可定制 |
-| [Commit Camp](./templates/commit-camp/TEMPLATE.md)（`commit-camp`） | 11 | Coding & Tech Skills, Education & Courses | Dark & Moody, Futuristic & Gradient | 完整可定制 |
-| [Plainspeak English](./templates/plainspeak-english/TEMPLATE.md)（`plainspeak-english`） | 11 | Language Learning, Education & Courses | Typographic, Minimal & Clean | 完整可定制 |
-| [Nihongo Path](./templates/nihongo-path/TEMPLATE.md)（`nihongo-path`） | 11 | Language Learning, Education & Courses | Japanese Minimal, Playful & Colorful, Pastel & Soft | 完整可定制 |
-| [Fermata Piano](./templates/fermata-piano/TEMPLATE.md)（`fermata-piano`） | 10 | Music & Entertainment, Education & Courses | Elegant & Luxury, Editorial & Magazine, Typographic | 完整可定制 |
-| [Atelier Wall](./templates/atelier-wall/TEMPLATE.md)（`atelier-wall`） | 10 | Arts & Design Courses, Education & Courses | Minimal & Clean, Editorial & Magazine | 完整可定制 |
-| [Pass Lab](./templates/pass-lab/TEMPLATE.md)（`pass-lab`） | 10 | Exams & Certification, Education & Courses | Corporate & Professional, Minimal & Clean | 完整可定制 |
-| [Wok & Steam](./templates/wok-and-steam/TEMPLATE.md)（`wok-and-steam`） | 10 | Recipes & Cooking, Restaurant & Cafe | Warm & Handcrafted, Organic & Natural | 完整可定制 |
-| [Washoku Note](./templates/washoku-note/TEMPLATE.md)（`washoku-note`） | 10 | Recipes & Cooking, Restaurant & Cafe | Japanese Minimal, Warm & Handcrafted, Organic & Natural | 完整可定制 |
-| [Sugar & Crumb](./templates/sugar-and-crumb/TEMPLATE.md)（`sugar-and-crumb`） | 10 | Recipes & Cooking, Restaurant & Cafe | Pastel & Soft, Playful & Colorful | 完整可定制 |
-| [Daily Table](./templates/daily-table/TEMPLATE.md)（`daily-table`） | 10 | Recipes & Cooking, Life Skills & Know-how | Editorial & Magazine, Warm & Handcrafted, Minimal & Clean | 完整可定制 |
-| [Knack Index](./templates/knack-index/TEMPLATE.md)（`knack-index`） | 9 | Life Skills & Know-how, Education & Courses | Playful & Colorful, Minimal & Clean | 完整可定制 |
-| [Mind Notes](./templates/mind-notes/TEMPLATE.md)（`mind-notes`） | 10 | Psychology & Mind, Health & Wellness | Minimal & Clean, Organic & Natural, Editorial & Magazine | 完整可定制 |
-| [Petal Desk](./templates/petal-desk/TEMPLATE.md)（`petal-desk`） | 9 | Agency & Studio, SaaS & Startup, Home Services | Warm & Handcrafted, Organic & Natural, Editorial & Magazine | 完整可定制 |
-| [Job Atlas](./templates/job-atlas/TEMPLATE.md)（`job-atlas`） | 10 | Education & Courses, Life Skills & Know-how, News & Magazine | Editorial & Magazine, Retro & Vintage, Typographic, Warm & Handcrafted | 完整可定制 |
-| [Blue Hour](./templates/blue-hour/TEMPLATE.md)（`blue-hour`） | 9 | Travel & Hotels, Photography | Dark & Moody, Typographic, Futuristic & Gradient | 完整可定制 |
-| [Grow Notic](./templates/grownotic/TEMPLATE.md)（`grownotic`） | 11 | Agency & Studio, IT & Technology | Dark & Moody, Geometric & Memphis, Typographic | 完整可定制 |
+| [Modern SaaS](./templates/modern-saas/TEMPLATE.md)（`modern-saas`） | 23 | SaaS & Startup | Minimal & Clean | 完整可定制 |
+| [Enterprise Blue](./templates/enterprise-blue/TEMPLATE.md)（`enterprise-blue`） | 21 | Business & Consulting | Corporate & Professional | 完整可定制 |
+| [Auberge Noir](./templates/fine-dining/TEMPLATE.md)（`fine-dining`） | 21 | Restaurant & Cafe | Dark & Moody | 完整可定制 |
+| [Hap Lok Lau](./templates/hap-lok/TEMPLATE.md)（`hap-lok`） | 12 | Restaurant & Cafe | Retro & Vintage | 完整可定制 |
+| [Boutique Rose](./templates/boutique-rose/TEMPLATE.md)（`boutique-rose`） | 24 | Fashion & Beauty | Elegant & Luxury | 完整可定制 |
+| [Bold Studio](./templates/bold-studio/TEMPLATE.md)（`bold-studio`） | 24 | Agency & Studio | Bold & Loud | 完整可定制 |
+| [Magazine Classic](./templates/magazine-classic/TEMPLATE.md)（`magazine-classic`） | 25 | News & Magazine | Editorial & Magazine | 完整可定制 |
+| [Kopi & Kaya](./templates/restaurant-warm/TEMPLATE.md)（`restaurant-warm`） | 20 | Restaurant & Cafe | Warm & Natural | 完整可定制 |
+| [Construction Pro](./templates/construction-pro/TEMPLATE.md)（`construction-pro`） | 21 | Construction & Trades | Bold & Loud | 完整可定制 |
+| [Fitness Energy](./templates/fitness-energy/TEMPLATE.md)（`fitness-energy`） | 24 | Fitness & Sports | Bold & Loud | 完整可定制 |
+| [Nexus AI](./templates/neon-nexus/TEMPLATE.md)（`neon-nexus`） | 22 | IT & Technology | Minimal & Clean | 完整可定制 |
+| [Estate Prime](./templates/estate-prime/TEMPLATE.md)（`estate-prime`） | 24 | Real Estate | Corporate & Professional | 完整可定制 |
+| [Smile Dental](./templates/dental-care/TEMPLATE.md)（`dental-care`） | 19 | Medical & Dental | Minimal & Clean | 完整可定制 |
+| [Sunny's Diner](./templates/retro-diner/TEMPLATE.md)（`retro-diner`） | 24 | Restaurant & Cafe | Retro & Vintage | 完整可定制 |
+| [Bright Academy](./templates/bright-academy/TEMPLATE.md)（`bright-academy`） | 20 | Education & Courses | Playful & Colorful | 完整可定制 |
+| [Clay Beauty Studio](./templates/clay-beauty/TEMPLATE.md)（`clay-beauty`） | 25 | Beauty & Salon | Elegant & Luxury | 完整可定制 |
+| [Nordic Interiors](./templates/nordic-interiors/TEMPLATE.md)（`nordic-interiors`） | 21 | Interior Design | Minimal & Clean | 完整可定制 |
+| [Pixel Arena](./templates/pixel-arena/TEMPLATE.md)（`pixel-arena`） | 25 | Gaming & Esports | Bold & Loud | 完整可定制 |
+| [Aurora Cowork](./templates/aurora-cowork/TEMPLATE.md)（`aurora-cowork`） | 22 | Coworking & Offices | Warm & Natural | 完整可定制 |
+| [Quiet Grace Community](./templates/quiet-grace/TEMPLATE.md)（`quiet-grace`） | 20 | Church & Faith | Warm & Natural | 完整可定制 |
+| [Green Acre Farm](./templates/green-acre/TEMPLATE.md)（`green-acre`） | 26 | Agriculture & Farming | Warm & Natural | 完整可定制 |
+| [Swiftline Logistics](./templates/swiftline/TEMPLATE.md)（`swiftline`） | 23 | Logistics & Transport | Corporate & Professional | 完整可定制 |
+| [Happy Paws](./templates/happy-paws/TEMPLATE.md)（`happy-paws`） | 25 | Pets & Veterinary | Playful & Colorful | 完整可定制 |
+| [FixIt Home Services](./templates/fixit-home/TEMPLATE.md)（`fixit-home`） | 25 | Home Services | Bold & Loud | 完整可定制 |
+| [Civic Hall](./templates/civic-hall/TEMPLATE.md)（`civic-hall`） | 21 | Government & Community | Corporate & Professional | 完整可定制 |
+| [Hope Foundation](./templates/hope-foundation/TEMPLATE.md)（`hope-foundation`） | 18 | Non-profit & Charity | Warm & Natural | 完整可定制 |
+| [Evergreen Weddings](./templates/evergreen-weddings/TEMPLATE.md)（`evergreen-weddings`） | 23 | Events & Weddings | Elegant & Luxury | 完整可定制 |
+| [Wanderlust](./templates/wanderlust-travel/TEMPLATE.md)（`wanderlust-travel`） | 23 | Travel & Hotels | Retro & Vintage | 完整可定制 |
+| [Autoline Motors](./templates/autoline-motors/TEMPLATE.md)（`autoline-motors`） | 24 | Automotive | Corporate & Professional | 完整可定制 |
+| [Lexington & Co](./templates/lexington-law/TEMPLATE.md)（`lexington-law`） | 19 | Legal & Finance | Editorial & Magazine | 完整可定制 |
+| [Pulse Records](./templates/pulse-records/TEMPLATE.md)（`pulse-records`） | 24 | Music & Entertainment | Bold & Loud | 完整可定制 |
+| [Oakline Furniture](./templates/oakline-furniture/TEMPLATE.md)（`oakline-furniture`） | 13 | Furniture & Home Decor | Warm & Natural | 完整可定制 |
+| [Loft Industrial](./templates/loft-industrial/TEMPLATE.md)（`loft-industrial`） | 13 | Furniture & Home Decor | Dark & Moody | 完整可定制 |
+| [Curve Modern](./templates/curve-modern/TEMPLATE.md)（`curve-modern`） | 13 | Furniture & Home Decor | Playful & Colorful | 完整可定制 |
+| [Heirloom Classic](./templates/heirloom-classic/TEMPLATE.md)（`heirloom-classic`） | 13 | Furniture & Home Decor | Elegant & Luxury | 完整可定制 |
+| [Sprint Gear](./templates/sprint-gear/TEMPLATE.md)（`sprint-gear`） | 12 | Sports & Outdoor Gear | Bold & Loud | 完整可定制 |
+| [Trailhead Outdoor](./templates/trailhead-outdoor/TEMPLATE.md)（`trailhead-outdoor`） | 13 | Sports & Outdoor Gear | Warm & Natural | 完整可定制 |
+| [Peak Performance](./templates/peak-performance/TEMPLATE.md)（`peak-performance`） | 13 | Sports & Outdoor Gear | Futuristic & Technical | 完整可定制 |
+| [Renovo Studio](./templates/renovo-studio/TEMPLATE.md)（`renovo-studio`） | 12 | Interior Design | Editorial & Magazine | 完整可定制 |
+| [Blueprint Build](./templates/blueprint-build/TEMPLATE.md)（`blueprint-build`） | 12 | Construction & Trades | Futuristic & Technical | 完整可定制 |
+| [Casa Makeover](./templates/casa-makeover/TEMPLATE.md)（`casa-makeover`） | 11 | Home Services | Playful & Colorful | 完整可定制 |
+| [Thai Touch](./templates/thai-touch/TEMPLATE.md)（`thai-touch`） | 12 | Massage & Wellness | Warm & Natural | 完整可定制 |
+| [Reflex Point](./templates/reflex-point/TEMPLATE.md)（`reflex-point`） | 11 | Massage & Wellness | Japanese | 完整可定制 |
+| [Tuina Heritage](./templates/tuina-heritage/TEMPLATE.md)（`tuina-heritage`） | 12 | Massage & Wellness | Retro & Vintage | 完整可定制 |
+| [Crumb & Co](./templates/cafe-bakery/TEMPLATE.md)（`cafe-bakery`） | 10 | Restaurant & Cafe | Warm & Natural | 完整可定制 |
+| [Maison Verde](./templates/salon-studio/TEMPLATE.md)（`salon-studio`） | 11 | Beauty & Salon | Bold & Loud | 完整可定制 |
+| [Torque Garage](./templates/auto-workshop/TEMPLATE.md)（`auto-workshop`） | 10 | Automotive | Bold & Loud | 完整可定制 |
+| [Rumah Singgah](./templates/homestay-stays/TEMPLATE.md)（`homestay-stays`） | 10 | Travel & Hotels | Warm & Natural | 完整可定制 |
+| [Aria Lim Portfolio](./templates/folio-portfolio/TEMPLATE.md)（`folio-portfolio`） | 7 | Agency & Studio | Editorial & Magazine | 完整可定制 |
+| [Verde & Co. Accountants](./templates/accounting-firm/TEMPLATE.md)（`accounting-firm`） | 11 | Finance & Banking | Corporate & Professional | 完整可定制 |
+| [Baoshan Herbal Clinic](./templates/herbal-clinic/TEMPLATE.md)（`herbal-clinic`） | 10 | Medical & Dental | Warm & Natural | 完整可定制 |
+| [Frame & Vow](./templates/wedding-photo/TEMPLATE.md)（`wedding-photo`） | 9 | Events & Weddings | Elegant & Luxury | 完整可定制 |
+| [Nexus Summit](./templates/expo-summit/TEMPLATE.md)（`expo-summit`） | 10 | Events & Weddings | Futuristic & Technical | 完整可定制 |
+| [Pawsh Pet Boutique](./templates/pet-boutique/TEMPLATE.md)（`pet-boutique`） | 10 | Pets & Veterinary | Elegant & Luxury | 完整可定制 |
+| [Court Line](./templates/court-line/TEMPLATE.md)（`court-line`） | 9 | Sports & Outdoor Gear | Minimal & Clean | 完整可定制 |
+| [Aizome Goods](./templates/aizome-goods/TEMPLATE.md)（`aizome-goods`） | 13 | Fashion & Beauty | Japanese | 完整可定制 |
+| [Tsukimi Ryokan](./templates/tsukimi-ryokan/TEMPLATE.md)（`tsukimi-ryokan`） | 13 | Travel & Hotels | Japanese | 完整可定制 |
+| [Diamond Shop](./templates/diamond-shop/TEMPLATE.md)（`diamond-shop`） | 15 | Sports & Outdoor Gear | Bold & Loud | 完整可定制 |
+| [Kissa Maruyo](./templates/kissa-showa/TEMPLATE.md)（`kissa-showa`） | 11 | Restaurant & Cafe | Japanese | 完整可定制 |
+| [Ippon Dojo](./templates/ippon-dojo/TEMPLATE.md)（`ippon-dojo`） | 12 | Fitness & Sports | Japanese | 完整可定制 |
+| [Hanabi Matsuri](./templates/hanabi-matsuri/TEMPLATE.md)（`hanabi-matsuri`） | 11 | Events & Weddings | Japanese | 完整可定制 |
+| [Commit Camp](./templates/commit-camp/TEMPLATE.md)（`commit-camp`） | 11 | Coding & Tech Skills | Futuristic & Technical | 完整可定制 |
+| [Plainspeak English](./templates/plainspeak-english/TEMPLATE.md)（`plainspeak-english`） | 11 | Language Learning | Minimal & Clean | 完整可定制 |
+| [Nihongo Path](./templates/nihongo-path/TEMPLATE.md)（`nihongo-path`） | 11 | Language Learning | Playful & Colorful | 完整可定制 |
+| [Fermata Piano](./templates/fermata-piano/TEMPLATE.md)（`fermata-piano`） | 10 | Arts & Design Courses | Elegant & Luxury | 完整可定制 |
+| [Atelier Wall](./templates/atelier-wall/TEMPLATE.md)（`atelier-wall`） | 10 | Arts & Design Courses | Minimal & Clean | 完整可定制 |
+| [Pass Lab](./templates/pass-lab/TEMPLATE.md)（`pass-lab`） | 10 | Exams & Certification | Corporate & Professional | 完整可定制 |
+| [Wok & Steam](./templates/wok-and-steam/TEMPLATE.md)（`wok-and-steam`） | 10 | Recipes & Cooking | Warm & Natural | 完整可定制 |
+| [Washoku Note](./templates/washoku-note/TEMPLATE.md)（`washoku-note`） | 10 | Recipes & Cooking | Japanese | 完整可定制 |
+| [Sugar & Crumb](./templates/sugar-and-crumb/TEMPLATE.md)（`sugar-and-crumb`） | 10 | Recipes & Cooking | Playful & Colorful | 完整可定制 |
+| [Daily Table](./templates/daily-table/TEMPLATE.md)（`daily-table`） | 10 | Recipes & Cooking | Warm & Natural | 完整可定制 |
+| [Knack Index](./templates/knack-index/TEMPLATE.md)（`knack-index`） | 9 | Life Skills & Know-how | Minimal & Clean | 完整可定制 |
+| [Mind Notes](./templates/mind-notes/TEMPLATE.md)（`mind-notes`） | 10 | Psychology & Mind | Warm & Natural | 完整可定制 |
+| [Petal Desk](./templates/petal-desk/TEMPLATE.md)（`petal-desk`） | 9 | SaaS & Startup | Warm & Natural | 完整可定制 |
+| [Blue Hour](./templates/blue-hour/TEMPLATE.md)（`blue-hour`） | 9 | Travel & Hotels | Dark & Moody | 完整可定制 |
 
 ### 效果（133）
 

@@ -30,17 +30,9 @@
   "stat": "var(--c-primary)",
   "radius": "6px"
  },
- "types": [
-  "company",
-  "ecommerce"
- ],
- "industries": [
-  "agriculture"
- ],
- "styles": [
-  "organic",
-  "warm"
- ],
+ "types": ["ecommerce"],
+ "industries": ["agriculture"],
+ "styles": ["warm"],
  "license": "库内自有",
  "pages": [
   {

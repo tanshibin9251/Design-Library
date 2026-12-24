@@ -28,7 +28,7 @@
     contrast()});
   document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
     if(h==='#'){e.preventDefault();return}
-    if(h.indexOf('#/')===0){e.preventDefault();show(h.slice(2))}});
+    if(h.indexOf('#/')===0){if(!e.defaultPrevented)e.dlNav=true;e.preventDefault();show(h.slice(2))}});
   show(window.START||'home',true,true);contrast();
   if(parent!==window)parent.postMessage({type:'dl-ready'},'*');
 })();

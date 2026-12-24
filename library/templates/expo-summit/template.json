@@ -30,18 +30,9 @@
   "stat": "var(--c-primary)",
   "radius": "22px"
  },
- "types": [
-  "landing"
- ],
- "industries": [
-  "events",
-  "media"
- ],
- "styles": [
-  "bold",
-  "maximal",
-  "playful"
- ],
+ "types": ["landing"],
+ "industries": ["events"],
+ "styles": ["futuristic"],
  "license": "库内自有",
  "pages": [
   {

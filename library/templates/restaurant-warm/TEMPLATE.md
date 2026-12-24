@@ -1,41 +1,41 @@
-# Restaurant Warm（温暖餐饮）
+# Kopi & Kaya（温暖餐饮）
 
-Family kitchen: dotted-stitch header with live open/closed pill, an interactive rice-set builder and a spice-dot menu.
+一间从上往下看的马来西亚老咖啡店。每一段是一张桌面：蓝色塑料、大理石、红漆、竹席；盘子和杯子直接放在上面，没有框。温暖来自食物，不靠米黄色背景。老咖啡杯上的花，放大后用在页脚、店史、咖啡卡和分店海报上。
 
-- **字体**：标题 Bree Serif · 正文 Mukta
+- **适合**：咖啡店（kopitiam）、早餐店、小吃摊、美食中心、家庭餐馆、外卖和外烩
+- **字体**：标题 Bowlby One · 正文 Anek Latin · 招牌上的中文 Noto Serif TC、淡米尔文 Noto Sans Tamil
+- **与合乐楼、高端餐饮的分别**：合乐楼是一桌人吃中餐，高端餐饮是安静的一晚；这一套是白天、各摊各的时间、想吃什么自己配
 
-## 页面（25）
-- Home（`home`）
-- About（`about`）
-- Catering（`services`）
-- Single service（`service`）
-- Catering Packages（`pricing`）
-- Contact（`contact`）
-- Order Online（`shop`）
-- Single Dish（`product`）
-- Cart（`cart`）
-- Checkout（`checkout`）
-- Testimonials（`testimonials`）
-- Team（`team`）
-- Our Dishes（`projects`）
-- Single Dish（`project`）
-- Gallery（`gallery`）
-- Stories（`blog`）
-- Single post（`post`）
-- FAQ（`faq`）
-- Menu（`menu`）
-- Book a table（`reservations`）
-- Catering（`catering`）
-- Careers（`careers`）
-- Privacy policy（`privacy`）
-- 404 error（`404`）
-- Coming soon（`coming-soon`）
+## 页面（20）
+| 页面 | 重点 |
+|---|---|
+| `home` | 蓝桌子上的店名和几盘菜；点一杯 kopi，杯子颜色跟着变；配一盘椰浆饭，配料放上去或拿掉；八摊几点到几点，会标出现在 |
+| `menu` | 八个摊位各有自己的桌面颜色，每个价钱都可以按，直接放进订单 |
+| `kopi` | 九杯 kopi 怎么叫，后面加什么词，一杯是怎么冲的 |
+| `reservations` | 几个人就摆几份，四张桌面可以选；会告诉客人那个时间哪几摊在煮 |
+| `catering` | 拉一下人数，早餐、茶点或午餐的数量和价钱马上算出来 |
+| `shop` `product` `cart` `checkout` | 十九样外带；单品页的底色跟着摊位换；订单会算出每一摊都开着的取餐时间 |
+| `pricing` | 咖啡卡：选杯数、五种花纹、五种颜色，写上名字，卡片当场出来 |
+| `about` `gallery` | 杯子、桌子和花纹的来历；一天九张照片，底色从天没亮走到收档 |
+| `contact` | 示意地图、营业时间（会标出今天）、怎么来 |
+| `blog` `post` | 五篇写好的文章，同一个页面按点选的文章换内容 |
+| `faq` `careers` `privacy` `404` `coming-soon` | 其余页面；招聘用时间条说明几点上班 |
 
-## 高清外链摄影版本（2026-11-07）
-已添加按行业选择的外链示意摄影，来源、作者、原始宽高见 images.json。首图/特色图维持比例、按位置裁切，非首屏延迟加载；加载失败显示缺图。照片不保存在仓库或导出包内，预览及导出需要联网。库存图不代表实际产品、人员、房源、客户项目或成果；未找到对应真实资产的占位保留，不冒用照片。
+## 换成客户的店
+1. **照片**：放进 `img/`，用原来的文件名就会自动换上，单张不超过 300 KB。`plate-`、`bowl-`、`glass-` 开头的是去背图，要从正上方或斜上方拍，盘子拍完整。
+2. **菜和价钱**：菜单写在 `menu.html`、`shop.html`；单品页和订单用的名称、价钱、说明写在 `interactions.js` 最上面的 `CAT` 和 `DES`，两边要一起改。
+3. **摊位时间**：写在 `interactions.js` 的 `H`。首页时间表、菜单标签、订位和取餐时间都会用到。时间以马来西亚为准。
+4. **kopi 的价钱**：`interactions.js` 里「how do you take it」那一段。
+5. **颜色**：红色 `--c-accent` 用在按钮，天蓝 `--c-secondary` 是桌面，深咖啡 `--c-primary` 是字和深色段落。桌面用的黄、绿、粉、橙、薄荷写在 `nav.html` 的 `:root`。
+6. **花纹**：`print-` 开头的图是黑白的，颜色由网页上的 `--ink` 决定，换一个颜色就是另一款。
+7. **所有表单、订位和付款都是示范**，不会寄出资料，也不会收钱。
 
-## 共用交互基础（2026-11-07）
-构建与 MCP 读取 fragments 时，build/template_enhance.py 将共用键盘焦点、跳转正文、手机菜单补齐、页脚分组、无动作表单的本地验证/反馈和静态购物演示打入 nav/pages/footer；HTML、PHP、JSON 导出与预览共用，不依赖 Live。原有业务专属脚本保留。购物车仅本浏览器示例数据，不是真实库存、税费、支付或订单服务；表单不发送信息，勿填写真实凭据。可选 interactions.js 为本模板专属行为。未提供实际照片的位置保留缺图；具名人员、实际客户项目与效果对比不可用无关库存图替代。
+## 技术
+- 图片存在模板的 `img/`，83 张，共约 9.6 MB，最大一张 284 KB。下载网页版、PHP 版和 Elementor 版时会一起带走。
+- 订单、最后看的菜和文章只存在访客自己的浏览器（`kk-order-v1`、`kk-dish`、`kk-story`）。
+- 系统设为减少动画时，盘子不会滑进来，页面跳转不会滚动。
 
-### 本轮专属修复
-移除米饭组合中未显示的 RM 8 基础费；选菜、数量、购物车和结账金额同步。具名菜品的说明随选择更新；移除服饰尺码、洗护、30 天退货等错误文案。结账没有银行卡收集框。
+## 照片和花纹
+- **照片**：Unsplash 和 Pexels，授权可以商用，不强制署名；页脚仍然写了摄影师。每张的来源在 `images.json`。照片里的店和人与本模板无关，交付客户前最好换成客户自己的菜和店。
+- **花纹**：Owen Jones《Examples of Chinese Ornament》，伦敦 1867 年，已无版权，可以一直用。
+- 照片做过裁切、去背和调色。椰浆饭那一盘拆成七层，盘子和蕉叶被配料盖住的地方是补出来的。没有可以认出的正脸和别家店名。

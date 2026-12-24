@@ -1,0 +1,133 @@
+{
+  "purpose": "Curated external stock references for template demonstrations. Replace with project-specific imagery. No photo binaries stored. Dish plates are cropped from these photos by URL.",
+  "license_url": "https://unsplash.com/license",
+  "checked_at": "2026-12-24",
+  "images": [
+    {
+      "source": "https://unsplash.com/photos/meat-dish-on-round-white-plate-mnpp17AFFVA",
+      "author": "Eiliv Aceron",
+      "alt": "Meat dish on round white plate",
+      "id": "mnpp17AFFVA",
+      "url": "https://images.unsplash.com/photo-1537516803400-bf9d09ae3d2f",
+      "original_width": 4000,
+      "original_height": 6000
+    },
+    {
+      "source": "https://unsplash.com/photos/cooked-food-on-brown-ceramic-plate--yMznIW7nRs",
+      "author": "和国 谢",
+      "alt": "Cooked food on brown ceramic plate",
+      "id": "-yMznIW7nRs",
+      "url": "https://images.unsplash.com/photo-1561282664-b780e60a3e7f",
+      "original_width": 7952,
+      "original_height": 5304
+    },
+    {
+      "source": "https://unsplash.com/photos/man-in-white-shirt-cooking-on-stove-zfPhBuR3LIQ",
+      "author": "Derek Lee",
+      "alt": "Man in white shirt cooking on stove",
+      "id": "zfPhBuR3LIQ",
+      "url": "https://images.unsplash.com/photo-1589293053074-e5499abade96",
+      "original_width": 6690,
+      "original_height": 4484
+    },
+    {
+      "source": "https://unsplash.com/photos/brown-ceramic-teapot-on-brown-wooden-table-7c4lkKgnOko",
+      "author": "jay huang",
+      "alt": "Brown ceramic teapot on brown wooden table",
+      "id": "7c4lkKgnOko",
+      "url": "https://images.unsplash.com/photo-1629440400842-9108c0ccf336",
+      "original_width": 4085,
+      "original_height": 5427
+    },
+    {
+      "source": "https://unsplash.com/photos/three-small-pies-sitting-on-top-of-a-black-plate-WdZ3qItLcjU",
+      "author": "Moonyang Lin",
+      "alt": "Three small pies sitting on top of a black plate",
+      "id": "WdZ3qItLcjU",
+      "url": "https://images.unsplash.com/photo-1637273483570-10e72651892e",
+      "original_width": 3626,
+      "original_height": 5439
+    },
+    {
+      "source": "https://unsplash.com/photos/a-person-cooking-food-in-a-wok-on-a-stove-MQlXQfppELk",
+      "author": "Jack Wu",
+      "alt": "A person cooking food in a wok on a stove",
+      "id": "MQlXQfppELk",
+      "url": "https://images.unsplash.com/photo-1672562710391-01284d39e878",
+      "original_width": 5562,
+      "original_height": 3476
+    },
+    {
+      "source": "https://unsplash.com/photos/a-wooden-table-topped-with-plates-and-bowls-of-food-RY4Yg2O_MOQ",
+      "author": "Daniel",
+      "alt": "A wooden table topped with plates and bowls of food",
+      "id": "RY4Yg2O_MOQ",
+      "url": "https://images.unsplash.com/photo-1704409043347-fb32f0b6bdcb",
+      "original_width": 5907,
+      "original_height": 3938
+    },
+    {
+      "source": "https://unsplash.com/photos/a-wooden-table-topped-with-bowls-of-food-3t04amJQ2N8",
+      "author": "Zhe ZHANG",
+      "alt": "A wooden table topped with bowls of food",
+      "id": "3t04amJQ2N8",
+      "url": "https://images.unsplash.com/photo-1707013533606-62919aa3aa29",
+      "original_width": 3943,
+      "original_height": 2799
+    },
+    {
+      "source": "https://unsplash.com/photos/a-group-of-people-sitting-around-a-table-full-of-food-0hEWbS_a1ZU",
+      "author": "Samuel Yongbo Kwon",
+      "alt": "A group of people sitting around a table full of food",
+      "id": "0hEWbS_a1ZU",
+      "url": "https://images.unsplash.com/photo-1723853310545-b657f3e36396",
+      "original_width": 4000,
+      "original_height": 2650
+    },
+    {
+      "source": "https://unsplash.com/photos/roasted-ducks-and-chickens-hanging-in-a-shop-window-nWDTcqxd1QU",
+      "author": "Zhen Yao",
+      "alt": "Roasted ducks and chickens hanging in a shop window",
+      "id": "nWDTcqxd1QU",
+      "url": "https://images.unsplash.com/photo-1767022705216-11d0870e79f1",
+      "original_width": 2837,
+      "original_height": 4256
+    },
+    {
+      "source": "https://unsplash.com/photos/a-feast-of-various-chinese-dishes-on-a-round-table-gICKoQgQALs",
+      "author": "jason hu",
+      "alt": "A feast of various chinese dishes on a round table",
+      "id": "gICKoQgQALs",
+      "url": "https://images.unsplash.com/photo-1780375578105-e4c938ce2c38",
+      "original_width": 4240,
+      "original_height": 2832
+    },
+    {
+      "source": "https://unsplash.com/photos/two-bowls-of-rice-with-roasted-duck-pork-and-chicken-8jrBNCyF75w",
+      "author": "Zion C",
+      "alt": "Two bowls of rice with roasted duck pork and chicken",
+      "id": "8jrBNCyF75w",
+      "url": "https://images.unsplash.com/photo-1785899578127-f3883106c735",
+      "original_width": 4284,
+      "original_height": 5712
+    },
+    {
+      "source": "https://unsplash.com/photos/restaurant-interior-with-teal-door-b6extoeT7BA",
+      "author": "Siborey Sean",
+      "alt": "Restaurant interior with teal door",
+      "id": "b6extoeT7BA",
+      "url": "https://images.unsplash.com/photo-1786331312547-b34de94dcc4f",
+      "original_width": 6000,
+      "original_height": 4000
+    },
+    {
+      "source": "https://unsplash.com/photos/mapo-tofu-and-cucumber-salad-lunch-U3-UXOUds9s",
+      "author": "Zoshua Colah",
+      "alt": "Mapo tofu and cucumber salad lunch",
+      "id": "U3-UXOUds9s",
+      "url": "https://images.unsplash.com/photo-1788537330018-5bdc6ae1ff4c",
+      "original_width": 4000,
+      "original_height": 2824
+    }
+  ]
+}

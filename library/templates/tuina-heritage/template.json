@@ -30,18 +30,9 @@
   "stat": "var(--c-primary)",
   "radius": "0"
  },
- "types": [
-  "company",
-  "landing"
- ],
- "industries": [
-  "massage",
-  "health"
- ],
- "styles": [
-  "elegant",
-  "organic"
- ],
+ "types": ["booking"],
+ "industries": ["massage"],
+ "styles": ["retro"],
  "license": "库内自有",
  "pages": [
   {

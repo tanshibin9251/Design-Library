@@ -30,20 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "20px"
  },
- "types": [
-  "landing",
-  "company"
- ],
- "industries": [
-  "agency",
-  "saas",
-  "homeservices"
- ],
- "styles": [
-  "warm",
-  "organic",
-  "editorial"
- ],
+ "types": ["landing"],
+ "industries": ["saas"],
+ "styles": ["warm"],
  "license": "库内自有",
  "pages": [
   {

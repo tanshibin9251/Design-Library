@@ -31,17 +31,9 @@
   "stat": "var(--c-accent)",
   "fsb": "18px"
  },
- "types": [
-  "blog",
-  "company"
- ],
- "industries": [
-  "media"
- ],
- "styles": [
-  "editorial",
-  "typographic"
- ],
+ "types": ["blog"],
+ "industries": ["media"],
+ "styles": ["editorial"],
  "license": "库内自有",
  "pages": [
   {

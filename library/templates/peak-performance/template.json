@@ -30,17 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "18px"
  },
- "types": [
-  "ecommerce"
- ],
- "industries": [
-  "sports",
-  "tech"
- ],
- "styles": [
-  "dark",
-  "futuristic"
- ],
+ "types": ["ecommerce"],
+ "industries": ["sports"],
+ "styles": ["futuristic"],
  "license": "库内自有",
  "pages": [
   {

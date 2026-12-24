@@ -404,12 +404,12 @@
   }
  },
  "fine-dining": {
-  "v": "ad33c992",
-  "h": 3183,
+  "v": "70c6fd68",
+  "h": 5200,
   "sec": {
-   "footer": 605,
+   "footer": 710,
    "price": 1000,
-   "faq": 990,
+   "faq": 1000,
    "contact": 1000,
    "team": 1000
   },
@@ -482,17 +482,6 @@
    "team": "team"
   }
  },
- "grownotic": {
-  "v": "fbe3b90a",
-  "h": 5200,
-  "sec": {
-   "footer": 947,
-   "contact": 1000
-  },
-  "pg": {
-   "contact": "contact"
-  }
- },
  "hanabi-matsuri": {
   "v": "54f688a3",
   "h": 4149,
@@ -504,6 +493,21 @@
   "pg": {
    "price": "tickets",
    "faq": "faq"
+  }
+ },
+ "hap-lok": {
+  "v": "e3eff1d6",
+  "h": 4331,
+  "sec": {
+   "footer": 483,
+   "price": 748,
+   "faq": 794,
+   "contact": 1000
+  },
+  "pg": {
+   "price": "menu",
+   "faq": "faq",
+   "contact": "visit"
   }
  },
  "happy-paws": {
@@ -594,14 +598,6 @@
    "team": "sensei"
   }
  },
- "job-atlas": {
-  "v": "914d4f17",
-  "h": 4422,
-  "sec": {
-   "footer": 430
-  },
-  "pg": {}
- },
  "kissa-showa": {
   "v": "c7808ae7",
   "h": 2410,
@@ -624,23 +620,6 @@
   },
   "pg": {
    "faq": "faq"
-  }
- },
- "lens-light": {
-  "v": "19d18e61",
-  "h": 3292,
-  "sec": {
-   "footer": 737,
-   "price": 1000,
-   "faq": 1000,
-   "contact": 1000,
-   "team": 1000
-  },
-  "pg": {
-   "price": "pricing",
-   "faq": "faq",
-   "contact": "contact",
-   "team": "team"
   }
  },
  "lexington-law": {
@@ -919,20 +898,18 @@
   }
  },
  "restaurant-warm": {
-  "v": "1584f2a7",
-  "h": 2915,
+  "v": "094f5b3b",
+  "h": 5200,
   "sec": {
-   "footer": 755,
+   "footer": 516,
    "price": 1000,
-   "faq": 885,
-   "contact": 1000,
-   "team": 1000
+   "faq": 1000,
+   "contact": 1000
   },
   "pg": {
    "price": "pricing",
    "faq": "faq",
-   "contact": "contact",
-   "team": "team"
+   "contact": "contact"
   }
  },
  "retro-diner": {

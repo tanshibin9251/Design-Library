@@ -30,18 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "0"
  },
- "types": [
-  "company",
-  "landing"
- ],
- "industries": [
-  "events"
- ],
- "styles": [
-  "elegant",
-  "minimal",
-  "organic"
- ],
+ "types": ["company"],
+ "industries": ["events"],
+ "styles": ["elegant"],
  "license": "库内自有",
  "pages": [
   {

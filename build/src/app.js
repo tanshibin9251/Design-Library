@@ -63,7 +63,9 @@ function rootCSS(x,static_){const t=st('template',x),v=tplVars(x);
  v['--f-head']=`'${t.head}'${CJK}`;v['--f-body']=`'${t.body}'${CJK}`;
  if(static_){['primary','secondary','accent','surface'].forEach(k=>v['--on-'+k]=onc(t[k]))}
  return':root{\n'+Object.entries(v).map(([k,a])=>`  ${k}: ${a};`).join('\n')+'\n}'}
-const links=(html,fn)=>html.replace(/\{\{p:([\w-]+)\}\}/g,(_,s)=>fn(s));
+/* {{p:page}} becomes a link, {{img:file}} a photo that ships with the template: assets/img/ inside a download, the public address everywhere else */
+const links=(html,fn,ib='')=>html.replace(/\{\{p:([\w-]+)\}\}/g,(_,s)=>fn(s)).replace(/\{\{img:([\w.-]+)\}\}/g,(_,n)=>ib+n);
+const imgURL=x=>new URL(`api/website/templates/${x.pg}/${x.slug}/img/`,document.baseURI.split('#')[0]).href;
 const RAWJS="<script>document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('#/')===0){e.preventDefault();parent.postMessage({type:'dl-page',page:h.slice(2)},'*')}});parent.postMessage({type:'dl-ready'},'*')<\/script>";
 function rawDoc(x,start){let h=links(x.pages[start]||x.pages.home||'',s=>'#/'+s);return /<\/body>/i.test(h)?h.replace(/<\/body>/i,()=>RAWJS+'</body>'):h+RAWJS}
 /* preview only, never exported: puts the client's name or logo in the header, and scrolls the page while the card is hovered */
@@ -73,16 +75,16 @@ if(d.logo){a.textContent='';var i=new Image();i.src=d.logo;i.alt=d.name||'';i.st
 if(d.type==='p-scroll'){cancelAnimationFrame(raf);var from=scrollY,to=d.on?document.documentElement.scrollHeight-innerHeight:0,t0=performance.now(),dur=d.on?Math.max(1500,(to-from)*1.6):500;document.documentElement.style.scrollBehavior='auto';(function s(t){var k=Math.max(0,Math.min(1,(t-t0)/dur));scrollTo(0,from+(to-from)*k);if(k<1)raf=requestAnimationFrame(s)})(t0)}})})();`;
 function previewDoc(x,start,onlyHome){if(x.format==='documents')return rawDoc(x,start);const t=st('template',x),r=onlyHome?['home']:Object.keys(x.pages);
  const mains=r.map(s=>`<main data-page="${s}"${s===start?' class="on"':''}>${x.pages[s]}</main>`).join('');
- return links(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="${gfonts(t)}"><style>${rootCSS(x,false)}\n${DATA.css}</style><style id="ptcss">${t.pt==='none'?'':ptCSS(t.pt)}</style>${!onlyHome&&S.live&&DATA.livecss?`<style>${DATA.livecss}</style>`:''}</head><body>${x.nav}${mains}${x.foot}<script>${PVJS}<\/script><script>window.START=${JSON.stringify(start)};window.PTON=${t.pt!=='none'};${DATA.runtime}<\/script>${!onlyHome&&S.live&&DATA.livejs?`<script>window.LIVE=${JSON.stringify(x.live||[])};${DATA.livejs}<\/script>`:''}</body></html>`,s=>'#/'+s)}
+ return links(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="${gfonts(t)}"><style>${rootCSS(x,false)}\n${DATA.css}</style><style id="ptcss">${t.pt==='none'?'':ptCSS(t.pt)}</style>${!onlyHome&&S.live&&DATA.livecss?`<style>${DATA.livecss}</style>`:''}</head><body>${x.nav}${mains}${x.foot}<script>${PVJS}<\/script><script>window.START=${JSON.stringify(start)};window.PTON=${t.pt!=='none'};${DATA.runtime}<\/script>${!onlyHome&&S.live&&DATA.livejs?`<script>window.LIVE=${JSON.stringify(x.live||[])};${DATA.livejs}<\/script>`:''}</body></html>`,s=>'#/'+s,imgURL(x))}
 /* single standalone page (inline css) */
-function pageFile(x,slug,ext){const t=st('template',x),pg=x.pages[slug]||x.pages.home;
- return links(`<!doctype html>\n<html lang="en"><head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<title>${esc2(x.pagelist.find(p=>p.slug===slug).label)} · ${esc2(x.name)}</title>\n<link rel="stylesheet" href="${gfonts(t)}">\n<style>\n${rootCSS(x,true)}\n${styleCSS(x)}</style>\n</head><body${lum(t.surface)<.25?' class="dk"':''}>\n${x.nav}\n<main>${pg}</main>\n${x.foot}\n</body></html>\n`,s=>href(s,ext))}
+function pageFile(x,slug,ext,ib=imgURL(x)){const t=st('template',x),pg=x.pages[slug]||x.pages.home;
+ return links(`<!doctype html>\n<html lang="en"><head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<title>${esc2(x.pagelist.find(p=>p.slug===slug).label)} · ${esc2(x.name)}</title>\n<link rel="stylesheet" href="${gfonts(t)}">\n<style>\n${rootCSS(x,true)}\n${styleCSS(x)}</style>\n</head><body${lum(t.surface)<.25?' class="dk"':''}>\n${x.nav}\n<main>${pg}</main>\n${x.foot}\n</body></html>\n`,s=>href(s,ext),ib)}
 /* ---------- zip (store only) ---------- */
 const CRCT=(()=>{const t=[];for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
 const crc32=b=>{let c=0xFFFFFFFF;for(let i=0;i<b.length;i++)c=CRCT[(c^b[i])&255]^(c>>>8);return(c^0xFFFFFFFF)>>>0};
 function makeZip(files){const enc=new TextEncoder(),parts=[],cd=[];let off=0;const d=new Date(),dt=((d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1)),dd=(((d.getFullYear()-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate());
  const u16=n=>[n&255,(n>>8)&255],u32=n=>[n&255,(n>>8)&255,(n>>16)&255,(n>>>24)&255];
- files.forEach(f=>{const nm=enc.encode(f.name),data=enc.encode(f.data),crc=crc32(data);
+ files.forEach(f=>{const nm=enc.encode(f.name),data=f.data instanceof Uint8Array?f.data:enc.encode(f.data),crc=crc32(data);
   const lh=new Uint8Array([0x50,0x4b,3,4,...u16(20),...u16(0x0800),...u16(0),...u16(dt),...u16(dd),...u32(crc),...u32(data.length),...u32(data.length),...u16(nm.length),...u16(0)]);
   parts.push(lh,nm,data);
   cd.push(new Uint8Array([0x50,0x4b,1,2,...u16(20),...u16(20),...u16(0x0800),...u16(0),...u16(dt),...u16(dd),...u32(crc),...u32(data.length),...u32(data.length),...u16(nm.length),...u16(0),...u16(0),...u16(0),...u16(0),...u32(0),...u32(off)]),nm);
@@ -96,32 +98,35 @@ const tokensCSS=x=>{const t=st('template',x);return`/* ${x.name} — design toke
 const styleCSS=x=>DATA.css.replace('main[data-page]{display:none}main[data-page].on{display:block}\n','')+(x&&st('template',x).pt!=='none'?'\n/* page transition: '+st('template',x).pt+' */\n'+ptCSS(st('template',x).pt):'');
 const slugName=x=>x.slug;
 function readme(x,kind){const n=Object.keys(x.pages).length;return`# ${x.name}\n\nExported from Design Library · ${n} pages · ${kind}\n\n## Structure\n- assets/css/tokens.css  ← colours, fonts, sizes, content width, section spacing\n- assets/css/style.css   ← components and layout (uses the tokens)\n${kind==='PHP'?'- includes/header.php, includes/footer.php  ← shared header and footer\n- *.php  ← one file per page\n':'- *.html  ← one file per page\n'}\n## Customise\nOpen assets/css/tokens.css and change the variables. Pages: ${x.pagelist.map(p=>p.label).join(', ')}.\n\nAll text and images are placeholders — replace them with your own.\n`}
-function zipHTML(x){const f=[];Object.keys(x.pages).forEach(s=>{const d=pageFile(x,s,'html').replace(/<style>[\s\S]*?<\/style>/,'<link rel="stylesheet" href="assets/css/tokens.css">\n<link rel="stylesheet" href="assets/css/style.css">').replace(/<link rel="stylesheet" href="https:\/\/fonts[^>]*>\n/,'');f.push({name:href(s,'html'),data:d})});
+/* photos are fetched only when somebody downloads */
+async function imgFiles(x,to){return Promise.all((x.imgs||[]).map(async n=>{const r=await fetch(imgURL(x)+n);if(!r.ok)throw Error(n);return{name:to+n,data:new Uint8Array(await r.arrayBuffer())}}))}
+function zipWith(x,name,files,to){if(!(x.imgs||[]).length)return download(name,makeZip(files));toast('正在准备照片');imgFiles(x,to).then(i=>download(name,makeZip([...files,...i])),()=>toast('照片载入不了，请再试一次'))}
+function zipHTML(x){const f=[];Object.keys(x.pages).forEach(s=>{const d=pageFile(x,s,'html','assets/img/').replace(/<style>[\s\S]*?<\/style>/,'<link rel="stylesheet" href="assets/css/tokens.css">\n<link rel="stylesheet" href="assets/css/style.css">').replace(/<link rel="stylesheet" href="https:\/\/fonts[^>]*>\n/,'');f.push({name:href(s,'html'),data:d})});
  f.push({name:'assets/css/tokens.css',data:tokensCSS(x)},{name:'assets/css/style.css',data:styleCSS(x)},{name:'README.md',data:readme(x,'HTML')});return f}
-function zipPHP(x){const t=st('template',x),f=[];const nav=links(x.nav,s=>href(s,'php')),foot=links(x.foot,s=>href(s,'php'));
+function zipPHP(x){const t=st('template',x),f=[];const nav=links(x.nav,s=>href(s,'php'),'assets/img/'),foot=links(x.foot,s=>href(s,'php'),'assets/img/');
  f.push({name:'includes/header.php',data:`<?php\n// Usage in a page:  $title = 'About'; include 'includes/header.php';\n$title = $title ?? '${x.name.replace(/'/g,"\\'")}';\n$dark = ${lum(t.surface)<.25?'true':'false'};\n?>\n<!doctype html>\n<html lang="en"><head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<title><?= htmlspecialchars($title) ?> · ${esc2(x.name)}</title>\n<link rel="stylesheet" href="assets/css/tokens.css">\n<link rel="stylesheet" href="assets/css/style.css">\n</head><body<?= $dark ? ' class="dk"' : '' ?>>\n${nav}\n<main>\n`},{name:'includes/footer.php',data:`</main>\n${foot}\n</body></html>\n`});
- Object.keys(x.pages).forEach(s=>{const lab=x.pagelist.find(p=>p.slug===s).label;f.push({name:href(s,'php'),data:`<?php $title = '${lab.replace(/'/g,"\\'")}'; include 'includes/header.php'; ?>\n${links(x.pages[s],q=>href(q,'php'))}\n<?php include 'includes/footer.php'; ?>\n`})});
+ Object.keys(x.pages).forEach(s=>{const lab=x.pagelist.find(p=>p.slug===s).label;f.push({name:href(s,'php'),data:`<?php $title = '${lab.replace(/'/g,"\\'")}'; include 'includes/header.php'; ?>\n${links(x.pages[s],q=>href(q,'php'),'assets/img/')}\n<?php include 'includes/footer.php'; ?>\n`})});
  f.push({name:'assets/css/tokens.css',data:tokensCSS(x)},{name:'assets/css/style.css',data:styleCSS(x)},{name:'.htaccess',data:'# Optional: serve /about instead of /about.php\nRewriteEngine On\nRewriteCond %{REQUEST_FILENAME} !-f\nRewriteCond %{REQUEST_FILENAME} !-d\nRewriteRule ^([a-z0-9-]+)/?$ $1.php [L]\n'},{name:'README.md',data:readme(x,'PHP')});return f}
 function elGlobals(x){const t=st('template',x),z=sizes(x);return JSON.stringify({template:x.slug,global_colors:{primary:t.primary,secondary:t.secondary,text:t.text,accent:t.accent,custom:{surface:t.surface,border:t.border}},global_fonts:{headings:t.head,body:t.body},sizes:{h1:z.h1,h2:z.h2,h3:z.h3,body:z.body},radius:z.radius,section_padding:z.pad,content_width:z.w,pages:x.pagelist.map(p=>p.slug)},null,2)}
 function elPrompt(x){const t=st('template',x),z=sizes(x);return`# Build "${x.name}" in Elementor\n\nYou are working in WordPress with Elementor (Pro) through MCP. Recreate this template.\n\n## 1. Site Settings › Global Colors\nPrimary ${t.primary} · Secondary ${t.secondary} · Text ${t.text} · Accent ${t.accent} · Surface ${t.surface} · Border ${t.border}\n\n## 2. Global Fonts\nHeadings: ${t.head} · Body: ${t.body}\nH1 ${z.h1} / H2 ${z.h2} / H3 ${z.h3} / Body ${z.body}\n\n## 3. Layout\nContent width ${z.w} · Section padding ${z.pad} vertical · Border radius ${z.radius}\n\n## 4. Pages to create (use the HTML files in /html as the visual reference)\n${x.pagelist.map(p=>`- ${p.label} (${p.slug}) — html/${p.slug}.html`).join('\n')}\n\n## Rules\n- Bind every colour and font to the Global Colors / Fonts above. Never hard-code hex.\n- Use native widgets (Heading, Text, Button, Image Box, Icon List, Form). Use the HTML widget only for effects.\n- Build the header and footer once as Theme Builder templates; use the Menu widget for navigation.\n`}
-function elKit(x){const f=[{name:'README.md',data:`# ${x.name} — Elementor kit\n\n- global-style.json: colours, fonts, sizes\n- prompt-for-claude-code.md: paste into Claude Code (with your Elementor MCP) to build the site\n- html/: every page as standalone HTML — open in a browser for reference or paste into an Elementor HTML widget\n- tokens.css: Additional CSS for Elementor › Site Settings\n\nNote: this is not an Elementor .json import file. Elementor builds are best recreated with native widgets; the prompt and globals make that fast.\n`},{name:'global-style.json',data:elGlobals(x)},{name:'prompt-for-claude-code.md',data:elPrompt(x)},{name:'tokens.css',data:tokensCSS(x)}];Object.keys(x.pages).forEach(s=>f.push({name:'html/'+s+'.html',data:pageFile(x,s,'html')}));return f}
+function elKit(x){const f=[{name:'README.md',data:`# ${x.name} — Elementor kit\n\n- global-style.json: colours, fonts, sizes\n- prompt-for-claude-code.md: paste into Claude Code (with your Elementor MCP) to build the site\n- html/: every page as standalone HTML — open in a browser for reference or paste into an Elementor HTML widget\n- tokens.css: Additional CSS for Elementor › Site Settings\n\nNote: this is not an Elementor .json import file. Elementor builds are best recreated with native widgets; the prompt and globals make that fast.\n`},{name:'global-style.json',data:elGlobals(x)},{name:'prompt-for-claude-code.md',data:elPrompt(x)},{name:'tokens.css',data:tokensCSS(x)}];Object.keys(x.pages).forEach(s=>f.push({name:'html/'+s+'.html',data:pageFile(x,s,'html','../img/')}));return f}
 const EXPT={
  css:x=>tokensCSS(x),json:x=>elGlobals(x),globals:x=>elGlobals(x),prompt:x=>elPrompt(x),
  page:x=>pageFile(x,S.page,'html'),
- php:x=>`<?php $title = '${x.pagelist.find(p=>p.slug===S.page).label}'; include 'includes/header.php'; ?>\n${links(x.pages[S.page],q=>href(q,'php'))}\n<?php include 'includes/footer.php'; ?>`};
+ php:x=>`<?php $title = '${x.pagelist.find(p=>p.slug===S.page).label}'; include 'includes/header.php'; ?>\n${links(x.pages[S.page],q=>href(q,'php'),imgURL(x))}\n<?php include 'includes/footer.php'; ?>`};
 /* ---------- exports: effects ---------- */
 const fxVars=()=>{const t=st('effect');return`:root{\n${KEYS.map(k=>`  --${k}: ${t[k]};`).join('\n')}\n  --on-primary: ${onc(t.primary)};\n  --on-accent: ${onc(t.accent)};\n  --font-heading: '${t.head}', 'Noto Serif SC', serif;\n  --font-body: '${t.body}', 'Noto Sans SC', sans-serif;\n  --radius: ${t.radius}px;\n  --scale: ${t.scale/100};   /* text size multiplier */\n  --speed: ${t.speed/100};   /* animation speed multiplier */\n}`};
 const fxSnippet=x=>{const t=st('effect');return`<!-- ${x.name} — paste where you want it -->\n<link rel="stylesheet" href="${gfonts(t)}">\n<style>\n${fxVars()}\n\n${x.css}\n</style>\n\n${x.html}\n${x.js?`\n<script>\n${x.js}\n<\/script>`:''}`};
 /* ---------- json site / transition exports ---------- */
-function jsonSite(x){const t=st('template',x),z=sizes(x),c={};KEYS.forEach(k=>c[k]=t[k]);
- return JSON.stringify({format:'design-library-site@1',template:x.slug,name:x.name,tokens:{colors:c,fonts:{heading:t.head,body:t.body},sizes:{h1:z.h1,h2:z.h2,h3:z.h3,body:z.body},radius:z.radius,section_padding:z.pad,content_width:z.w},page_transition:{name:t.pt,duration_ms:t.ptdur,css:t.pt==='none'?'':ptCSS(t.pt)},taxonomy:{types:x.types,industries:x.ind,styles:x.styles},nav_html:x.nav,footer_html:x.foot,css:styleCSS(x),pages:x.pagelist.map(p=>({slug:p.slug,label:p.label,group:p.group,html:x.pages[p.slug]}))},null,2)}
+function jsonSite(x){const t=st('template',x),z=sizes(x),c={},J=h=>links(h,s=>`{{p:${s}}}`,imgURL(x));KEYS.forEach(k=>c[k]=t[k]);
+ return JSON.stringify({format:'design-library-site@1',template:x.slug,name:x.name,tokens:{colors:c,fonts:{heading:t.head,body:t.body},sizes:{h1:z.h1,h2:z.h2,h3:z.h3,body:z.body},radius:z.radius,section_padding:z.pad,content_width:z.w},page_transition:{name:t.pt,duration_ms:t.ptdur,css:t.pt==='none'?'':ptCSS(t.pt)},taxonomy:{types:x.types,industries:x.ind,styles:x.styles},nav_html:J(x.nav),footer_html:J(x.foot),css:styleCSS(x),pages:x.pagelist.map(p=>({slug:p.slug,label:p.label,group:p.group,html:J(x.pages[p.slug])}))},null,2)}
 const ptVars=x=>{const t=st('transition',x);return`:root {\n  --pt-dur: ${t.dur}ms;\n  --pt-ease: ${t.ease};\n  --pt-color: ${t.color};\n}`};
 const ptSnippet=x=>`/* Page transition — ${x.name} */\n${ptVars(x)}\n\n${x.css}`;
 const ptUse=x=>`HOW TO USE — ${x.name}\n\n1) Static HTML / PHP site (multi-page)\n   Paste the CSS into your shared stylesheet (e.g. assets/css/style.css).\n   Every page that loads it animates on navigation. No JavaScript needed.\n\n2) Single-page app / custom JS\n   Wrap your DOM update:\n   document.startViewTransition(() => { render(newPage); });\n   The same CSS drives the animation.\n\n3) Elementor\n   Site Settings › Custom CSS › paste the CSS. Works on normal page-to-page links.\n\n4) Keep the header still\n   The snippet already sets  .nav { view-transition-name: site-nav }.\n   Change the selector if your header uses another class.\n\nBrowser support: Chrome / Edge 126+ and Safari 18.2+ animate between pages.\nBrowsers without support (e.g. Firefox) simply navigate normally — nothing breaks.\nPlease respect reduced motion:\n   @media (prefers-reduced-motion: reduce) { ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; } }`;
 /* ---------- routing / filtering ---------- */
 const go=h=>{location.hash=h};
 /* the list view lives in the URL (#/?s=template&sty=warm&q=cafe), so refresh, Back and shared links keep the same filters. Older links still work. */
-const STY_OLD={aurora:'futuristic',glass:'futuristic',darkluxury:'dark',earthy:'organic',swiss:'typographic',scandi:'minimal',artdeco:'elegant',handdrawn:'warm',clay:'playful',y2k:'playful'};
+const STY_OLD={aurora:'futuristic',glass:'futuristic',geometric:'futuristic',darkluxury:'dark',earthy:'warm',organic:'warm',handdrawn:'warm',swiss:'editorial',typographic:'editorial',scandi:'minimal',artdeco:'elegant',clay:'playful',y2k:'playful',pastel:'playful',neobrutal:'bold',maximal:'bold'};
 const MOVED=Object.fromEntries(['wave','slant','curve','torn-paper'].map(s=>['effect/divider-'+s,'effect/decor-divider-sampler']));
 function listQS(){const p=new URLSearchParams(),put=(k,v)=>{if(Array.isArray(v)?v.length:v)p.set(k,Array.isArray(v)?v.join(','):v)},sec=S.sec;
  p.set('s',sec);put('q',S.q.trim());
@@ -136,7 +141,10 @@ function syncList(){try{const h=lh();if(location.hash!==h){history.replaceState(
 function applyQS(qs){const p=new URLSearchParams(qs),g=k=>p.get(k)||'',l=k=>g(k)?g(k).split(',').filter(Boolean):[],sec=g('s')||'template';
  S.sec=KIND.hasOwnProperty(sec)?sec:'template';S.q=g('q');S.grp=l('g').filter(v=>WHO.some(w=>w[0]===v&&v!=='any'));S.sort=SORTS.some(o=>o[0]===g('o'))?g('o'):'';
  const sty=[...new Set(l('sty').map(id=>STY_OLD[id]||id))];
- S.f={type:l('type'),ind:l('ind'),sty,col:l('col')};FG.forEach(([k,,opts])=>{S.f[k]=S.f[k].filter(id=>opts.some(o=>o.id===id))});
+ S.f={type:l('type'),ind:l('ind'),sty,col:l('col')};
+ if(l('g').includes('shop'))S.f.type.push('ecommerce'); /* 网店 used to sit among the industries */
+ S.f.ind=S.f.ind.filter(id=>{if(DATA.templates.some(t=>t.ind.includes(id)))return true;const w=WHO.find(w=>(w[2]||[]).includes(id));if(w&&!S.grp.includes(w[0]))S.grp.push(w[0]);return false});
+ FG.forEach(([k,,opts])=>{S.f[k]=S.f[k].filter(id=>opts.some(o=>o.id===id))});
  if(ecat(g('ec'))&&DATA.effects.some(f=>f.cat===g('ec')))S.ecat=g('ec');else if(g('ec')==='dividers')S.ecat='decor';S.tech=['css','js'].includes(g('tech'))?g('tech'):'';
  S.tgrp=DATA.ptgroups.includes(g('tg'))?g('tg'):'';
  S.gf={type:l('gt').filter(id=>GT[id]),sty:l('gs').filter(id=>YL[id])};
@@ -193,7 +201,7 @@ function altsOf(tok){if(ALT[tok])return ALT[tok];const o=[];SYN.forEach(g=>{if(g
 const WRE={};
 function wordHit(h,a){if(isCJK(a))return h.includes(a);const r=WRE[a]||(WRE[a]=new RegExp('(^|[^a-z0-9])'+a.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?![a-z0-9])'));return r.test(h)}
 const HAY=new WeakMap();
-const hayOf=x=>{let h=HAY.get(x);if(h===undefined){h=(x.name+' '+(x.zh||'')+' '+(x.line||'')+' '+(x.tag||'')+' '+(x.types?WHO.filter(w=>w[2]||w[3]).filter(w=>inWho(x,w)).map(w=>w[1]).join(' '):'')+' '+(x.cat&&(ecat(x.cat)||AC[x.cat])?(ecat(x.cat)||AC[x.cat]).zh+' ':'')+' '+x.slug+' '+(x.types||[]).map(t=>TL[t]+' '+EN['type'+t]+' '+t).join(' ')+' '+(x.ind||[]).map(t=>IL[t]+' '+EN['ind'+t]+' '+t).join(' ')+' '+(x.styles||[]).map(t=>YL[t]+' '+EN['sty'+t]+' '+t).join(' ')+' '+(x.pagelist||[]).map(p=>p.label).join(' ')+' '+(x.cat||'')+' '+(x.group||'')+' '+(x.type||'')+' '+(x.size?x.size.label:'')+' '+(x.tags||[]).join(' ')).toLowerCase();HAY.set(x,h)}return h};
+const hayOf=x=>{let h=HAY.get(x);if(h===undefined){h=(x.name+' '+(x.zh||'')+' '+(x.line||'')+' '+(x.tag||'')+' '+(x.types?(whoOf(x)||[])[1]||'':'')+' '+(x.cat&&(ecat(x.cat)||AC[x.cat])?(ecat(x.cat)||AC[x.cat]).zh+' ':'')+' '+x.slug+' '+(x.types||[]).map(t=>TL[t]+' '+EN['type'+t]+' '+t).join(' ')+' '+(x.ind||[]).map(t=>IL[t]+' '+EN['ind'+t]+' '+t).join(' ')+' '+(x.styles||[]).map(t=>YL[t]+' '+EN['sty'+t]+' '+t).join(' ')+' '+(x.pagelist||[]).map(p=>p.label).join(' ')+' '+(x.cat||'')+' '+(x.group||'')+' '+(x.type||'')+' '+(x.size?x.size.label:'')+' '+(x.tags||[]).join(' ')).toLowerCase();HAY.set(x,h)}return h};
 const matchQ=(x,q)=>{const h=hayOf(x);return q.split(/\s+/).filter(Boolean).every(t=>h.includes(t)||altsOf(t).some(a=>wordHit(h,a)))};
 /* nothing found: suggest the closest site type / industry / style, and say where else the words do match */
 const lev=(a,b)=>{const d=[];for(let i=0;i<=a.length;i++){d[i]=[i];for(let j=1;j<=b.length;j++){d[i][j]=i?Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1)):j;if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])d[i][j]=Math.min(d[i][j],d[i-2][j-2]+1)}}return d[a.length][b.length]};
@@ -212,16 +220,16 @@ function list(){const q=S.q.trim().toLowerCase();
 const ecat=id=>DATA.ecats.find(c=>c.id===id);
 /* ---------- extra exports ---------- */
 EXPT.rawpage=x=>links(x.pages[S.page]||x.pages.home,q=>href(q,'html'));
-function pageWidget(x){const pg=x.pages[S.page]||x.pages.home;return`<style>\n${rootCSS(x,true)}\n${styleCSS(x)}</style>\n${links(x.nav,s=>href(s,'html'))}\n<main>${links(pg,s=>href(s,'html'))}</main>\n${links(x.foot,s=>href(s,'html'))}`}
+function pageWidget(x){const pg=x.pages[S.page]||x.pages.home;return`<style>\n${rootCSS(x,true)}\n${styleCSS(x)}</style>\n${links(x.nav,s=>href(s,'html'),imgURL(x))}\n<main>${links(pg,s=>href(s,'html'),imgURL(x))}</main>\n${links(x.foot,s=>href(s,'html'),imgURL(x))}`}
 EXPT.widget=pageWidget;EXPT.tok=x=>elGlobals(x);EXPT.snip=x=>fxSnippet(x);EXPT.vars=()=>fxVars();EXPT.ptcss=x=>ptSnippet(x);EXPT.ptuse=x=>ptUse(x);
 const partHTML=x=>x.format==='documents'?links(x.pages[x.sp[S.part]||'home']||x.pages.home,q=>href(q,'html')):pageFile(x,x.sp[S.part]||'home','html');
 function doDownload(w,x=cur()){const n=x.slug;
  if(w==='a-file'){const a=x;if(a.format==='svg')download(a.slug+'.svg',acolored(a),'image/svg+xml');else{const l=document.createElement('a');l.href=aurl(a);l.download=a.file;document.body.appendChild(l);l.click();l.remove()}}
  else if(w==='g-html')download(n+'.html',gdoc(x,gcols(x)),'text/html');
  else if(w==='g-doc')download(n+'-DESIGN.md',x.design||'','text/markdown');
- else if(w==='zip-html')download(n+'-html-site.zip',makeZip(zipHTML(x)));
- else if(w==='zip-php')download(n+'-php-site.zip',makeZip(zipPHP(x)));
- else if(w==='zip-el')download(n+'-elementor-kit.zip',makeZip(elKit(x)));
+ else if(w==='zip-html')zipWith(x,n+'-html-site.zip',zipHTML(x),'assets/img/');
+ else if(w==='zip-php')zipWith(x,n+'-php-site.zip',zipPHP(x),'assets/img/');
+ else if(w==='zip-el')zipWith(x,n+'-elementor-kit.zip',elKit(x),'img/');
  else if(w==='zip-raw')download(n+'-site.zip',makeZip(Object.keys(x.pages).map(s=>({name:href(s,'html'),data:links(x.pages[s],q=>href(q,'html'))}))));
  else if(w==='json-site')download(n+'.site.json',jsonSite(x),'application/json');
  else if(w==='page-html')download(href(S.page,'html'),x.format==='documents'?EXPT.rawpage(x):pageFile(x,S.page,'html'),'text/html');
@@ -252,12 +260,13 @@ EXPT.ause=x=>`Asset: ${x.name} (${x.slug}) — ${x.cat}, ${x.format}${x.w?', '+x
 
 /* ---------- names shown on screen ---------- */
 const PROMOTED=['restaurant-warm','renovo-studio','fixit-home','kissa-showa','clay-beauty','blueprint-build'];
-const WHO=[['any','客户',null],['food','餐厅或咖啡店',['restaurant','culinary']],['shop','网店',null,'ecommerce'],['beauty','美容美发店',['beauty','fashion']],['health','诊所或按摩店',['health','medical','massage','psychology']],['edu','补习班或课程',['education','language','coding','exam','arts']],['home','装修和维修公司',['construction','homeservices','interior']],['corp','公司或事务所',['corporate','finance','legal','saas','tech','logistics']],['stay','民宿和旅游业',['travel','realestate']],['sport','健身房或运动店',['fitness','sports']],['event','婚礼和活动',['events','photography']],['folio','设计师或工作室',['agency','photography'],'portfolio'],['ngo','社团和公益',['nonprofit','faith','government']],['pet','宠物店',['pets']],['car','汽车行',['automotive']]];
-const FEEL=[['any','都可以',[]],['warm','温暖亲切',['warm','organic']],['clean','干净简单',['minimal']],['lux','高级优雅',['elegant']],['bold','大胆抢眼',['bold','neobrutal','maximal']],['fun','活泼可爱',['playful','pastel']],['pro','专业稳重',['corporate']],['dark','深色有气氛',['dark']],['jp','日式',['japanese']],['old','复古',['retro']],['mag','像一本杂志',['editorial','typographic']],['tech','有科技感',['futuristic','geometric']]];
+/* one site = one industry, one style, one type, so the counts in each group add up to the total. Groups live in library/taxonomy.json; build.py refuses anything else */
+const WHO=[['any','客户',null],...DATA.clients.map(c=>[c.id,c.zh,c.industries])];
+const FEEL=[['any','都可以',[]],...DATA.styletax.map(s=>[s.id,s.zh,[s.id]])];
 const PARTS=[['hero','首屏'],['price','价格和配套'],['faq','常见问题'],['contact','联系和预约'],['team','团队介绍'],['footer','页脚']];
 const PGROUPS={Main:'主要页面',Shop:'网店',Proof:'案例和口碑',Content:'文章和问答',Special:'专用页面',Utility:'其他'};
 const TGZ={Soft:'柔和',Slide:'滑动',Wipe:'擦过',"3D":'立体',Pattern:'图案',Fx:'特效'};
-const inWho=(t,w)=>(w[2]||[]).some(k=>t.ind.includes(k))||(!!w[3]&&t.types.includes(w[3]));
+const inWho=(t,w)=>(w[2]||[]).some(k=>t.ind.includes(k)),whoOf=x=>WHO.slice(1).find(w=>inWho(x,w));
 const zhName=x=>x.zh||x.name;
 if(!WHO.some(w=>w[0]===S.who))S.who='food';if(!FEEL.some(f=>f[0]===S.feel))S.feel='any';
 
@@ -294,7 +303,7 @@ DATA.templates.forEach(x=>{x.cols=[hueOf(tint(x))]});FG.push(['col','颜色',HUE
 const byHue=HUES.map(h=>[h,DATA.templates.filter(x=>x.cols[0]===h[0]).map(tint).sort((a,b)=>hsl(a)[2]-hsl(b)[2])]).filter(r=>r[1].length);
 const duo=(x,eager,long,to)=>`<a class="duo" href="${to||'#/template/'+x.slug}" style="--p:${tint(x)}" aria-label="打开 ${esc(zhName(x))}"><span class="d" data-roll="${x.slug}" ${brand().on?`data-frame="template:${x.slug}"`:''}>${long&&x.pi?`<img src="${thumb(x,'-full')}" alt="" decoding="async" width="1200" height="${longH(x)}" data-jpg="${jpg(x)}">`:shot(x,eager)}</span>${brand().on||!x.pi?'':`<span class="m"><img src="${thumb(x,'-m')}" alt="" ${eager?'':'loading="lazy"'} decoding="async" width="300" height="600"></span>`}</a>`;
 const strip=x=>`<span class="strip" aria-hidden="true">${['primary','secondary','accent','surface','border'].map(k=>`<i style="background:${x.colors[k]}"></i>`).join('')}</span>`;
-const forWho=x=>{const l=WHO.slice(1).filter(w=>inWho(x,w)).map(w=>w[1]);return l.length?l.slice(0,2).join('、'):(x.ind||[]).map(i=>IL[i]).filter(Boolean).slice(0,2).join('、')||TL[x.types[0]]||''};
+const forWho=x=>(whoOf(x)||[])[1]||TL[x.types[0]]||'';
 const card=(x,why)=>`<article class="tc">${duo(x)}<div class="tb"><h3><a href="#/template/${x.slug}">${esc2(zhName(x))}</a></h3><p>${why?`<span class="why">${why}</span> `:''}${esc2(x.line||x.tag)}</p><div class="tf">${strip(x)}<span>${x.pagelist.length} 页，适合${forWho(x)}</span></div>${pick('template',x.slug)}</div></article>`;
 
 /* ---------- 首页 ---------- */
@@ -321,7 +330,7 @@ function projCtx(){const p=activeProject(),T=savedEntries().filter(e=>e.k==='tem
  <h3>接下来要做的</h3><ul class="todo">${todo.map(([ok,t,h])=>`<li class="${ok?'ok':''}"><i></i>${ok?`<span>${t}<em class="vh">（做好了）</em></span>`:h==='panel'?`<button data-panel>${t}</button>`:`<a href="${h}">${t}</a>`}</li>`).join('')}</ul>
  <a class="b k" href="#/saved">打开项目</a></div>
  ${PROJECTS.projects.length>1?`<div class="cp sub"><h3>其他项目</h3><ul class="plinks">${PROJECTS.projects.filter(x=>x.id!==p.id).slice(0,5).map(x=>`<li><button data-projgo="${x.id}">${esc2(x.name)}</button></li>`).join('')}</ul></div>`:''}</aside>`}
-const PARTPIC={hero:'trailhead-outdoor',price:'green-acre',faq:'retro-diner',contact:'grownotic',team:'estate-prime',footer:'restaurant-warm'};
+const PARTPIC={hero:'trailhead-outdoor',price:'green-acre',faq:'retro-diner',contact:'blue-hour',team:'estate-prime',footer:'restaurant-warm'};
 function homeView(){const R=recents().slice(0,8),used=new Set(),inds=WHO.slice(1).map(w=>{const l=DATA.templates.filter(t=>inWho(t,w)),t=l.find(t=>!used.has(t.slug))||l[0];if(t)used.add(t.slug);return[w,l.length,t]}).filter(r=>r[2]);
  const fx=['buttons','cards','headlines','hover','counters','lists','nav'].map(c=>DATA.effects.find(f=>f.cat===c&&f.pv)).filter(Boolean).concat(DATA.effects.filter(f=>f.pv)).filter((f,i,a)=>a.findIndex(g=>g.cat===f.cat)===i).slice(0,4);
  const parts=PARTS.map(([k,n])=>{const l=DATA.templates.filter(t=>t.pi&&(k==='hero'||t.sec[k]));return[k,n,l.find(t=>t.slug===PARTPIC[k])||l[0]]});
@@ -465,7 +474,7 @@ function assetPanel(x){const svg=x.format==='svg',c=AC[x.cat];
 function viewerView(){const x=cur(),{kind}=S.route,T=kind==='template',nav={template:'find',effect:'fx',transition:'fx',asset:'asset',graphic:'asset'}[kind];
  if(!x)return shell('',`<div class="empty"><h1>这一个已经不在库里</h1><p>可能是和别的太像，已经移除了。你可以挑一个相近的来用。</p><a class="b k" href="${kind==='effect'?'#/?s=effect':kind==='asset'?'#/?s=asset':'#/?s=template'}">看现在有哪些</a></div>`);
  const arr=items(kind),i=arr.indexOf(x),pv=arr[(i-1+arr.length)%arr.length],nx=arr[(i+1)%arr.length],G=T?pageGroups(x):[],pl=p=>p.slug===S.page;
- const near=T?DATA.templates.filter(y=>y!==x).map(y=>[y,y.styles.filter(s=>x.styles.includes(s)).length*2+y.ind.filter(s=>x.ind.includes(s)).length*3]).filter(r=>r[1]).sort((a,b)=>b[1]-a[1]).slice(0,4).map(r=>r[0]):[];
+ const near=T?DATA.templates.filter(y=>y!==x).map(y=>[y,(whoOf(y)===whoOf(x)?4:0)+(y.styles[0]===x.styles[0]?2:0)+(y.types[0]===x.types[0]?1:0)]).filter(r=>r[1]).sort((a,b)=>b[1]-a[1]).slice(0,4).map(r=>r[0]):[];
  return shell(nav,`<div class="vh1"><div><p class="crumb"><a href="${esc(S.back||'#/')}">回到列表</a><a href="#/${kind}/${pv.slug}">上一套</a><a href="#/${kind}/${nx.slug}">下一套</a></p><h1>${esc2(zhName(x))}<small lang="en">${esc2(x.name)}</small></h1></div>${pick(kind,x.slug)}</div>
  <div class="vg ${T?'':'nop'}">${T?`<nav class="plist" aria-label="网站里的页面">${G.map(([n,l])=>`<h2>${n}</h2>${l.map(p=>`<button data-page="${p.slug}" ${pl(p)?'aria-current="true"':''}>${esc2(p.label)}</button>`).join('')}`).join('')}</nav>`:''}
  <section class="sv" id="sv" aria-label="预览">${kind==='asset'||kind==='graphic'?'':`<div class="svb"><strong id="pgname">${T?esc2(x.pagelist.find(pl).label):'示范'}</strong>${T?`<select class="sel" data-pagesel aria-label="切换页面">${G.map(([n,l])=>`<optgroup label="${n}">${l.map(p=>`<option value="${p.slug}" ${pl(p)?'selected':''}>${esc2(p.label)}</option>`).join('')}</optgroup>`).join('')}</select>`:''}<div class="seg devs" role="group" aria-label="预览宽度">${DEVS.map(([k,n])=>`<button data-dev="${k}" aria-pressed="${S.dev===k}">${n}</button>`).join('')}</div><button class="b" data-big aria-pressed="false">全屏预览</button></div>`}

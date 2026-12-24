@@ -30,18 +30,9 @@
   "ew": "600",
   "stat": "var(--c-accent)"
  },
- "types": [
-  "company",
-  "landing"
- ],
- "industries": [
-  "corporate",
-  "tech"
- ],
- "styles": [
-  "corporate",
-  "typographic"
- ],
+ "types": ["company"],
+ "industries": ["corporate"],
+ "styles": ["corporate"],
  "license": "库内自有",
  "pages": [
   {

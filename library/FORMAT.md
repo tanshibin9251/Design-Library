@@ -3,7 +3,7 @@
 ```
 library/
 ├─ taxonomy.json              站型 / 行业 / 风格 / 效果分类 / 色板分类 / 转场分组 / 页面分组
-├─ templates/<slug>/          template.json · nav.html · footer.html · pages/<page>.html · TEMPLATE.md
+├─ templates/<slug>/          template.json · nav.html · footer.html · pages/<page>.html · TEMPLATE.md · images.json · interactions.js（可选）· img/（可选）
 ├─ templates/order.json       展示顺序（Featured）
 ├─ effects/<分类>/<slug>/     effect.json · snippet.html · EFFECT.md；effects/order.json
 ├─ transitions/<slug>/        transition.json · transition.css；transitions/order.json
@@ -26,10 +26,12 @@ library/
   "pages": [{"slug": "home", "label": "Home", "group": "Main"}] }
 ```
 - **fragments**（完整可定制）：`pages/*.html` 只含 `<main>` 内的内容；导航在 `nav.html`，页脚在 `footer.html`；样式用 `runtime/site.css`，值来自 CSS 变量（`--c-primary --f-head --radius --pad --w` …）。
+- `types`、`industries`、`styles` 各填刚好一个 taxonomy 里的 id，多填或漏填 build 会停下。行业决定公开网址的分组，已上线的模板改行业前先确认 `template_groups` 不变。
 - `tok` 是可选设计参数对象，具体键和值以 `build/dlib.py`、导出代码及现有模板为准；示例为空对象，不代表所有模板都没有参数。
 - 示例的 `license` 取单一值；现有常见值为 `库内自有`、`ok`、`local_only`，不能把带竖线的候选列表原样写成实际许可。来源依据另记在元数据或条目说明。
 - **documents**（Imported 整页）：`pages/*.html` 是完整 HTML 文档（CSS/JS 已内联）。
 - 内部链接统一写 `{{p:slug}}`（首页 `{{p:home}}`），导出时换成 `x.html` / `x.php`（首页 `index.*`）。
+- **自带照片**（可选）：放在模板的 `img/`，HTML 里写 `{{img:文件名.webp}}`。预览会换成网址，下载网页版、PHP 版和 Elementor 版时照片一起放进压缩包，JSON 用完整网址。每张不超过 300 KB，用看得懂的英文名字。只放授权允许商用和再分发的照片，每张的作者、来源、授权写进 `images.json`（`file`、`provider`、`author`、`source`、`license`），需要署名的同时写在 `footer.html`。没有用到的照片不要留在文件夹里，测试会检查。
 - `license: local_only` 的模板不会进入 `public_html`。
 
 ## 新增方式

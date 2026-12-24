@@ -30,18 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "12px"
  },
- "types": [
-  "company",
-  "landing"
- ],
- "industries": [
-  "realestate"
- ],
- "styles": [
-  "corporate",
-  "editorial",
-  "warm"
- ],
+ "types": ["company"],
+ "industries": ["realestate"],
+ "styles": ["corporate"],
  "license": "库内自有",
  "pages": [
   {

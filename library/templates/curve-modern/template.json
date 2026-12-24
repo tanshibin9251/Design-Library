@@ -31,16 +31,9 @@
   "radius": "32px",
   "h1big": "128px"
  },
- "types": [
-  "ecommerce"
- ],
- "industries": [
-  "furniture"
- ],
- "styles": [
-  "playful",
-  "maximal"
- ],
+ "types": ["ecommerce"],
+ "industries": ["furniture"],
+ "styles": ["playful"],
  "license": "库内自有",
  "pages": [
   {

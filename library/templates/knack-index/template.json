@@ -30,18 +30,9 @@
   "stat": "var(--c-primary)",
   "radius": "14px"
  },
- "types": [
-  "blog",
-  "company"
- ],
- "industries": [
-  "lifestyle",
-  "education"
- ],
- "styles": [
-  "playful",
-  "minimal"
- ],
+ "types": ["blog"],
+ "industries": ["lifestyle"],
+ "styles": ["minimal"],
  "license": "库内自有",
  "pages": [
   {

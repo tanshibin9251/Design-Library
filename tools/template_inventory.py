@@ -89,8 +89,6 @@ def inspect():
             notes.append('页脚 class 与多栏 CSS 需专项核对（静态线索，非已复现 bug）')
         if slug == 'modern-saas':
             notes.insert(0, '已确认：试用/视频 CTA 目的不一致，Features 重名')
-        if slug == 'restaurant-warm':
-            notes.insert(0, '已确认：结账总额与明细不符，存在重复页面名')
         if slug == 'cafe-bakery':
             notes = ['已批准的高清外链摄影 + 手机导航/表单演示 + 三栏页脚；不重复安排升级']
         rows.append(dict(slug=slug, name=item['name'], zh=item['zh'], group=group,

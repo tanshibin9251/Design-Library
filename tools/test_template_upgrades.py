@@ -18,6 +18,9 @@ class Elements(HTMLParser):
         self.tags.append((tag,dict(attrs)))
 
 class TemplateUpgrades(unittest.TestCase):
+    def test_each_template_has_one_industry_style_and_type(self):
+        self.assertEqual([],dlib.category_errors())
+
     def test_every_declared_page_and_local_destination_exists(self):
         failures=[]
         for slug in dlib.template_slugs():
@@ -45,6 +48,21 @@ class TemplateUpgrades(unittest.TestCase):
         for p in (ROOT/'library/templates').glob('*/images.json'):
             m=json.loads(p.read_text(encoding='utf-8'))
             for photo in m['images']:
+                if photo.get('provider')=='wikimedia-commons':   # 存在模板自己的 img/ 里
+                    f=p.parent/photo['file']
+                    self.assertLessEqual(f.stat().st_size,300*1024,f)
+                    self.assertTrue(photo['source'].startswith('https://commons.wikimedia.org/wiki/'))
+                    self.assertIn(photo['license'],('CC BY 2.0','CC BY 4.0','CC0','Public domain'))
+                    self.assertTrue(photo['author'])
+                    continue
+                if 'file' in photo:   # 存在模板 img/ 里的 Unsplash / Pexels 照片
+                    self.assertLessEqual((p.parent/photo['file']).stat().st_size,300*1024,photo['file'])
+                    home,lic={'unsplash':('https://unsplash.com/photos/','Unsplash License'),'pexels':('https://www.pexels.com/photo/','Pexels License')}[photo['provider']]
+                    self.assertTrue(photo['source'].startswith(home),photo['file'])
+                    self.assertEqual(lic,photo['license'],photo['file'])
+                    self.assertTrue(photo['author'],photo['file'])
+                    self.assertGreaterEqual(min(photo['original_width'],photo['original_height']),1080,photo['file'])
+                    continue
                 self.assertGreaterEqual(min(photo['original_width'],photo['original_height']),1080,p)
                 self.assertGreaterEqual(max(photo['original_width'],photo['original_height']),1920,p)
                 if photo.get('provider')=='pexels':
@@ -55,7 +73,13 @@ class TemplateUpgrades(unittest.TestCase):
                     self.assertTrue(photo['source'].startswith('https://unsplash.com/photos/'))
                 self.assertTrue(photo['author'])
             x=dlib.load_template(p.parent.name)
+            stored=[photo for photo in m['images'] if 'file' in photo]
+            if stored:
+                self.assertEqual(sorted('img/'+f for f in x['imgs']),sorted(photo['file'] for photo in stored),p)
+                text=x['nav']+x['foot']+''.join(x['pages'].values())
+                for photo in stored: self.assertIn('{{img:'+photo['file'][4:]+'}}',text)
             for photo in m['images']:
+                if 'file' in photo: continue
                 self.assertIn(photo['url'],''.join(x['pages'].values()))
                 self.assertIn(photo['source'],x['foot'])
 
@@ -70,6 +94,7 @@ class TemplateUpgrades(unittest.TestCase):
         self.assertNotIn('RM 579',x['pages']['checkout'])
         self.assertNotIn('Card number',x['pages']['checkout'])
         self.assertNotIn('Wash cold',x['pages']['product'])
-        self.assertIn('data-rw-product="7"',x['pages']['shop'])
+        for i in range(19): self.assertIn(f'data-kk-add="{i}"',x['pages']['shop'])
+        self.assertNotIn('Card number',''.join(x['pages'].values()))
 
 if __name__=='__main__':unittest.main()

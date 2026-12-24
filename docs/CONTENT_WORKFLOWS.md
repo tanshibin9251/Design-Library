@@ -26,7 +26,7 @@ py -X utf8 tools/ingest_template.py "<source>" --slug my-template --name "My Tem
 - 模板文件为 `template.json`、`nav.html`、`footer.html`、`pages/*.html`、`TEMPLATE.md`；具体使用取决于 format。`template.json` 要写 `line`：一句中文，说清这套最特别的地方和适合谁，卡片会直接显示。
 - 新模板或改过版面的模板：build → `node tools/gen_page_images.mjs --only <slug>` 与 `py -X utf8 tools/gen_previews.py --only <slug>` → 再 build。
 - 内部页面链接使用 `{{p:slug}}`，首页 `{{p:home}}`。核对所有声明页面都有文件，菜单没有死链。
-- 更新 `templates/order.json` 展示顺序，分类取自 taxonomy；页面 group 可使用项目适合的名称。
+- 更新 `templates/order.json` 展示顺序；类型、行业、风格从 taxonomy 各选一个；页面 group 可使用项目适合的名称。
 - TEMPLATE.md 写：适用场景、页面清单、定制能力、外部依赖、来源许可与限制。设计配方写在 `library/styles/<slug>/DESIGN.md`，与当前工具读取位置一致。
 
 ## 3. 效果、转场、色板

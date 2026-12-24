@@ -30,18 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "10px"
  },
- "types": [
-  "company",
-  "landing"
- ],
- "industries": [
-  "logistics"
- ],
- "styles": [
-  "corporate",
-  "futuristic",
-  "bold"
- ],
+ "types": ["company"],
+ "industries": ["logistics"],
+ "styles": ["corporate"],
  "license": "库内自有",
  "pages": [
   {

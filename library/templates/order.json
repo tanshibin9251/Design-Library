@@ -2,6 +2,7 @@
  "modern-saas",
  "enterprise-blue",
  "fine-dining",
+ "hap-lok",
  "boutique-rose",
  "bold-studio",
  "magazine-classic",
@@ -10,7 +11,6 @@
  "fitness-energy",
  "neon-nexus",
  "estate-prime",
- "lens-light",
  "dental-care",
  "retro-diner",
  "bright-academy",
@@ -73,7 +73,5 @@
  "knack-index",
  "mind-notes",
  "petal-desk",
- "job-atlas",
- "blue-hour",
- "grownotic"
+ "blue-hour"
 ]

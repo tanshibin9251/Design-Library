@@ -1,174 +1,146 @@
 {
   "format": "fragments",
   "slug": "restaurant-warm",
-  "name": "Restaurant Warm",
+  "name": "Kopi & Kaya",
   "zh": "温暖餐饮",
-  "tag": "Family kitchen: dotted-stitch header with live open/closed pill, an interactive rice-set builder and a spice-dot menu.",
-  "line": "客人可以自己配一份饭，马上看到价钱",
+  "tag": "A kopitiam seen from above: every section is a table top and the plates stand straight on it. The flowers come off the old coffee cup and go on the walls, the footer and the gift cards.",
+  "line": "马来西亚老咖啡店：每一段是一张桌面，可以自己点一杯 kopi、自己配一盘椰浆饭，马上看到样子和价钱",
   "colors": {
-    "primary": "#a31f2e",
-    "secondary": "#5c7a3a",
-    "text": "#2d1a12",
-    "accent": "#f4b942",
-    "surface": "#fff7e6",
-    "border": "#ecd9b0"
+    "primary": "#2b140c",
+    "secondary": "#8fc1de",
+    "text": "#2b140c",
+    "accent": "#cf2f1b",
+    "surface": "#f3f3f1",
+    "border": "#cfd3d4"
   },
   "fonts": {
-    "head": "Bree Serif",
-    "body": "Mukta"
+    "head": "Bowlby One",
+    "body": "Anek Latin"
   },
   "tok": {
-    "hlh": "1.1",
+    "radius": "8px",
+    "hlh": "1",
     "hw": "400",
     "hcase": "none",
-    "hls": "0",
-    "h1": "84px",
-    "h2": "44px",
-    "h3": "24px",
-    "pad": "76px",
+    "hls": "-.005em",
+    "h1": "124px",
+    "h2": "76px",
+    "h3": "30px",
+    "pad": "112px",
     "ew": "700",
-    "stat": "var(--c-primary)",
-    "radius": "22px"
+    "stat": "var(--c-accent)",
+    "fsb": "18.5px"
   },
   "types": [
-    "company",
-    "landing",
-    "ecommerce"
+    "booking"
   ],
   "industries": [
     "restaurant"
   ],
   "styles": [
-  "warm",
-  "playful",
-  "organic"
- ],
+    "warm"
+  ],
   "license": "库内自有",
   "pages": [
     {
       "slug": "home",
       "label": "Home",
-      "group": "Main"
-    },
-    {
-      "slug": "about",
-      "label": "About",
-      "group": "Main"
-    },
-    {
-      "slug": "services",
-      "label": "Catering",
-      "group": "Main"
-    },
-    {
-      "slug": "service",
-      "label": "Single service",
-      "group": "Main"
-    },
-    {
-      "slug": "pricing",
-      "label": "Catering Packages",
-      "group": "Main"
-    },
-    {
-      "slug": "contact",
-      "label": "Contact",
-      "group": "Main"
-    },
-    {
-      "slug": "shop",
-      "label": "Order Online",
-      "group": "Shop"
-    },
-    {
-      "slug": "product",
-      "label": "Single Dish",
-      "group": "Shop"
-    },
-    {
-      "slug": "cart",
-      "label": "Cart",
-      "group": "Shop"
-    },
-    {
-      "slug": "checkout",
-      "label": "Checkout",
-      "group": "Shop"
-    },
-    {
-      "slug": "testimonials",
-      "label": "Testimonials",
-      "group": "Proof"
-    },
-    {
-      "slug": "team",
-      "label": "Team",
-      "group": "Proof"
-    },
-    {
-      "slug": "projects",
-      "label": "Our Dishes",
-      "group": "Proof"
-    },
-    {
-      "slug": "project",
-      "label": "Dish story",
-      "group": "Proof"
-    },
-    {
-      "slug": "gallery",
-      "label": "Gallery",
-      "group": "Proof"
-    },
-    {
-      "slug": "blog",
-      "label": "Stories",
-      "group": "Content"
-    },
-    {
-      "slug": "post",
-      "label": "Single post",
-      "group": "Content"
-    },
-    {
-      "slug": "faq",
-      "label": "FAQ",
-      "group": "Content"
+      "group": "Eat and drink"
     },
     {
       "slug": "menu",
       "label": "Menu",
-      "group": "Special"
+      "group": "Eat and drink"
+    },
+    {
+      "slug": "kopi",
+      "label": "How to order kopi",
+      "group": "Eat and drink"
     },
     {
       "slug": "reservations",
-      "label": "Book a table",
-      "group": "Special"
+      "label": "Keep a table",
+      "group": "Eat and drink"
     },
     {
       "slug": "catering",
       "label": "Catering",
-      "group": "Special"
+      "group": "Eat and drink"
+    },
+    {
+      "slug": "shop",
+      "label": "To take away",
+      "group": "Take away"
+    },
+    {
+      "slug": "product",
+      "label": "Dish",
+      "group": "Take away"
+    },
+    {
+      "slug": "cart",
+      "label": "Your order",
+      "group": "Take away"
+    },
+    {
+      "slug": "checkout",
+      "label": "Pick-up",
+      "group": "Take away"
+    },
+    {
+      "slug": "pricing",
+      "label": "Kopi cards",
+      "group": "Take away"
+    },
+    {
+      "slug": "about",
+      "label": "Our story",
+      "group": "The shop"
+    },
+    {
+      "slug": "gallery",
+      "label": "A day at the shop",
+      "group": "The shop"
+    },
+    {
+      "slug": "contact",
+      "label": "Find us",
+      "group": "The shop"
+    },
+    {
+      "slug": "blog",
+      "label": "Stories",
+      "group": "The shop"
+    },
+    {
+      "slug": "post",
+      "label": "Story",
+      "group": "The shop"
+    },
+    {
+      "slug": "faq",
+      "label": "Questions",
+      "group": "The shop"
     },
     {
       "slug": "careers",
-      "label": "Careers",
-      "group": "Utility"
+      "label": "Work with us",
+      "group": "The shop"
     },
     {
       "slug": "privacy",
-      "label": "Privacy policy",
-      "group": "Utility"
+      "label": "Privacy",
+      "group": "More"
     },
     {
       "slug": "404",
-      "label": "404 error",
-      "group": "Utility"
+      "label": "Page not found",
+      "group": "More"
     },
     {
       "slug": "coming-soon",
-      "label": "Coming soon",
-      "group": "Utility"
+      "label": "Second shop",
+      "group": "More"
     }
   ]
 }

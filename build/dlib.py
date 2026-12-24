@@ -8,6 +8,18 @@ LIB=ROOT/'library'
 def read(p): return Path(p).read_text(encoding='utf-8')
 def jload(p): return json.loads(read(p))
 def taxonomy(): return jload(LIB/'taxonomy.json')
+def category_errors():
+    """每套模板只归一个行业、一种风格、一个类型，每个行业也只归一个客户组：这样网站上每一组的数字加起来才等于总数。"""
+    t=taxonomy();ids={'types':{x['id'] for x in t['types']},'industries':{x['id'] for x in t['industries']},'styles':{x['id'] for x in t['styles']}};bad=[]
+    grouped=[i for g in t['client_groups'] for i in g['industries']]
+    for i in sorted(ids['industries']|set(grouped)):
+        if grouped.count(i)!=1 or i not in ids['industries']: bad.append(f'taxonomy.client_groups：行业 {i} 要刚好出现一次')
+    for s in template_slugs():
+        m=jload(LIB/'templates'/s/'template.json')
+        for k,ok in ids.items():
+            v=m.get(k,[])
+            if len(v)!=1 or v[0] not in ok: bad.append(f'{s}：{k} 要刚好填一个 taxonomy 里有的 id，现在是 {v}')
+    return bad
 def palettes(): return jload(LIB/'palettes/palettes.json')
 def runtime_css(): return read(LIB/'runtime/site.css')
 def runtime_js(): return read(LIB/'runtime/preview.js')
@@ -32,6 +44,7 @@ def load_template(slug,full=True):
         if f.exists() and (full or p['slug']=='home'): homes[p['slug']]=read(f)
     x['pages']=homes
     x['dir']=d
+    x['imgs']=sorted(f.name for f in (d/'img').glob('*') if f.is_file()) if (d/'img').is_dir() else []   # 模板自带的照片，HTML 里写 {{img:名字}}
     from template_enhance import enhance
     return enhance(x)
 def load_effect(cat,slug):

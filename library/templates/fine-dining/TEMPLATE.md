@@ -1,40 +1,37 @@
-# Fine Dining（高端餐饮）
+# Auberge Noir（高端餐饮）
 
-Hushed, dark and restrained. Like a printed tasting menu.
+餐厅关了灯，每张桌子上面只留一盏灯。首页的店名里，那张被照亮的桌子就是 N●IR 的 O。菜直接放在白桌布上，没有框；颜色只来自食物；插画全部是 1904 年蔬菜图鉴里的木刻版画。不走黑底加金线那条路。
 
-- **站型**：Company Website, Landing Page
-- **行业**：Restaurant & Cafe
-- **风格**：Elegant & Luxury, Dark & Moody
-- **字体**：标题 Cormorant Garamond · 正文 EB Garamond
+- **适合**：高端餐厅、无菜单料理、私厨、酒吧餐厅、小型宴会厅
+- **字体**：标题 Sorts Mill Goudy · 正文 Ysabeau Office
+- **与 Hap Lok Lau、Wok & Steam 的分别**：那两套热闹、多人分食；这一套安静，重点是订位和一整晚的次序
 
-## 色板
-| 角色 | 色值 |
+## 页面（21）
+| 页面 | 重点 |
 |---|---|
-| Primary | `#1C1917` |
-| Secondary | `#44403C` |
-| Text | `#292524` |
-| Accent | `#A16207` |
-| Surface | `#FAFAF9` |
-| Border | `#E7E5E4` |
+| `home` | 点亮的桌子做店名；选人数和日期后直接去选桌；按上菜时间排的菜；本周菜园；九杯酒 |
+| `menu` | 三份菜单切换，往下看时左边的菜跟着换 |
+| `wine` | 同一张桌子、九杯酒，点哪一杯就放大哪一杯；酒单可按种类筛选 |
+| `reservations` | 餐厅平面图，亮的桌子可以订，暗的已被订；选完再填资料 |
+| `private-dining` `about` `team` `gallery` | 包厢、餐厅的故事（可以自己调灯光）、厨房的人（用他们做的菜介绍）、一晚的照片 |
+| `blog` `post` | 五篇写好的文章，同一个页面按点选的文章换内容 |
+| `shop` `product` `cart` `checkout` | 七样自制食品，每样有自己的标签设计；购物车可以加减 |
+| `pricing` | 礼券：选内容、图案、纸色和名字，礼券当场画出来 |
+| `contact` `faq` `careers` `privacy` `404` `coming-soon` | 其余页面，404 的 0 也是那张桌子；休业页可以自己把灯打开 |
 
-## 形状与字号
-圆角 `0` · H1 `76px` · H2 `48px` · 区块间距 `104px`
+## 换成客户的店
+1. **照片**：放进 `img/`，用原来的文件名就会自动换上。单张不超过 300 KB。菜要在白桌布上、从斜上方拍，才能直接放在页面上。
+2. **店名**：首页和页首的字是画出来的形状，不是文字。换店名时要重画，或改用文字加一张桌子的照片。
+3. **桌子**：`reservations.html` 里每张桌子有位置、座位数和一句介绍。哪张被订走目前是示范，上线前接真正的订位服务。
+4. **颜色**：红色 `--c-accent` 用在按钮，绿色 `--c-secondary` 用在菜园和礼券。每道菜名的颜色写在 `menu.html` 和 `home.html` 的 `--d`，跟着菜的照片走。
+5. **所有表单、订位和付款都是示范**，不会寄出资料，也不会收钱。
 
-## 页面（26）
-- **Main**：Home（`home`）、About（`about`）、Experiences（`services`）、Single service（`service`）、Gift Vouchers（`pricing`）、Contact（`contact`）
-- **Shop**：Cellar Shop（`shop`）、Single Bottle（`product`）、Cart（`cart`）、Checkout（`checkout`）
-- **Proof**：Testimonials（`testimonials`）、Team（`team`）、Press（`projects`）、Single Feature（`project`）、Gallery（`gallery`）
-- **Content**：Journal（`blog`）、Single post（`post`）、FAQ（`faq`）
-- **Special**：Menu（`menu`）、Wine list（`wine`）、Private dining（`private-dining`）、Reservations（`reservations`）
-- **Utility**：Careers（`careers`）、Privacy policy（`privacy`）、404 error（`404`）、Coming soon（`coming-soon`）
+## 技术
+- 照片和版画存在模板的 `img/`，65 张，共约 4.6 MB，最大一张 267 KB。下载网页版、PHP 版和 Elementor 版时会一起带走，不需要联网。
+- 选好的人数、日期和桌子只存在访客自己的浏览器（`an-booking-v1`）。
+- 系统设为减少动画时，灯不会渐亮，箭头和图片不会移动。
 
-## 使用
-- 内部链接统一写成 `{{p:slug}}`（首页 = `{{p:home}}`），导出时换成 `.html` / `.php`。
-- 页面只含 `<main>` 里的内容；导航在 `nav.html`，页脚在 `footer.html`；共用 CSS 在 `library/runtime/site.css`，颜色/字体等通过 `tokens.css` 变量控制。
-- 换色换字体：用 MCP `export_site` / `get_page` 的 overrides，或在网站里 Customize 后下载。
-
-## 高清外链摄影版本（2026-11-07）
-已添加按行业选择的外链示意摄影，来源、作者、原始宽高见 images.json。首图/特色图维持比例、按位置裁切，非首屏延迟加载；加载失败显示缺图。照片不保存在仓库或导出包内，预览及导出需要联网。库存图不代表实际产品、人员、房源、客户项目或成果；未找到对应真实资产的占位保留，不冒用照片。
-
-## 共用交互基础（2026-11-07）
-构建与 MCP 读取 fragments 时，build/template_enhance.py 将共用键盘焦点、跳转正文、手机菜单补齐、页脚分组、无动作表单的本地验证/反馈和静态购物演示打入 nav/pages/footer；HTML、PHP、JSON 导出与预览共用，不依赖 Live。原有业务专属脚本保留。购物车仅本浏览器示例数据，不是真实库存、税费、支付或订单服务；表单不发送信息，勿填写真实凭据。可选 interactions.js 为本模板专属行为。未提供实际照片的位置保留缺图；具名人员、实际客户项目与效果对比不可用无关库存图替代。
+## 照片和版画
+- **照片**：City Foodsters 在 Oslo 一家真实餐厅拍的晚餐，来自 Wikimedia Commons，授权 CC BY 2.0，可以商用，但必须保留署名。页脚已经写上，每张的来源在 `images.json`。那家餐厅与本模板无关，所以交付客户前要换成客户自己的照片。
+- **版画**：Vilmorin-Andrieux《Les plantes potagères》1904 年版，已无版权，可以一直用。
+- 照片做过裁切、去背、调暗，并抹掉了窗外的公司招牌。没有可以认出的人脸。

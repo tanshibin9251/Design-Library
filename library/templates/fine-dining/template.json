@@ -1,44 +1,43 @@
 {
  "format": "fragments",
  "slug": "fine-dining",
- "name": "Fine Dining",
+ "name": "Auberge Noir",
  "zh": "高端餐饮",
- "tag": "Hushed, dark and restrained. Like a printed tasting menu.",
- "line": "深色菜单式首屏，适合要订位的餐厅",
+ "tag": "The room is dark and one lamp hangs over each table. The lit table is the O in the name, dishes lie straight on the page, engravings from 1904 do the drawing.",
+ "line": "全黑的餐厅只亮一盏灯：桌子就是店名里的 O，可以先选一张桌子再订位",
  "colors": {
-  "primary": "#1C1917",
-  "secondary": "#44403C",
-  "text": "#292524",
-  "accent": "#A16207",
-  "surface": "#FAFAF9",
-  "border": "#E7E5E4"
+  "primary": "#090a0a",
+  "secondary": "#b9cb3c",
+  "text": "#1a1c1b",
+  "accent": "#97123f",
+  "surface": "#eef0f2",
+  "border": "#c9cdd1"
  },
  "fonts": {
-  "head": "Cormorant Garamond",
-  "body": "EB Garamond"
+  "head": "Sorts Mill Goudy",
+  "body": "Ysabeau Office"
  },
  "tok": {
-  "radius": "0",
-  "hlh": "1.08",
-  "hw": "600",
+  "radius": "0px",
+  "hlh": "1.04",
+  "hw": "400",
   "hcase": "none",
-  "hls": ".01em",
-  "h1": "76px",
-  "h2": "48px",
-  "h3": "28px",
-  "pad": "104px",
-  "ew": "500",
-  "stat": "var(--c-accent)"
+  "hls": "-.012em",
+  "h1": "96px",
+  "h2": "62px",
+  "h3": "32px",
+  "pad": "128px",
+  "ew": "600",
+  "stat": "var(--c-accent)",
+  "fsb": "19px"
  },
  "types": [
-  "company",
-  "landing"
+  "booking"
  ],
  "industries": [
   "restaurant"
  ],
  "styles": [
-  "elegant",
   "dark"
  ],
  "license": "库内自有",
@@ -46,121 +45,96 @@
   {
    "slug": "home",
    "label": "Home",
-   "group": "Main"
-  },
-  {
-   "slug": "about",
-   "label": "About",
-   "group": "Main"
-  },
-  {
-   "slug": "services",
-   "label": "Experiences",
-   "group": "Main"
-  },
-  {
-   "slug": "service",
-   "label": "Single service",
-   "group": "Main"
-  },
-  {
-   "slug": "pricing",
-   "label": "Gift Vouchers",
-   "group": "Main"
-  },
-  {
-   "slug": "contact",
-   "label": "Contact",
-   "group": "Main"
-  },
-  {
-   "slug": "shop",
-   "label": "Cellar Shop",
-   "group": "Shop"
-  },
-  {
-   "slug": "product",
-   "label": "Single Bottle",
-   "group": "Shop"
-  },
-  {
-   "slug": "cart",
-   "label": "Cart",
-   "group": "Shop"
-  },
-  {
-   "slug": "checkout",
-   "label": "Checkout",
-   "group": "Shop"
-  },
-  {
-   "slug": "testimonials",
-   "label": "Testimonials",
-   "group": "Proof"
-  },
-  {
-   "slug": "team",
-   "label": "Team",
-   "group": "Proof"
-  },
-  {
-   "slug": "projects",
-   "label": "Press",
-   "group": "Proof"
-  },
-  {
-   "slug": "project",
-   "label": "Single Feature",
-   "group": "Proof"
-  },
-  {
-   "slug": "gallery",
-   "label": "Gallery",
-   "group": "Proof"
-  },
-  {
-   "slug": "blog",
-   "label": "Journal",
-   "group": "Content"
-  },
-  {
-   "slug": "post",
-   "label": "Single post",
-   "group": "Content"
-  },
-  {
-   "slug": "faq",
-   "label": "FAQ",
-   "group": "Content"
+   "group": "Dinner"
   },
   {
    "slug": "menu",
    "label": "Menu",
-   "group": "Special"
+   "group": "Dinner"
   },
   {
    "slug": "wine",
-   "label": "Wine list",
-   "group": "Special"
+   "label": "Wine",
+   "group": "Dinner"
+  },
+  {
+   "slug": "reservations",
+   "label": "Book a table",
+   "group": "Dinner"
   },
   {
    "slug": "private-dining",
    "label": "Private dining",
-   "group": "Special"
+   "group": "Dinner"
   },
   {
-   "slug": "reservations",
-   "label": "Reservations",
-   "group": "Special"
+   "slug": "about",
+   "label": "The room",
+   "group": "The house"
+  },
+  {
+   "slug": "team",
+   "label": "The kitchen",
+   "group": "The house"
+  },
+  {
+   "slug": "gallery",
+   "label": "One evening",
+   "group": "The house"
+  },
+  {
+   "slug": "blog",
+   "label": "Journal",
+   "group": "The house"
+  },
+  {
+   "slug": "post",
+   "label": "Journal entry",
+   "group": "The house"
+  },
+  {
+   "slug": "shop",
+   "label": "The larder",
+   "group": "Take home"
+  },
+  {
+   "slug": "product",
+   "label": "One jar",
+   "group": "Take home"
+  },
+  {
+   "slug": "cart",
+   "label": "Basket",
+   "group": "Take home"
+  },
+  {
+   "slug": "checkout",
+   "label": "Checkout",
+   "group": "Take home"
+  },
+  {
+   "slug": "pricing",
+   "label": "Gift cards",
+   "group": "Take home"
+  },
+  {
+   "slug": "contact",
+   "label": "Find us",
+   "group": "Come over"
+  },
+  {
+   "slug": "faq",
+   "label": "Before you come",
+   "group": "Come over"
   },
   {
    "slug": "careers",
-   "label": "Careers",
-   "group": "Utility"
+   "label": "Work with us",
+   "group": "Come over"
   },
   {
    "slug": "privacy",
-   "label": "Privacy policy",
+   "label": "Privacy",
    "group": "Utility"
   },
   {
@@ -170,7 +144,7 @@
   },
   {
    "slug": "coming-soon",
-   "label": "Coming soon",
+   "label": "Closed for the season",
    "group": "Utility"
   }
  ]

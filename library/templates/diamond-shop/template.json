@@ -31,18 +31,9 @@
   "stat": "var(--c-accent)",
   "radius": "0"
  },
- "types": [
-  "ecommerce",
-  "company"
- ],
- "industries": [
-  "sports"
- ],
- "styles": [
-  "bold",
-  "geometric",
-  "playful"
- ],
+ "types": ["ecommerce"],
+ "industries": ["sports"],
+ "styles": ["bold"],
  "license": "库内自有",
  "pages": [
   {

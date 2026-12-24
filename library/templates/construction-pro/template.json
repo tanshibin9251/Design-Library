@@ -30,18 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "0"
  },
- "types": [
-  "company",
-  "landing"
- ],
- "industries": [
-  "construction"
- ],
- "styles": [
-  "bold",
-  "corporate",
-  "geometric"
- ],
+ "types": ["company"],
+ "industries": ["construction"],
+ "styles": ["bold"],
  "license": "库内自有",
  "pages": [
   {

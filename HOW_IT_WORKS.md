@@ -19,9 +19,9 @@
 
 ## 浏览器状态
 
-`build/src/app.js` 把列表筛选写进网址（`#/?s=template&g=food,shop&sty=warm&q=咖啡&o=pages`），刷新、返回和分享都会保留。`s` 是 template / effect / transition / asset / graphic；`#/parts/<区块>` 是按区块找；`#/saved` 是项目；`#/client?…` 是给客户看的页面。旧网址继续可用：`#/compare` 会打开项目页，已合并的风格 id 由 `STY_OLD` 对应，合并掉的分隔线由 `MOVED` 转过去。以后再合并风格或条目，要在这两处补上对应。
+`build/src/app.js` 把列表筛选写进网址（`#/?s=template&g=food,beauty&sty=warm&q=咖啡&o=pages`），刷新、返回和分享都会保留。`s` 是 template / effect / transition / asset / graphic；`#/parts/<区块>` 是按区块找；`#/saved` 是项目；`#/client?…` 是给客户看的页面。旧网址继续可用：`#/compare` 会打开项目页，已合并的风格 id 由 `STY_OLD` 对应，合并掉的分隔线由 `MOVED` 转过去。以后再合并风格或条目，要在这两处补上对应。
 
-首页推荐由 `WHO`（行业组）和 `FEEL`（感觉）对应 taxonomy 的行业和风格 id。新增行业或风格时，要检查是否该放进这两个表。
+每套模板只归一个行业、一种风格、一个类型。网站上的行业组（`WHO`）来自 `library/taxonomy.json` 的 `client_groups`，每个行业 id 只属于一组；首页的感觉（`FEEL`）就是 taxonomy 的风格。`dlib.category_errors()` 会检查，不符合就停止 build，这样每一组的数字加起来一定等于总数。旧网址 `g=shop` 会转成类型「网店」，没有模板在用的行业 id 会转成它所属的组。
 
 项目存在 localStorage 的 `dl_projects_v1`，最多 30 个。`library-state.js` 负责验证、迁移旧收藏和合并备份。2026-12-24 起每个项目可以有 `itemNotes`（每一项的备注）和 `brand`（客户名称、两种颜色、缩小过的 PNG Logo），旧备份没有这两项也能恢复。
 

@@ -30,19 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "16px"
  },
- "types": [
-  "blog",
-  "company"
- ],
- "industries": [
-  "psychology",
-  "health"
- ],
- "styles": [
-  "minimal",
-  "organic",
-  "editorial"
- ],
+ "types": ["blog"],
+ "industries": ["psychology"],
+ "styles": ["warm"],
  "license": "库内自有",
  "pages": [
   {

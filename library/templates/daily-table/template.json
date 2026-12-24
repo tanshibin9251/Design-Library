@@ -30,19 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "14px"
  },
- "types": [
-  "blog",
-  "company"
- ],
- "industries": [
-  "culinary",
-  "lifestyle"
- ],
- "styles": [
-  "editorial",
-  "warm",
-  "minimal"
- ],
+ "types": ["blog"],
+ "industries": ["culinary"],
+ "styles": ["warm"],
  "license": "库内自有",
  "pages": [
   {

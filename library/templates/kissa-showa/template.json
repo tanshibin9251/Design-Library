@@ -30,18 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "12px"
  },
- "types": [
-  "company",
-  "landing"
- ],
- "industries": [
-  "restaurant"
- ],
- "styles": [
-  "japanese",
-  "retro",
-  "warm"
- ],
+ "types": ["company"],
+ "industries": ["restaurant"],
+ "styles": ["japanese"],
  "license": "库内自有",
  "pages": [
   {

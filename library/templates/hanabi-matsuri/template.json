@@ -30,17 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "0"
  },
- "types": [
-  "landing"
- ],
- "industries": [
-  "events"
- ],
- "styles": [
-  "japanese",
-  "playful",
-  "maximal"
- ],
+ "types": ["landing"],
+ "industries": ["events"],
+ "styles": ["japanese"],
  "license": "库内自有",
  "pages": [
   {

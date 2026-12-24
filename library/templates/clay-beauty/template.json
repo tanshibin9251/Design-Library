@@ -30,19 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "24px"
  },
- "types": [
-  "company",
-  "ecommerce"
- ],
- "industries": [
-  "beauty",
-  "fashion"
- ],
- "styles": [
-  "playful",
-  "pastel",
-  "elegant"
- ],
+ "types": ["ecommerce"],
+ "industries": ["beauty"],
+ "styles": ["elegant"],
  "license": "库内自有",
  "pages": [
   {

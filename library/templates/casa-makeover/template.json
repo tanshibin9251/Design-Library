@@ -30,18 +30,9 @@
   "stat": "var(--c-primary)",
   "radius": "24px"
  },
- "types": [
-  "company",
-  "landing"
- ],
- "industries": [
-  "homeservices",
-  "interior"
- ],
- "styles": [
-  "pastel",
-  "playful"
- ],
+ "types": ["company"],
+ "industries": ["homeservices"],
+ "styles": ["playful"],
  "license": "库内自有",
  "pages": [
   {

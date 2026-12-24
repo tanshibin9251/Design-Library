@@ -153,14 +153,6 @@
     "heading": "Learn by doing",
     "description": "A closer look at practice, discovery and the everyday joy of learning."
   },
-  "fine-dining": {
-    "images": [
-      "chef",
-      "restaurant"
-    ],
-    "heading": "Around the table",
-    "description": "Good food starts with ingredients, care and a place to gather."
-  },
   "fitness-energy": {
     "images": [
       "gym"
@@ -257,14 +249,6 @@
     "heading": "Learn by doing",
     "description": "A closer look at practice, discovery and the everyday joy of learning."
   },
-  "lens-light": {
-    "images": [
-      "hiking",
-      "beach"
-    ],
-    "heading": "A sense of place",
-    "description": "A closer look at the places, textures and moments that make a journey."
-  },
   "loft-industrial": {
     "images": [
       "tools",
@@ -332,14 +316,6 @@
     ],
     "heading": "Made for everyday living",
     "description": "Natural textures, considered spaces and room to slow down."
-  },
-  "restaurant-warm": {
-    "images": [
-      "restaurant",
-      "cooking"
-    ],
-    "heading": "Around the table",
-    "description": "Good food starts with ingredients, care and a place to gather."
   },
   "retro-diner": {
     "images": [

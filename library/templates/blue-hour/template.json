@@ -30,20 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "14px"
  },
- "types": [
-  "portfolio",
-  "company",
-  "blog"
- ],
- "industries": [
-  "travel",
-  "photography"
- ],
- "styles": [
-  "dark",
-  "typographic",
-  "futuristic"
- ],
+ "types": ["company"],
+ "industries": ["travel"],
+ "styles": ["dark"],
  "license": "库内自有",
  "pages": [
   {

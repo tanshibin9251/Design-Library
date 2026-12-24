@@ -3,12 +3,12 @@
   {
    "id": "company",
    "name": "Company Website",
-   "zh": "公司网站"
+   "zh": "公司和店面介绍"
   },
   {
-   "id": "landing",
-   "name": "Landing Page",
-   "zh": "单页宣传"
+   "id": "booking",
+   "name": "Booking & Reservations",
+   "zh": "预约和订位"
   },
   {
    "id": "ecommerce",
@@ -16,14 +16,24 @@
    "zh": "网店"
   },
   {
+   "id": "course",
+   "name": "Courses & Classes",
+   "zh": "课程"
+  },
+  {
+   "id": "blog",
+   "name": "Blog & Magazine",
+   "zh": "文章和杂志"
+  },
+  {
    "id": "portfolio",
    "name": "Portfolio",
    "zh": "作品集"
   },
   {
-   "id": "blog",
-   "name": "Blog & Magazine",
-   "zh": "博客和杂志"
+   "id": "landing",
+   "name": "Product & Event Promotion",
+   "zh": "产品和活动宣传"
   }
  ],
  "industries": [
@@ -233,46 +243,196 @@
    "zh": "心理"
   }
  ],
+ "client_groups": [
+  {
+   "id": "food",
+   "name": "Restaurants, Cafes & Food",
+   "zh": "餐厅、咖啡店和食品",
+   "industries": [
+    "restaurant",
+    "agriculture"
+   ]
+  },
+  {
+   "id": "beauty",
+   "name": "Fashion & Beauty",
+   "zh": "时装和美容",
+   "industries": [
+    "fashion",
+    "beauty"
+   ]
+  },
+  {
+   "id": "decor",
+   "name": "Furniture & Interiors",
+   "zh": "家具和室内设计",
+   "industries": [
+    "furniture",
+    "interior"
+   ]
+  },
+  {
+   "id": "home",
+   "name": "Building & Repairs",
+   "zh": "装修、工程和维修",
+   "industries": [
+    "construction",
+    "homeservices"
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Clinics, Massage & Wellness",
+   "zh": "诊所、按摩和养生",
+   "industries": [
+    "health",
+    "medical",
+    "massage",
+    "psychology"
+   ]
+  },
+  {
+   "id": "edu",
+   "name": "Tuition & Courses",
+   "zh": "补习和课程",
+   "industries": [
+    "education",
+    "language",
+    "coding",
+    "arts",
+    "exam"
+   ]
+  },
+  {
+   "id": "corp",
+   "name": "Companies & Firms",
+   "zh": "公司和事务所",
+   "industries": [
+    "corporate",
+    "legal",
+    "finance",
+    "logistics",
+    "coworking"
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Software & Technology",
+   "zh": "软件和科技",
+   "industries": [
+    "saas",
+    "tech"
+   ]
+  },
+  {
+   "id": "media",
+   "name": "Magazines, Recipes & Know-how",
+   "zh": "杂志、食谱和知识分享",
+   "industries": [
+    "media",
+    "culinary",
+    "lifestyle"
+   ]
+  },
+  {
+   "id": "stay",
+   "name": "Travel, Stays & Property",
+   "zh": "旅游、民宿和房产",
+   "industries": [
+    "travel",
+    "realestate"
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Fitness & Sports",
+   "zh": "健身和运动",
+   "industries": [
+    "fitness",
+    "sports"
+   ]
+  },
+  {
+   "id": "event",
+   "name": "Weddings, Events & Entertainment",
+   "zh": "婚礼、活动和娱乐",
+   "industries": [
+    "events",
+    "music",
+    "gaming"
+   ]
+  },
+  {
+   "id": "folio",
+   "name": "Designers & Studios",
+   "zh": "设计师和工作室",
+   "industries": [
+    "agency",
+    "photography"
+   ]
+  },
+  {
+   "id": "ngo",
+   "name": "Community & Government",
+   "zh": "公益、社团和政府",
+   "industries": [
+    "nonprofit",
+    "faith",
+    "government"
+   ]
+  },
+  {
+   "id": "pet",
+   "name": "Pets",
+   "zh": "宠物店",
+   "industries": [
+    "pets"
+   ]
+  },
+  {
+   "id": "car",
+   "name": "Automotive",
+   "zh": "汽车行",
+   "industries": [
+    "automotive"
+   ]
+  }
+ ],
  "styles": [
+  {
+   "id": "warm",
+   "name": "Warm & Natural",
+   "zh": "温暖亲切"
+  },
   {
    "id": "minimal",
    "name": "Minimal & Clean",
-   "zh": "简洁"
-  },
-  {
-   "id": "editorial",
-   "name": "Editorial & Magazine",
-   "zh": "杂志"
-  },
-  {
-   "id": "bold",
-   "name": "Bold & Brutalist",
-   "zh": "大胆"
+   "zh": "干净简单"
   },
   {
    "id": "elegant",
    "name": "Elegant & Luxury",
-   "zh": "优雅"
+   "zh": "高级优雅"
   },
   {
-   "id": "corporate",
-   "name": "Corporate & Professional",
-   "zh": "商务"
+   "id": "bold",
+   "name": "Bold & Loud",
+   "zh": "大胆抢眼"
   },
   {
    "id": "playful",
    "name": "Playful & Colorful",
-   "zh": "活泼"
+   "zh": "活泼可爱"
   },
   {
-   "id": "dark",
-   "name": "Dark & Moody",
-   "zh": "深色"
+   "id": "corporate",
+   "name": "Corporate & Professional",
+   "zh": "专业稳重"
   },
   {
-   "id": "organic",
-   "name": "Organic & Natural",
-   "zh": "自然"
+   "id": "japanese",
+   "name": "Japanese",
+   "zh": "日式"
   },
   {
    "id": "retro",
@@ -280,44 +440,19 @@
    "zh": "复古"
   },
   {
-   "id": "neobrutal",
-   "name": "Neo-Brutalism",
-   "zh": "粗线条"
-  },
-  {
-   "id": "geometric",
-   "name": "Geometric & Memphis",
-   "zh": "几何"
-  },
-  {
-   "id": "warm",
-   "name": "Warm & Handcrafted",
-   "zh": "温暖"
+   "id": "editorial",
+   "name": "Editorial & Magazine",
+   "zh": "像杂志"
   },
   {
    "id": "futuristic",
-   "name": "Futuristic & Gradient",
-   "zh": "科技"
+   "name": "Futuristic & Technical",
+   "zh": "有科技感"
   },
   {
-   "id": "typographic",
-   "name": "Typographic",
-   "zh": "大字排版"
-  },
-  {
-   "id": "pastel",
-   "name": "Pastel & Soft",
-   "zh": "粉彩"
-  },
-  {
-   "id": "maximal",
-   "name": "Maximalist",
-   "zh": "热闹"
-  },
-  {
-   "id": "japanese",
-   "name": "Japanese Minimal",
-   "zh": "日式"
+   "id": "dark",
+   "name": "Dark & Moody",
+   "zh": "深色有气氛"
   }
  ],
  "effect_groups": [

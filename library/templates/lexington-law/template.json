@@ -30,17 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "0"
  },
- "types": [
-  "company"
- ],
- "industries": [
-  "legal"
- ],
- "styles": [
-  "editorial",
-  "corporate",
-  "typographic"
- ],
+ "types": ["company"],
+ "industries": ["legal"],
+ "styles": ["editorial"],
  "license": "库内自有",
  "pages": [
   {

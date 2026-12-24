@@ -30,18 +30,9 @@
   "stat": "var(--c-primary)",
   "radius": "12px"
  },
- "types": [
-  "landing",
-  "company"
- ],
- "industries": [
-  "exam",
-  "education"
- ],
- "styles": [
-  "corporate",
-  "minimal"
- ],
+ "types": ["course"],
+ "industries": ["exam"],
+ "styles": ["corporate"],
  "license": "库内自有",
  "pages": [
   {

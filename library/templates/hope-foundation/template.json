@@ -30,18 +30,9 @@
   "stat": "var(--c-primary)",
   "radius": "8px"
  },
- "types": [
-  "company",
-  "landing"
- ],
- "industries": [
-  "nonprofit"
- ],
- "styles": [
-  "warm",
-  "editorial",
-  "minimal"
- ],
+ "types": ["company"],
+ "industries": ["nonprofit"],
+ "styles": ["warm"],
  "license": "库内自有",
  "pages": [
   {

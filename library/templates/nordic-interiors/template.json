@@ -30,17 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "0"
  },
- "types": [
-  "portfolio",
-  "company"
- ],
- "industries": [
-  "interior"
- ],
- "styles": [
-  "minimal",
-  "organic"
- ],
+ "types": ["portfolio"],
+ "industries": ["interior"],
+ "styles": ["minimal"],
  "license": "库内自有",
  "pages": [
   {

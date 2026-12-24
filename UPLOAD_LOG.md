@@ -1,5 +1,53 @@
 # Design Library 上传记录（流水账）
 
+## 2026-12-24 · 温暖餐饮模板重做（随同日的提交推送到 main）
+
+- 重做：`library/templates/restaurant-warm/` 整套换新，做成马来西亚老咖啡店，示范名改为 Kopi & Kaya，模板 id 和公开网址不变。现在 20 页：首页、菜单、点 kopi、订位、包场外烩、外带、单品、购物车、付款（选取餐时间）、kopi 卡、故事、店里的一天、找我们、文章列表、文章、常见问题、招聘、隐私、404、即将开张。旧的通用页拿掉。`library/styles/restaurant-warm/DESIGN.md` 一起重写。
+- 功能：自己配椰浆饭（保留原本「自己配饭」的做法）、点 kopi（选了会换杯子、价钱和叫法）、外带分类、包场算价、桌位选择、kopi 卡选花纹和颜色。表格都是示范，不会真的送出，也没有信用卡栏位。
+- 照片存在库里：模板的 `img/` 共 83 张 WebP，约 10 MB，最大 284 KB，没有一张和其他模板重复。HTML、PHP、Elementor 下载包会带上照片。
+- 来源：照片来自 Pexels 和 Unsplash（各自的免费商用授权），花纹来自 Owen Jones 1867 年的图案书，公有领域。逐张记在 `images.json`，页脚也有署名。照片有裁切、去背和调色；椰浆饭那盘是用几张照片拼成的。
+- 其他：`restaurant-warm` 不再自动加通用动效（`library/runtime/live-map.json`），也从 `library/photography/placements.json` 和 `tools/template_inventory.py` 的旧备注拿掉。`tools/test_template_upgrades.py` 现在接受存在库里的 Pexels 和 Unsplash 照片，并检查大小和尺寸。
+- 备份：`CUSTOM SITE BUILDER/.workflow-backups/design-library/2026-12-24-restaurant-warm/`（改之前的 36 个文件）。
+- 验证：20 页在 390、834、1440px 逐页看过，首页、菜单、kopi 卡加看 360px，没有横向溢出和坏图；文字对比和按钮大小逐页量过；配饭、点 kopi、外带、购物车、取餐时间、订位、包场算价、文章在 390 和 1440px 点过；库里的预览 20 页和购物车点过；HTML 和 PHP 版共 40 页实际跑过，没有错误和死链接；Elementor 包只检查了文件和照片齐全，没有真的导入 Elementor；收藏状态、模板升级、发布工具和全站操作测试通过；公开输出 1,611 个文件、225 个有效 ZIP，无 local_only 条目。未测：Safari、Firefox、真手机。
+- 未运行 FTP、deploy.py 或 --mark-uploaded。
+
+## 2026-12-24 · 高端餐饮模板重做（随同日的提交推送到 main）
+
+- 重做：`library/templates/fine-dining/` 整套换新，名称从旧的示范名改为 Auberge Noir，模板 id 和公开网址不变。26 页变 21 页：拿掉 `services`、`service`、`testimonials`、`projects`、`project` 五个通用页，其余页面全部重写。`library/styles/fine-dining/DESIGN.md` 一起重写。
+- 照片改为存在库里：模板的 `img/` 共 65 张 WebP，约 4.6 MB，最大 267 KB，没有一张和其他模板重复。HTML 写 `{{img:文件名}}`，规则见 `library/FORMAT.md`。HTML、PHP、Elementor 下载包会带上照片，JSON 用完整网址。
+- 来源：照片是 City Foodsters 拍的，来自 Wikimedia Commons，CC BY 2.0，需要署名；版画来自 1904 年的 Vilmorin-Andrieux 图鉴，公有领域。逐张记在 `images.json`，页脚也有署名。
+- 共用脚本修了两个旧问题：直接打开付款页时商品名前面会变成「1 × 1 ×」（`template-commerce.js`）；在库的预览里按「加入购物车」不会增加数量（`preview.js` 和 `template-commerce.js`，影响所有带购物车的模板）。
+- 其他：`fine-dining` 不再自动加通用动效（`live-map.json`），也从 `library/photography/placements.json` 拿掉，免得旧工具把旧照片放回去。
+- 备份：`CUSTOM SITE BUILDER/.workflow-backups/design-library/2026-12-24-fine-dining/`（改之前的 50 个文件）。
+- 验证：21 页在 390、834、1440px 逐页看过，部分页面加看 1024px，全部没有横向溢出和坏图；文章、商品、礼券、购物车、订位、菜单、酒单、照片放大和开灯在 390 和 1440px 点过；PHP 版 21 页实际跑过；Elementor 包和 AI 工具只检查了文件和照片齐全，没有真的导入 Elementor；19 套有同类按钮的模板在预览里加入购物车都正常；收藏状态、模板升级、发布工具和全站操作测试通过；公开输出 1,529 个文件、225 个有效 ZIP，无 local_only 条目。未测：Safari、Firefox、真手机。
+- 未运行 FTP、deploy.py 或 --mark-uploaded。
+
+## 2026-12-24 · 行业、风格、网站类型重新分类（随同日的提交推送到 main）
+
+- 规则：75 套模板每套只填一个行业、一种风格、一个类型，三组数字各自加起来都是 75。行业组 16 个（`taxonomy.json` 的 `client_groups`），风格 11 种，类型 7 种。「网店」从行业移到类型。
+- 把关：`dlib.category_errors()` 在 build、`ingest_template.py` 和测试里检查，多填或漏填会停下。
+- 旧网址：`g=shop`、合并掉的风格 id、没有模板在用的行业 id 都会转到新分类。模板的公开网址和下载路径没有变。
+- 预览动效：分类改了会影响自动挑的动效，37 套固定写进 `runtime/live-map.json`，画面和原来一样。
+- 备份：`CUSTOM SITE BUILDER/.workflow-backups/design-library/2026-12-24-one-category/`（改之前的 87 个文件）。
+- 验证：三组加总、选行业后的连带数字、区块页和首页数字、旧链接、搜索、全站操作测试和六种宽度通过；收藏状态、模板升级、发布工具测试通过；公开输出 1,464 个文件、225 个有效 ZIP，无 local_only 条目。未测：Safari、Firefox、真手机。
+- 未运行 FTP、deploy.py 或 --mark-uploaded。
+
+## 2026-12-24 · 删除三套模板（随同日的提交推送到 main）
+
+- 删除（使用者点名）：`grownotic` 成长轨道、`lens-light` 镜头与光、`job-atlas` 职业图鉴，连同缩略图、排序、照片配置和缩略图索引。模板 78 → 75。旧网址会显示「已经不在库里」。
+- 保留：`library/styles/job-atlas/DESIGN.md`，因为 `3-work/career/CLAUDE.md` 要求先读它；素材 `grownotic-logo` 是另一项，没有动。
+- 跟着改：首页「联系和预约」的示范图从 grownotic 换成 blue-hour；folio-portfolio 的 DESIGN.md 拿掉对 lens-light 的引用。
+- 备份：`CUSTOM SITE BUILDER/.workflow-backups/design-library/2026-12-24-remove-three/`（86 个文件，删除前逐个比对过；`deleted.txt` 是 79 个已删文件的清单）。
+- 验证：旧链接、含已删模板的旧收藏、搜索、全站操作测试和六种宽度通过；收藏状态、模板升级、发布工具测试通过；公开输出 1,464 个文件、225 个有效 ZIP，无 local_only 条目。未测：Safari、Firefox、真手机。
+- 未运行 FTP、deploy.py 或 --mark-uploaded。
+
+## 2026-12-24 · 新模板 hap-lok 合乐楼（随同日的提交推送到 main）
+
+- 新增：`library/templates/hap-lok/`（12 页）、`library/styles/hap-lok/DESIGN.md`、7 张 AVIF 和 1 张 JPG 缩略图。`order.json` 排在 fine-dining 后面。模板 77 → 78。用法和换成客户资料的步骤见该模板的 `TEMPLATE.md`。
+- 图片：桌布、玻璃转盘、碗筷是自己渲染的小图；菜和店面照片直接连 Unsplash，出处写在 `images.json` 和页脚。店面照片已裁掉原店招牌。
+- 验证：人数、加减菜、筛选、清空、拖转、方向键、翻页菜单（12 种窗口大小）、各页带着同一桌菜、减少动态、关闭 JS、照片加载失败、换颜色；390 / 768 / 834 / 1440px 全部页面无横向溢出；全站操作测试、模板升级、收藏状态、发布工具测试通过；公开输出 1,499 个文件、234 个有效 ZIP，无 local_only 条目。未测：Safari、Firefox、真手机。
+- 未运行 FTP、deploy.py 或 --mark-uploaded。
+
 ## 2026-12-24 · 六个新效果（和下面三条一起推送 main）
 
 - 新增效果：`ecom-flavour-stage` 整页跟着商品换色、`scroll-product-pour` 商品一路跟着滚动变化、`carousel-card-expand` 小卡片放大成背景、`carousel-arc-strip` 弧形图片带、`img-accordion-strips` 选到会变宽的图片条、`card-menu-book` 翻开的菜单。来源和做法见 `docs/COLLECTION_PLAN_2026-12-24.md`。效果 127 → 133。

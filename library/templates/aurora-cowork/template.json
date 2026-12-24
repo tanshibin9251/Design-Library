@@ -30,18 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "22px"
  },
- "types": [
-  "landing",
-  "company"
- ],
- "industries": [
-  "coworking",
-  "tech"
- ],
- "styles": [
-  "playful",
-  "warm"
- ],
+ "types": ["booking"],
+ "industries": ["coworking"],
+ "styles": ["warm"],
  "license": "库内自有",
  "pages": [
   {

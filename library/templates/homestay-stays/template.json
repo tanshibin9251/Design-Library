@@ -30,18 +30,9 @@
   "stat": "var(--c-primary)",
   "radius": "14px"
  },
- "types": [
-  "company",
-  "landing"
- ],
- "industries": [
-  "travel",
-  "realestate"
- ],
- "styles": [
-  "warm",
-  "organic"
- ],
+ "types": ["booking"],
+ "industries": ["travel"],
+ "styles": ["warm"],
  "license": "库内自有",
  "pages": [
   {

@@ -8,9 +8,9 @@
      本地 CSS / JS 会内联进每个页面，小图片转 data URI，内部链接改成 {{p:slug}}；网站里可预览、复制、下载，但不能换色。
 用法：
   python tools/ingest_template.py <路径> --slug my-site --name "My Site" --zh 中文名 \\
-      --types company,landing --ind restaurant --styles warm,playful [--replace]
+      --types booking --ind restaurant --styles warm [--replace]
 入库后：python build/build.py 更新网站、catalog.json 和 /api/。
-分类 ID 见 library/taxonomy.json。
+分类 ID 见 library/taxonomy.json；类型、行业、风格各填一个。
 """
 import argparse, base64, json, mimetypes, re, sys, zipfile
 from pathlib import Path
@@ -180,6 +180,9 @@ def main():
                     pages=[dict(slug=s, label=title_of(h, s), group="Main") for s, h in pages.items()])
         files = {f"pages/{s}.html": h for s, h in pages.items()}
         kind = "整页模板（Imported）"
+    for lab, key, valid in (("types", "types", ok["types"]), ("ind", "industries", ok["ind"]), ("styles", "styles", ok["styles"])):
+        if len(meta[key]) != 1 or meta[key][0] not in valid:
+            die(f"--{lab} 要刚好填一个，现在是 {meta[key]}。可用：{sorted(valid)}")
     if out.exists():
         import shutil
         shutil.rmtree(out)

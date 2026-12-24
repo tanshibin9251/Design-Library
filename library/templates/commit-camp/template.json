@@ -30,18 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "6px"
  },
- "types": [
-  "landing",
-  "company"
- ],
- "industries": [
-  "coding",
-  "education"
- ],
- "styles": [
-  "dark",
-  "futuristic"
- ],
+ "types": ["course"],
+ "industries": ["coding"],
+ "styles": ["futuristic"],
  "license": "库内自有",
  "pages": [
   {

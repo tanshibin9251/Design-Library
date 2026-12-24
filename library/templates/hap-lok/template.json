@@ -1,0 +1,100 @@
+{
+ "format": "fragments",
+ "slug": "hap-lok",
+ "name": "Hap Lok Lau",
+ "zh": "合乐楼",
+ "tag": "Chinese restaurant seen from above: choose how many people and the round table fills with real dishes, a turntable you can spin, a menu that opens like a book.",
+ "line": "中餐厅：选几个人，圆桌就摆好菜，可以转、可以换",
+ "colors": {
+  "primary": "#1f4a3f",
+  "secondary": "#efb9ae",
+  "text": "#2b211c",
+  "accent": "#b5301f",
+  "surface": "#fbf4ec",
+  "border": "#e4d4c5"
+ },
+ "fonts": {
+  "head": "Chonburi",
+  "body": "Commissioner"
+ },
+ "tok": {
+  "hlh": "1.1",
+  "hw": "400",
+  "hcase": "none",
+  "hls": "-.005em",
+  "h1": "76px",
+  "h2": "44px",
+  "h3": "25px",
+  "pad": "104px",
+  "ew": "600",
+  "stat": "var(--c-accent)",
+  "radius": "6px",
+  "fsb": "16.5px"
+ },
+ "types": ["booking"],
+ "industries": ["restaurant"],
+ "styles": ["retro"],
+ "license": "库内自有",
+ "pages": [
+  {
+   "slug": "home",
+   "label": "Home",
+   "group": "Eat"
+  },
+  {
+   "slug": "menu",
+   "label": "Menu book",
+   "group": "Eat"
+  },
+  {
+   "slug": "table",
+   "label": "Build your table",
+   "group": "Eat"
+  },
+  {
+   "slug": "sets",
+   "label": "Set tables",
+   "group": "Eat"
+  },
+  {
+   "slug": "roast",
+   "label": "Roast shop",
+   "group": "Eat"
+  },
+  {
+   "slug": "rooms",
+   "label": "Private rooms",
+   "group": "Come over"
+  },
+  {
+   "slug": "reservations",
+   "label": "Book a table",
+   "group": "Come over"
+  },
+  {
+   "slug": "about",
+   "label": "About us",
+   "group": "The house"
+  },
+  {
+   "slug": "visit",
+   "label": "Find us",
+   "group": "Come over"
+  },
+  {
+   "slug": "faq",
+   "label": "Questions",
+   "group": "The house"
+  },
+  {
+   "slug": "privacy",
+   "label": "Privacy",
+   "group": "Utility"
+  },
+  {
+   "slug": "404",
+   "label": "404 error",
+   "group": "Utility"
+  }
+ ]
+}

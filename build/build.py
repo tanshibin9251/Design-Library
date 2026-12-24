@@ -78,6 +78,8 @@ if _pvf.exists():
 
 def build_manifest(cat):
     tax = dlib.taxonomy(); pal = dlib.palettes()
+    bad = dlib.category_errors()
+    if bad: raise SystemExit("× 分类有问题：\n  " + "\n  ".join(bad))
     pf = LIB / "previews" / "pages.json"; pages = json.loads(pf.read_text(encoding="utf-8")) if pf.exists() else {}   # 整页长图和区块图（tools/gen_page_images.mjs）
     tpls = []
     for s in dlib.template_slugs():
@@ -109,7 +111,7 @@ def build_manifest(cat):
            for a in dlib.load_assets() if a["license"] != "local_only"]
     trs = [dict(slug=t["slug"], name=t["name"], zh=t["zh"], tag=t["tag"], group=t["group"], css=t["css"]) for t in dlib.load_transitions()]
     return dict(templates=tpls, graphics=gfx, assets=ast, acats=tax["asset_cats"], agroups=tax["asset_groups"], gtypes=tax["graphic_types"], domains=tax["domains"], transitions=trs, ptgroups=tax["transition_groups"], effects=fx, palettes=pal["palettes"], pcats=pal["cats"], ecats=tax["effect_cats"], egroups=tax["effect_groups"],
-                types=tax["types"], inds=tax["industries"], styletax=tax["styles"], css=dlib.runtime_css(), runtime=dlib.runtime_js(),
+                types=tax["types"], inds=tax["industries"], clients=tax["client_groups"], styletax=tax["styles"], css=dlib.runtime_css(), runtime=dlib.runtime_js(),
                 fxbase=read(LIB / "runtime/fx-demo.html"), ptbase=read(LIB / "runtime/pt-demo.html"), ptbaseAuto=read(LIB / "runtime/pt-demo-auto.html"), guide=guide_html(cat),
                 livejs=read(LIB / "runtime/live.js"), livecss=read(LIB / "runtime/live.css"))
 
@@ -269,6 +271,8 @@ def build(quiet=False):
         tr = PT.tpl_rel(s, x.get("ind") or x.get("industries"))
         TPL_GROUP[s] = tr.split("/")[0]
         w(OUT / f"api/website/templates/{tr}/{s}.json", json.dumps(x, ensure_ascii=False, separators=(",", ":")))
+        x["dir"] = d
+        for n in x["imgs"]: w(OUT / f"api/website/templates/{tr}/img/{n}", (d / "img" / n).read_bytes(), True)   # 模板自带的照片
         if x["format"] == "fragments":
             t = SE.settings(x)
             w(OUT / f"api/website/templates/{tr}/{s}-html-site.zip", SE.make_zip(SE.zip_html(x, t)), True)

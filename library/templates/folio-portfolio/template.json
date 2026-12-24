@@ -30,18 +30,9 @@
   "stat": "var(--c-text)",
   "radius": "6px"
  },
- "types": [
-  "portfolio"
- ],
- "industries": [
-  "agency",
-  "photography"
- ],
- "styles": [
-  "minimal",
-  "typographic",
-  "editorial"
- ],
+ "types": ["portfolio"],
+ "industries": ["agency"],
+ "styles": ["editorial"],
  "license": "库内自有",
  "pages": [
   {

@@ -30,18 +30,9 @@
   "stat": "var(--c-accent)",
   "radius": "0"
  },
- "types": [
-  "company",
-  "ecommerce"
- ],
- "industries": [
-  "furniture",
-  "interior"
- ],
- "styles": [
-  "elegant",
-  "editorial"
- ],
+ "types": ["company"],
+ "industries": ["furniture"],
+ "styles": ["elegant"],
  "license": "库内自有",
  "pages": [
   {
