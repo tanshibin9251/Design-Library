@@ -1,11 +1,11 @@
 {
  "name": "Design Library API",
  "counts": {
-  "template": 82,
+  "template": 77,
   "effect": 133,
   "transition": 22,
   "asset": 73,
-  "palette": 100
+  "palette": 97
  },
  "endpoints": [
   "catalog.json",

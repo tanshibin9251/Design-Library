@@ -1,0 +1,75 @@
+<!-- Menu Book — paste where you want it -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:300,400,500,600,700|Mulish:300,400,500,600,700|Noto+Sans+SC:300,400,500,600,700&display=swap">
+<style>
+:root{
+  --primary: #1f2a44;
+  --secondary: #4b5675;
+  --text: #1f2328;
+  --accent: #e8590c;
+  --surface: #faf8f5;
+  --border: #e6e0d6;
+  --on-primary: #ffffff;
+  --on-accent: #ffffff;
+  --font-heading: 'Lora', 'Noto Serif SC', serif;
+  --font-body: 'Mulish', 'Noto Sans SC', sans-serif;
+  --radius: 12px;
+  --scale: 1;   /* text size multiplier */
+  --speed: 1;   /* animation speed multiplier */
+}
+
+.fx{font-family:var(--font-body);font-size:calc(16px*var(--scale,1));color:var(--text);line-height:1.55}
+.fx,.fx *,.fx *::before,.fx *::after{box-sizing:border-box}
+.fx{max-width:100%}
+@media (pointer:coarse){.fx :not(.dots)>button,.fx select,.fx summary,.fx [role=button],.fx input:not([type=checkbox]):not([type=radio]):not([type=range]){min-height:44px}.fx :not(.dots)>button{min-width:44px}.fx nav a,.fx footer a,.fx header a,.fx li>a{display:inline-flex;align-items:center;min-height:44px}.fx .dots button{min-width:28px;min-height:28px}}
+.fx h1,.fx h2,.fx h3{font-family:var(--font-heading);margin:0;font-weight:600;letter-spacing:-.01em;line-height:1.12}
+.fx p{margin:0}
+.fx-mb{--pap:#f6efe0;--ink:#2b211a;width:100%;min-height:100svh;display:grid;align-content:center;justify-items:center;gap:clamp(1em,3vh,2em);padding:clamp(1.2em,3vw,2.4em) clamp(1em,4vw,4em);overflow:hidden;background:color-mix(in srgb,var(--surface) 70%,#cdb79b)}
+.mb-b{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;width:100%}
+.mb-p{position:relative;background-color:var(--pap);color:var(--ink);padding:clamp(1.3em,3.2vw,2.6em) clamp(1.2em,2.8vw,2.4em);min-height:420px;display:flex;flex-direction:column;overflow:hidden}
+.mb-p::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.38;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7 .9' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .52 0 0 0 0 .42 0 0 0 0 .28 0 0 0 .55 -.16'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23n)'/%3E%3C/svg%3E")}
+.mb-p>*{position:relative}.mb-p h3{font-size:clamp(1.5em,2.6vw,2.1em);padding-bottom:.45em;margin-bottom:.5em;border-bottom:3px double color-mix(in srgb,var(--ink) 60%,transparent)}
+.mb-p ul{list-style:none;margin:0;padding:.4em 0;display:grid;flex:1;align-content:space-evenly;gap:.5em}.mb-p li{line-height:1.35}.mb-p li b{display:flex;align-items:baseline;gap:.5em;font:600 clamp(1.06em,1.5vw,1.3em)/1.3 var(--font-heading)}.mb-p li b::before{content:"";order:1;flex:1;border-bottom:2px dotted color-mix(in srgb,var(--ink) 42%,transparent)}.mb-p li b span{order:2}.mb-p li small{display:block;font-size:.95em;max-width:25em;color:color-mix(in srgb,var(--ink) 82%,var(--pap))}.mb-p>p{margin-top:auto;padding-top:1.2em;font-size:.9em}
+.mb-p.cv{--pap:color-mix(in srgb,var(--primary) 88%,#000);color:#f0dcae;justify-content:space-between;align-items:center;text-align:center;padding:clamp(1.6em,4vw,3em)}.mb-p.cv::before{opacity:.75;mix-blend-mode:soft-light;filter:invert(1);background-size:110px}.mb-p.cv h2{font-size:clamp(2em,4vw,3.3em);line-height:1.04;text-shadow:0 1px 0 rgba(0,0,0,.45),0 -1px 0 rgba(255,240,200,.3)}
+.mb-p.cv img{width:min(62%,250px);aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 0 0 5px var(--pap),0 0 0 6px #d9bd80,inset 0 0 9px #000}.mb-p.cv p{margin:0;padding:0;font-size:1em}
+.mb-n{display:none}.mb-on .mb-n{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 10px}.fx-mb .mb-n button{min-height:46px;padding:0 1.15em;border:1px solid var(--ink);border-radius:var(--radius);background:none;color:var(--ink);font:600 1em var(--font-body);cursor:pointer;transition:background .2s,color .2s}.fx-mb .mb-n button:hover{background:var(--ink);color:#fff}.fx-mb .mb-n button[aria-current=true]{background:var(--ink);color:#fff}.fx-mb button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.mb-on .mb-b{position:relative;display:block;width:min(100%,1040px,132svh);aspect-ratio:1.42;perspective:2600px;transition:transform calc(.9s/var(--speed)) cubic-bezier(.5,0,.2,1)}.mb-on .mb-b.shut{transform:translateX(-25%)}.mb-on .mb-b.end{transform:translateX(25%)}
+.mb-f{position:absolute;left:50%;top:0;width:50%;height:100%;transform-style:preserve-3d;transform-origin:0 50%;transition:transform calc(.95s/var(--speed)) cubic-bezier(.45,.05,.2,1);cursor:pointer}.mb-f.t{transform:rotateY(-180deg)}
+.mb-on .mb-p{position:absolute;inset:0;min-height:0;backface-visibility:hidden;border-radius:2px 7px 7px 2px;box-shadow:0 18px 40px -12px rgba(45,25,8,.5)}.mb-on .mb-p.bk{transform:rotateY(180deg);border-radius:7px 2px 2px 7px}
+.mb-on .mb-p::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(50,28,10,.42),rgba(50,28,10,.12) 5%,transparent 15%)}.mb-on .mb-p.bk::after{background:linear-gradient(270deg,rgba(50,28,10,.42),rgba(50,28,10,.12) 5%,transparent 15%)}
+.mb-one .mb-b,.mb-one .mb-b.shut,.mb-one .mb-b.end{transform:none;width:min(100%,430px);aspect-ratio:.7;overflow:visible}.mb-one .mb-f{left:0;width:100%;transition:transform calc(.8s/var(--speed)) cubic-bezier(.45,.05,.2,1),opacity .3s .35s}.mb-one .mb-f.t{opacity:0;transform:rotateY(-125deg)}
+@media(prefers-reduced-motion:reduce){.fx-mb *{transition:none!important}}
+</style>
+
+<section class="fx fx-mb" aria-label="Menu"><div class="mb-b">
+<article class="mb-p cv" data-tab="Cover"><p>Open from eleven until late</p><img src="https://images.unsplash.com/photo-1683556262029-56f31fbf75ee?auto=format&amp;fit=crop&amp;w=520&amp;h=520&amp;q=75" alt="Cooking vegetables over the stove"><h2>Lantern Lane Kitchen</h2></article>
+<article class="mb-p" data-tab="Small plates"><h3>Small plates</h3><ul><li><b>Smashed cucumber <span>12</span></b><small>Black vinegar, garlic, chilli oil</small></li><li><b>Prawn dumplings <span>18</span></b><small>Four pieces, steamed when you order</small></li><li><b>Crisp turnip cake <span>14</span></b><small>Dried shrimp and spring onion</small></li><li><b>Cold sesame noodles <span>16</span></b><small>Good for sharing while you wait</small></li><li><b>Salt and pepper squid <span>22</span></b><small>Fried once, with green chilli</small></li></ul><p>Prices are in ringgit and include tax.</p></article>
+<article class="mb-p"><h3>From the wok</h3><ul><li><b>Kung pao chicken <span>28</span></b><small>Peanuts, dried chilli, a little sweet</small></li><li><b>Beef with black pepper <span>36</span></b><small>Cooked fast, still pink inside</small></li><li><b>Tofu in claypot <span>24</span></b><small>Mushroom stock, no meat</small></li><li><b>Morning glory <span>16</span></b><small>Shrimp paste, or garlic only</small></li><li><b>Steamed sea bass <span>48</span></b><small>Soy, ginger, spring onion</small></li></ul><p>Tell us how much chilli you can take.</p></article>
+<article class="mb-p" data-tab="Rice and noodles"><h3>Rice and noodles</h3><ul><li><b>Flat noodles, beef <span>22</span></b><small>Smoky, with bean sprouts</small></li><li><b>Yangzhou fried rice <span>20</span></b><small>Prawn, roast pork, egg</small></li><li><b>Fish ball soup <span>18</span></b><small>Made here every morning</small></li><li><b>Plain congee <span>8</span></b><small>With ginger and salted egg</small></li><li><b>Hand-cut dan dan <span>19</span></b><small>Sesame, minced pork, a lot of chilli</small></li></ul><p>Rice is topped up free of charge.</p></article>
+<article class="mb-p"><h3>Sweet things</h3><ul><li><b>Mango and pomelo <span>14</span></b><small>Cold, with sago</small></li><li><b>Egg tarts <span>10</span></b><small>Two, warm from the oven</small></li><li><b>Black sesame soup <span>12</span></b><small>Ground to order, takes ten minutes</small></li><li><b>Chrysanthemum tea <span>9</span></b><small>A pot for two</small></li><li><b>Fried sesame balls <span>9</span></b><small>Three, filled with red bean</small></li></ul><p>Nuts are used in this kitchen.</p></article>
+<article class="mb-p cv" data-tab="Find us"><p>Closed on Mondays</p><h2>Come hungry</h2><p>12 Lantern Lane<br>Call 03 0000 0000 to book</p></article></div>
+<nav class="mb-n" aria-label="Menu pages"></nav></section>
+
+<script>
+(function(){
+var S=document.querySelector('.fx-mb');if(!S)return;
+var B=S.querySelector('.mb-b'),nav=S.querySelector('.mb-n'),P=[].slice.call(B.querySelectorAll('.mb-p')),one=null,at=0,leaf=[],tabs=[];
+S.classList.add('mb-on');
+function pageOf(i){return one?i:i*2}                       /* first page that is new after i turns */
+function turns(){return one?P.length-1:P.length/2}
+P.forEach(function(p,i){if(!p.dataset.tab)return;var b=document.createElement('button');b.type='button';b.textContent=p.dataset.tab;b.onclick=function(){go(one?i:Math.ceil(i/2))};nav.appendChild(b);tabs.push([b,i])});
+/* wide: three sheets with a page on each side. narrow: one page at a time */
+function build(){var o=B.clientWidth&&S.clientWidth<760;if(o===one)return;var pg=one===null?0:one?at:Math.max(0,at*2-1);one=o;S.classList.toggle('mb-one',o);
+ leaf.forEach(function(l){l.remove()});leaf=[];P.forEach(function(p){p.classList.remove('bk')});
+ for(var i=0;i<P.length;i+=o?1:2){var f=document.createElement('div');f.className='mb-f';f.appendChild(P[i]);if(!o){P[i+1].classList.add('bk');f.appendChild(P[i+1])}B.appendChild(f);leaf.push(f);(function(n){f.addEventListener('click',function(e){if(getSelection&&String(getSelection()))return;go(at>n?n:n+1)})})(leaf.length-1)}
+ at=o?pg:Math.ceil(pg/2);S.classList.add('mb-now');paint(at)}
+function paint(prev){var n=leaf.length;leaf.forEach(function(l,i){var t=i<at,moving=i>=Math.min(prev,at)&&i<Math.max(prev,at);l.classList.toggle('t',t);l.style.zIndex=moving?n*2-Math.abs(i-(at>prev?prev:prev-1)):t?i+1:n-i;
+  clearTimeout(l.z);if(moving)l.z=setTimeout(function(){l.style.zIndex=t?i+1:n-i},1000)});
+ B.classList.toggle('shut',!one&&at===0);B.classList.toggle('end',!one&&at===n);
+ P.forEach(function(p,i){var see=one?i===at:i===at*2||i===at*2-1;p.inert=!see;p.setAttribute('aria-hidden',!see)});
+ var c=0;tabs.forEach(function(t,k){if(t[1]<=(one?at:at*2)&&(one||t[1]<=at*2))c=k});if(!one&&at*2>=P.length)c=tabs.length-1;
+ tabs.forEach(function(t,k){if(k===c)t[0].setAttribute('aria-current','true');else t[0].removeAttribute('aria-current')})}
+function go(n){n=Math.max(0,Math.min(turns(),n));if(n===at)return;var p=at;at=n;paint(p)}
+S.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){go(at+1);e.preventDefault()}if(e.key==='ArrowLeft'){go(at-1);e.preventDefault()}});
+addEventListener('resize',build);build();
+})();
+</script>
