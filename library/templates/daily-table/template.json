@@ -1,89 +1,111 @@
 {
- "format": "fragments",
- "slug": "daily-table",
- "name": "Daily Table",
- "zh": "家常餐桌",
- "tag": "Home-cooking recipe site built around a weekly meal planner: week board hero, filterable recipe rows, planner with auto-merged shopping list saved locally.",
- "line": "一周菜单排好，购物清单自动合并",
- "colors": {
-  "primary": "#3a2745",
-  "secondary": "#7a5a8a",
-  "text": "#2e2433",
-  "accent": "#d8472b",
-  "surface": "#fffaf0",
-  "border": "#e6dccb"
- },
- "fonts": {
-  "head": "Alegreya",
-  "body": "Alegreya Sans"
- },
- "tok": {
-  "hlh": "1.1",
-  "hw": "700",
-  "hcase": "none",
-  "hls": "-.015em",
-  "h1": "88px",
-  "h2": "44px",
-  "h3": "26px",
-  "pad": "80px",
-  "ew": "700",
-  "stat": "var(--c-accent)",
-  "radius": "14px"
- },
- "types": ["blog"],
- "industries": ["culinary"],
- "styles": ["warm"],
- "license": "库内自有",
- "pages": [
-  {
-   "slug": "home",
-   "label": "Home",
-   "group": "Cook"
+  "format": "fragments",
+  "slug": "daily-table",
+  "name": "Daily Table",
+  "zh": "家常餐桌",
+  "tag": "A week of family dinners laid out as a table: one shop, seven nights, and a tomato-red bar wherever one dinner hands its leftovers to the next.",
+  "line": "一次买菜煮七天，换一道菜，购物清单马上重算",
+  "colors": {
+    "primary": "#2b1636",
+    "secondary": "#dcd0f3",
+    "text": "#2b1636",
+    "accent": "#c93a1e",
+    "surface": "#ffffff",
+    "border": "#dad4e4"
   },
-  {
-   "slug": "recipes",
-   "label": "All recipes",
-   "group": "Cook"
+  "fonts": {
+    "head": "Hedvig Letters Serif",
+    "body": "Instrument Sans"
   },
-  {
-   "slug": "recipe",
-   "label": "Recipe: Sheet-pan chicken",
-   "group": "Cook"
+  "tok": {
+    "radius": "4px",
+    "hlh": "1.06",
+    "hw": "400",
+    "hcase": "none",
+    "hls": "-.018em",
+    "h1": "72px",
+    "h2": "50px",
+    "h3": "27px",
+    "pad": "96px",
+    "ew": "600",
+    "stat": "var(--c-accent)",
+    "fsb": "18px"
   },
-  {
-   "slug": "planner",
-   "label": "Weekly planner",
-   "group": "Plan"
-  },
-  {
-   "slug": "shopping",
-   "label": "Shopping list",
-   "group": "Plan"
-  },
-  {
-   "slug": "staples",
-   "label": "Pantry staples",
-   "group": "Plan"
-  },
-  {
-   "slug": "about",
-   "label": "About",
-   "group": "Table"
-  },
-  {
-   "slug": "faq",
-   "label": "FAQ",
-   "group": "Table"
-  },
-  {
-   "slug": "privacy",
-   "label": "Privacy policy",
-   "group": "Utility"
-  },
-  {
-   "slug": "404",
-   "label": "404 error",
-   "group": "Utility"
-  }
- ]
+  "types": [
+    "blog"
+  ],
+  "industries": [
+    "culinary"
+  ],
+  "styles": [
+    "warm"
+  ],
+  "license": "库内自有",
+  "pages": [
+    {
+      "slug": "home",
+      "label": "This week",
+      "group": "The week"
+    },
+    {
+      "slug": "planner",
+      "label": "Plan yours",
+      "group": "The week"
+    },
+    {
+      "slug": "shopping",
+      "label": "Shopping list",
+      "group": "The week"
+    },
+    {
+      "slug": "weeks",
+      "label": "Weeks we have eaten",
+      "group": "The week"
+    },
+    {
+      "slug": "recipes",
+      "label": "Fourteen dinners",
+      "group": "Cooking"
+    },
+    {
+      "slug": "recipe",
+      "label": "One dinner",
+      "group": "Cooking"
+    },
+    {
+      "slug": "leftovers",
+      "label": "Leftovers",
+      "group": "Cooking"
+    },
+    {
+      "slug": "staples",
+      "label": "The cupboard",
+      "group": "Cooking"
+    },
+    {
+      "slug": "about",
+      "label": "Who cooks",
+      "group": "Us"
+    },
+    {
+      "slug": "faq",
+      "label": "Questions",
+      "group": "Us"
+    },
+    {
+      "slug": "contact",
+      "label": "Write to us",
+      "group": "Us"
+    },
+    {
+      "slug": "privacy",
+      "label": "Privacy",
+      "group": "More"
+    },
+    {
+      "slug": "404",
+      "label": "Page not found",
+      "group": "More"
+    }
+  ]
 }

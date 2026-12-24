@@ -35,7 +35,8 @@
  "hanabi-matsuri": ["reveal", "count", "lift", "progress", "headline", "tilt"],
  "atelier-wall": ["reveal", "count", "lift", "progress", "parallax", "headline"],
  "pass-lab": ["reveal", "count", "lift", "progress", "headline"],
- "daily-table": ["reveal", "count", "lift", "progress", "parallax", "headline"],
+ "daily-table": [],
+ "wok-and-steam": [],
  "knack-index": ["reveal", "count", "lift", "progress", "headline", "tilt"],
  "mind-notes": ["reveal", "count", "lift", "progress", "parallax", "headline"],
  "petal-desk": ["reveal", "count", "lift", "progress", "parallax", "headline"]

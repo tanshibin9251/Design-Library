@@ -1,5 +1,17 @@
 # Design Library 上传记录（流水账）
 
+## 2026-12-25 · 家常餐桌、家常中餐重做（随同日的提交推送到 main）
+
+- 重做：两套整套换新，各按自己的内容设计，模板 id 和公开网址不变，两份 `library/styles/<slug>/DESIGN.md` 和 `TEMPLATE.md` 一起重写。
+  - `daily-table` → Daily Table，10 页变 13 页：整个网站是一张一周晚餐的大表，换掉一道菜，购物清单马上重算；番茄红的箭头说明哪天的剩菜交给哪天。
+  - `wok-and-steam` → Wok & Steam，10 页变 13 页：白瓷砖厨房墙，炒、蒸等八个字用瓷砖拼成；二十道菜各画成一条火焰，带秒表；掷出两菜一汤并排好一整晚。
+- 新页面：daily-table 的 weeks、leftovers、contact；wok-and-steam 的 steam、wok、contact。旧页面一页都没有拿掉。
+- 照片存在库里：daily-table 46 张图（出自 33 张照片），wok-and-steam 61 张图（出自 41 张照片）加 3 张自己做的图；每道菜用同一张照片裁成两种形状。共约 13 MB，最大 279 KB，没有一张和其他模板重复。照片来自 Pexels 和 Unsplash（免费商用授权），逐张记在 `images.json`，页脚有署名。
+- 其他：两套都不再自动加通用动效（`library/runtime/live-map.json`），也从 `library/photography/placements.json` 拿掉。`images.json` 新增 `made` 一栏，登记自己做的图；`tools/test_template_upgrades.py` 和 `library/FORMAT.md` 一起更新，没有登记的图仍然会报错。`docs/TEMPLATE_UPGRADE_STATUS.md` 开头的说明更新到现在的 75 套。
+- 备份：`CUSTOM SITE BUILDER/.workflow-backups/design-library/2026-12-24-{daily-table,wok-and-steam}/`（改之前共 36 个文件）。
+- 验证：26 页在 390、834、1440px 逐页看过，主要页面加看 1920px；360 到 1920px 没有横向溢出和坏图；文字对比和按钮大小逐页量过；两套的互动在 390 和 1440px 点过；库里的预览 26 页点过；HTML 和 PHP 版共 52 页实际跑过，没有错误和死链接；Elementor 包只检查了文件和照片齐全，没有真的导入 Elementor；全站 75 套首页的手机检查、收藏状态、模板升级、发布工具和全站操作测试通过；公开输出 1,923 个文件、225 个有效 ZIP，无 local_only 条目。未测：Safari、Firefox、真手机。食谱的分量和时间是为示范写的，没有真的煮过。
+- 未运行 FTP、deploy.py 或 --mark-uploaded。
+
 ## 2026-12-24 · 阳光餐厅、绿野农场、面包咖啡馆、喫茶まるよ重做（随同日的提交推送到 main）
 
 - 重做：四套整套换新，模板 id 和公开网址不变，四份 `library/styles/<slug>/DESIGN.md` 和 `TEMPLATE.md` 一起重写。

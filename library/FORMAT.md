@@ -31,7 +31,7 @@ library/
 - 示例的 `license` 取单一值；现有常见值为 `库内自有`、`ok`、`local_only`，不能把带竖线的候选列表原样写成实际许可。来源依据另记在元数据或条目说明。
 - **documents**（Imported 整页）：`pages/*.html` 是完整 HTML 文档（CSS/JS 已内联）。
 - 内部链接统一写 `{{p:slug}}`（首页 `{{p:home}}`），导出时换成 `x.html` / `x.php`（首页 `index.*`）。
-- **自带照片**（可选）：放在模板的 `img/`，HTML 里写 `{{img:文件名.webp}}`。预览会换成网址，下载网页版、PHP 版和 Elementor 版时照片一起放进压缩包，JSON 用完整网址。每张不超过 300 KB，用看得懂的英文名字。只放授权允许商用和再分发的照片，每张的作者、来源、授权写进 `images.json`（`file`、`provider`、`author`、`source`、`license`），需要署名的同时写在 `footer.html`。没有用到的照片不要留在文件夹里，测试会检查。
+- **自带照片**（可选）：放在模板的 `img/`，HTML 里写 `{{img:文件名.webp}}`。预览会换成网址，下载网页版、PHP 版和 Elementor 版时照片一起放进压缩包，JSON 用完整网址。每张不超过 300 KB，用看得懂的英文名字。只放授权允许商用和再分发的照片，每张的作者、来源、授权写进 `images.json`（`file`、`provider`、`author`、`source`、`license`），需要署名的同时写在 `footer.html`。自己做的图（底纹、用几张照片拼成的一张）写在同一个文件的 `made` 里：`file`、`what`（这是什么），有用到照片的加 `from`（列出那几张照片的 `file`）。没有用到的图不要留在文件夹里，测试会检查。
 - `license: local_only` 的模板不会进入 `public_html`。
 
 ## 新增方式

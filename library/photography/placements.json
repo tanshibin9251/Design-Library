@@ -101,14 +101,6 @@
     "heading": "Made for everyday living",
     "description": "Natural textures, considered spaces and room to slow down."
   },
-  "daily-table": {
-    "images": [
-      "cooking",
-      "vegetables"
-    ],
-    "heading": "Around the table",
-    "description": "Good food starts with ingredients, care and a place to gather."
-  },
   "dental-care": {
     "images": [
       "dental"
@@ -377,14 +369,6 @@
     ],
     "heading": "Small moments, lasting stories",
     "description": "Light, detail and the feeling of being there."
-  },
-  "wok-and-steam": {
-    "images": [
-      "cooking",
-      "vegetables"
-    ],
-    "heading": "Around the table",
-    "description": "Good food starts with ingredients, care and a place to gather."
   },
   "construction-pro": {
     "images": [

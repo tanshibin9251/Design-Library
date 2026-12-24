@@ -284,14 +284,16 @@
   }
  },
  "daily-table": {
-  "v": "a6cc7328",
-  "h": 2746,
+  "v": "8d22f4dd",
+  "h": 5200,
   "sec": {
-   "footer": 519,
-   "faq": 321
+   "footer": 197,
+   "faq": 1000,
+   "contact": 708
   },
   "pg": {
-   "faq": "faq"
+   "faq": "faq",
+   "contact": "contact"
   }
  },
  "dental-care": {
@@ -1083,14 +1085,16 @@
   }
  },
  "wok-and-steam": {
-  "v": "945b048b",
-  "h": 2990,
+  "v": "147f682d",
+  "h": 5200,
   "sec": {
-   "footer": 580,
-   "faq": 330
+   "footer": 216,
+   "faq": 1000,
+   "contact": 884
   },
   "pg": {
-   "faq": "faq"
+   "faq": "faq",
+   "contact": "contact"
   }
  }
 }

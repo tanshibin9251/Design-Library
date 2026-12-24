@@ -73,10 +73,15 @@ class TemplateUpgrades(unittest.TestCase):
                 self.assertTrue(photo['author'])
             x=dlib.load_template(p.parent.name)
             stored=[photo for photo in m['images'] if 'file' in photo]
+            made=m.get('made',[])   # 自己做的图（底纹、用照片拼的图）：写明是什么，用到的照片必须是上面登记过的
+            for g in made:
+                self.assertLessEqual((p.parent/g['file']).stat().st_size,300*1024,g['file'])
+                self.assertTrue(g['what'],g['file'])
+                self.assertLessEqual(set(g.get('from',[])),{photo['file'] for photo in stored},g['file'])
             if stored:
-                self.assertEqual(sorted('img/'+f for f in x['imgs']),sorted(photo['file'] for photo in stored),p)
+                self.assertEqual(sorted('img/'+f for f in x['imgs']),sorted(photo['file'] for photo in stored+made),p)
                 text=x['nav']+x['foot']+''.join(x['pages'].values())
-                for photo in stored: self.assertIn('{{img:'+photo['file'][4:]+'}}',text)
+                for photo in stored+made: self.assertIn('{{img:'+photo['file'][4:]+'}}',text)
             for photo in m['images']:
                 if 'file' in photo: continue
                 self.assertIn(photo['url'],''.join(x['pages'].values()))

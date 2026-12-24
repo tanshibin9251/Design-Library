@@ -11880,8 +11880,8 @@
     "elementor"
    ],
    "local_only": false,
-   "summary": "Chinese home-cooking recipe site: red seal logo, a CSS plate with steam, round dish thumbnails, serving-scaler ingredient card and a 'what to eat today' roller.",
-   "summary_zh": "中餐食谱，还能帮你抽今晚吃什么",
+   "summary": "Twenty Chinese home dishes with a stopwatch: a white-tiled kitchen wall, the words for cooking laid in mosaic with their fire in orange, and every recipe drawn as a flame.",
+   "summary_zh": "像秒表一样的中餐食谱：第几秒、多大火、下哪一碗",
    "tags": [
     "blog",
     "culinary",
@@ -11896,7 +11896,7 @@
    "styles": [
     "warm"
    ],
-   "page_count": 10,
+   "page_count": 13,
    "pages": [
     {
      "slug": "home",
@@ -11905,48 +11905,63 @@
     },
     {
      "slug": "recipes",
-     "label": "All recipes",
+     "label": "Twenty dishes",
      "group": "Cook"
     },
     {
      "slug": "recipe",
-     "label": "Recipe: Mapo tofu",
+     "label": "One dish",
      "group": "Cook"
     },
     {
      "slug": "picker",
-     "label": "What to eat today",
+     "label": "What shall we eat?",
      "group": "Cook"
     },
     {
      "slug": "techniques",
-     "label": "Techniques",
+     "label": "Eight words",
+     "group": "Learn"
+    },
+    {
+     "slug": "steam",
+     "label": "Steaming",
+     "group": "Learn"
+    },
+    {
+     "slug": "wok",
+     "label": "The wok",
      "group": "Learn"
     },
     {
      "slug": "pantry",
-     "label": "The pantry",
+     "label": "Bottles",
      "group": "Learn"
     },
     {
      "slug": "about",
-     "label": "About",
-     "group": "Kitchen"
+     "label": "About us",
+     "group": "Us"
     },
     {
      "slug": "faq",
-     "label": "FAQ",
-     "group": "Kitchen"
+     "label": "Questions",
+     "group": "Us"
+    },
+    {
+     "slug": "contact",
+     "label": "Write to us",
+     "group": "Us"
     },
     {
      "slug": "privacy",
-     "label": "Privacy policy",
-     "group": "Utility"
+     "label": "Privacy",
+     "group": "More"
     },
     {
      "slug": "404",
-     "label": "404 error",
-     "group": "Utility"
+     "label": "Page not found",
+     "group": "More"
     }
    ],
    "needs": [
@@ -11956,29 +11971,30 @@
    "format": "fragments",
    "tokens": {
     "colors": {
-     "primary": "#2b1d16",
-     "secondary": "#4f7f6f",
-     "text": "#2b1d16",
-     "accent": "#c8372d",
-     "surface": "#f9f3e6",
-     "border": "#e2d4b8"
+     "primary": "#14191a",
+     "secondary": "#a9d9ca",
+     "text": "#14191a",
+     "accent": "#ff4a12",
+     "surface": "#f3f6f4",
+     "border": "#c5cecb"
     },
     "fonts": {
-     "head": "ZCOOL XiaoWei",
-     "body": "Noto Sans SC"
+     "head": "WDXL Lubrifont SC",
+     "body": "Archivo"
     },
     "tok": {
-     "hlh": "1.15",
+     "radius": "2px",
+     "hlh": "1.03",
      "hw": "400",
      "hcase": "none",
-     "hls": ".03em",
-     "h1": "96px",
-     "h2": "44px",
-     "h3": "24px",
-     "pad": "88px",
+     "hls": "0",
+     "h1": "88px",
+     "h2": "64px",
+     "h3": "32px",
+     "pad": "96px",
      "ew": "600",
      "stat": "var(--c-accent)",
-     "radius": "18px"
+     "fsb": "18px"
     }
    },
    "files": {
@@ -12264,8 +12280,8 @@
     "elementor"
    ],
    "local_only": false,
-   "summary": "Home-cooking recipe site built around a weekly meal planner: week board hero, filterable recipe rows, planner with auto-merged shopping list saved locally.",
-   "summary_zh": "一周菜单排好，购物清单自动合并",
+   "summary": "A week of family dinners laid out as a table: one shop, seven nights, and a tomato-red bar wherever one dinner hands its leftovers to the next.",
+   "summary_zh": "一次买菜煮七天，换一道菜，购物清单马上重算",
    "tags": [
     "blog",
     "culinary",
@@ -12280,57 +12296,72 @@
    "styles": [
     "warm"
    ],
-   "page_count": 10,
+   "page_count": 13,
    "pages": [
     {
      "slug": "home",
-     "label": "Home",
-     "group": "Cook"
-    },
-    {
-     "slug": "recipes",
-     "label": "All recipes",
-     "group": "Cook"
-    },
-    {
-     "slug": "recipe",
-     "label": "Recipe: Sheet-pan chicken",
-     "group": "Cook"
+     "label": "This week",
+     "group": "The week"
     },
     {
      "slug": "planner",
-     "label": "Weekly planner",
-     "group": "Plan"
+     "label": "Plan yours",
+     "group": "The week"
     },
     {
      "slug": "shopping",
      "label": "Shopping list",
-     "group": "Plan"
+     "group": "The week"
+    },
+    {
+     "slug": "weeks",
+     "label": "Weeks we have eaten",
+     "group": "The week"
+    },
+    {
+     "slug": "recipes",
+     "label": "Fourteen dinners",
+     "group": "Cooking"
+    },
+    {
+     "slug": "recipe",
+     "label": "One dinner",
+     "group": "Cooking"
+    },
+    {
+     "slug": "leftovers",
+     "label": "Leftovers",
+     "group": "Cooking"
     },
     {
      "slug": "staples",
-     "label": "Pantry staples",
-     "group": "Plan"
+     "label": "The cupboard",
+     "group": "Cooking"
     },
     {
      "slug": "about",
-     "label": "About",
-     "group": "Table"
+     "label": "Who cooks",
+     "group": "Us"
     },
     {
      "slug": "faq",
-     "label": "FAQ",
-     "group": "Table"
+     "label": "Questions",
+     "group": "Us"
+    },
+    {
+     "slug": "contact",
+     "label": "Write to us",
+     "group": "Us"
     },
     {
      "slug": "privacy",
-     "label": "Privacy policy",
-     "group": "Utility"
+     "label": "Privacy",
+     "group": "More"
     },
     {
      "slug": "404",
-     "label": "404 error",
-     "group": "Utility"
+     "label": "Page not found",
+     "group": "More"
     }
    ],
    "needs": [
@@ -12340,29 +12371,30 @@
    "format": "fragments",
    "tokens": {
     "colors": {
-     "primary": "#3a2745",
-     "secondary": "#7a5a8a",
-     "text": "#2e2433",
-     "accent": "#d8472b",
-     "surface": "#fffaf0",
-     "border": "#e6dccb"
+     "primary": "#2b1636",
+     "secondary": "#dcd0f3",
+     "text": "#2b1636",
+     "accent": "#c93a1e",
+     "surface": "#ffffff",
+     "border": "#dad4e4"
     },
     "fonts": {
-     "head": "Alegreya",
-     "body": "Alegreya Sans"
+     "head": "Hedvig Letters Serif",
+     "body": "Instrument Sans"
     },
     "tok": {
-     "hlh": "1.1",
-     "hw": "700",
+     "radius": "4px",
+     "hlh": "1.06",
+     "hw": "400",
      "hcase": "none",
-     "hls": "-.015em",
-     "h1": "88px",
-     "h2": "44px",
-     "h3": "26px",
-     "pad": "80px",
-     "ew": "700",
+     "hls": "-.018em",
+     "h1": "72px",
+     "h2": "50px",
+     "h3": "27px",
+     "pad": "96px",
+     "ew": "600",
      "stat": "var(--c-accent)",
-     "radius": "14px"
+     "fsb": "18px"
     }
    },
    "files": {
