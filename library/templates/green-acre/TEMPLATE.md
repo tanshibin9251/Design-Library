@@ -1,39 +1,38 @@
-# Green Acre Farm（绿野农场）
+# Green Acre（绿野农场）
 
-Farm shop: crate-edge double rules, a veg-box builder that lists what is in season this month, and a 12-month harvest calendar with the current month marked.
+金马仑山上一家按箱卖菜的农场。页面像田一样一行一行排：一行番茄、一行大字、一行萝卜。客人自己把当季的菜放进绿色塑料箱，也能在十二个月的采收日历上看每样菜什么时候有。
 
-- **字体**：标题 Rokkitt · 正文 Catamaran
+- **适合**：农场直送、蔬菜箱订购、有机蔬果店、水果园、采草莓的观光农场、本地食材商店
+- **字体**：标题 Sansita 900 · 正文 Hanken Grotesk
 
-## 页面（26）
-- Home（`home`）
-- About（`about`）
-- Farm Boxes（`services`）
-- Single Box（`service`）
-- Farm Box Plans（`pricing`）
-- Contact（`contact`）
-- Farm Shop（`shop`）
-- Single Product（`product`）
-- Cart（`cart`）
-- Checkout（`checkout`）
-- Testimonials（`testimonials`）
-- Team（`team`）
-- From the Farm（`projects`）
-- Single Farm story（`project`）
-- Gallery（`gallery`）
-- Journal（`blog`）
-- Single post（`post`）
-- FAQ（`faq`）
-- Delivery days（`schedule`）
-- Visit the farm（`booking`）
-- Delivery areas（`service-areas`）
-- Gift a box（`gift-cards`）
-- Careers（`careers`）
-- Privacy policy（`privacy`）
-- 404 error（`404`）
-- Coming soon（`coming-soon`）
+## 页面（19）
+| 页面 | 重点 |
+|---|---|
+| `home` | 真照片排成的菜畦夹着大字；自己装一箱；九样菜的采收日历；从早上五点半到送上门；食谱；山谷 |
+| `pricing` | 装箱：选大小、放进或拿出每样菜、加鸡蛋蜂蜜、选多久一次，价钱马上算；三种箱子按真实比例并排 |
+| `schedule` | 二十一样菜的全年日历，点月份就告诉你那个月有什么 |
+| `shop` `product` | 散买，可以只看现在有的；过季的排到后面并写明几月回来；单品有采收月份、保存方法和食谱 |
+| `cart` `checkout` | 有箱子或满 RM 80 免运费；只排星期三和星期六，前一天中午截止 |
+| `service-areas` | 输入邮区，回答送不送、哪天、几点，并亮起对应的地区 |
+| `booking` | 周末到农场：采草莓、走菜畦、做一个早上，人数变价钱跟着变 |
+| `gift-cards` | 送人一箱，收件人和一句话直接写在吊牌上 |
+| `blog` `post` | 七道食谱，材料和步骤分开 |
+| `about` `contact` `faq` `careers` | 农场的来历和年表、电话时间、九个问题、三份工作 |
+| `privacy` `404` `coming-soon` | 其余页面 |
 
-## 高清外链摄影版本（2026-11-07）
-已添加按行业选择的外链示意摄影，来源、作者、原始宽高见 images.json。首图/特色图维持比例、按位置裁切，非首屏延迟加载；加载失败显示缺图。照片不保存在仓库或导出包内，预览及导出需要联网。库存图不代表实际产品、人员、房源、客户项目或成果；未找到对应真实资产的占位保留，不冒用照片。
+## 换成客户的农场
+1. **照片**：放进 `img/`，用原来的文件名就会自动换上，单张不超过 300 KB。蔬菜照片要整张填满同一种菜，日历和箱子才好看；`row-` 开头的三张是首页的横条。
+2. **菜、价钱、月份**：名称和价钱写在 `shop.html`、`pricing.html`、`home.html`，也写在 `interactions.js` 最上面的 `CAT`；产季在 `MO`（1 是一月），保存方法在 `KEEP`。日历上的空格写在页面里，改产季时两边一起改。
+3. **送货日**：`interactions.js` 的 `HOURS`，从星期日开始排，没有送货的日子写 `null`；`cut` 是前一天的截止钟点。时间以马来西亚为准。
+4. **邮区**：`interactions.js` 的 `P` 和 `SAY`，地区表写在 `service-areas.html`，顺序要一样。
+5. **颜色**：深绿 `--c-primary`、生菜绿 `--c-secondary`、番茄红 `--c-accent`；泥土 `--ga-soil`、橙 `--ga-or`、茄子紫 `--ga-au` 写在 `nav.html` 的 `:root`。
+6. **所有表单、订购和付款都是示范**，不会寄出资料，也不会收钱。
 
-## 共用交互基础（2026-11-07）
-构建与 MCP 读取 fragments 时，build/template_enhance.py 将共用键盘焦点、跳转正文、手机菜单补齐、页脚分组、无动作表单的本地验证/反馈和静态购物演示打入 nav/pages/footer；HTML、PHP、JSON 导出与预览共用，不依赖 Live。原有业务专属脚本保留。购物车仅本浏览器示例数据，不是真实库存、税费、支付或订单服务；表单不发送信息，勿填写真实凭据。可选 interactions.js 为本模板专属行为。未提供实际照片的位置保留缺图；具名人员、实际客户项目与效果对比不可用无关库存图替代。
+## 技术
+- 图片在模板的 `img/`，单张都在 300 KB 以内。下载网页版、PHP 版和 Elementor 版时会一起带走。
+- 绿色箱子是用样式画的，格子里是真照片，不需要另外的图。
+- 购物篮和最后看的菜只存在访客自己的浏览器（`green-acre-order`、`green-acre-dish`）。
+- 系统设为减少动画时，菜畦不会移动。
+
+## 照片
+Pexels，授权可以商用，不强制署名；页脚仍然写了摄影师，每张的来源在 `images.json`。照片里的人和农场与本模板无关，交付客户前最好换成客户自己的田和人。

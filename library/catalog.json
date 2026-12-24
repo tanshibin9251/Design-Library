@@ -3626,8 +3626,8 @@
     "elementor"
    ],
    "local_only": false,
-   "summary": "1950s diner: chequerboard band, red counter header, tap-to-order printed receipt pad with serrated edge and milkshake of the month.",
-   "summary_zh": "美式老餐馆，点餐会写进一张小票",
+   "summary": "An all-night diner in ketchup red and egg yellow: order slips on a steel rail written in counter talk, one dense laminated menu, and a printed placemat with games you can play.",
+   "summary_zh": "美式老餐馆：点餐会用店员的行话写进一张点餐单，还有一张可以玩的垫纸",
    "tags": [
     "booking",
     "restaurant",
@@ -3642,127 +3642,87 @@
    "styles": [
     "retro"
    ],
-   "page_count": 24,
+   "page_count": 16,
    "pages": [
     {
      "slug": "home",
      "label": "Home",
-     "group": "Main"
-    },
-    {
-     "slug": "about",
-     "label": "About",
-     "group": "Main"
-    },
-    {
-     "slug": "services",
-     "label": "Specials",
-     "group": "Main"
-    },
-    {
-     "slug": "service",
-     "label": "Single Special",
-     "group": "Main"
-    },
-    {
-     "slug": "pricing",
-     "label": "Party Packages",
-     "group": "Main"
-    },
-    {
-     "slug": "contact",
-     "label": "Contact",
-     "group": "Main"
-    },
-    {
-     "slug": "shop",
-     "label": "Order Online",
-     "group": "Shop"
-    },
-    {
-     "slug": "product",
-     "label": "Single Dish",
-     "group": "Shop"
-    },
-    {
-     "slug": "cart",
-     "label": "Cart",
-     "group": "Shop"
-    },
-    {
-     "slug": "checkout",
-     "label": "Checkout",
-     "group": "Shop"
-    },
-    {
-     "slug": "testimonials",
-     "label": "Testimonials",
-     "group": "Proof"
-    },
-    {
-     "slug": "team",
-     "label": "Team",
-     "group": "Proof"
-    },
-    {
-     "slug": "projects",
-     "label": "Gallery",
-     "group": "Proof"
-    },
-    {
-     "slug": "project",
-     "label": "Single Photo",
-     "group": "Proof"
-    },
-    {
-     "slug": "gallery",
-     "label": "Gallery",
-     "group": "Proof"
-    },
-    {
-     "slug": "blog",
-     "label": "News",
-     "group": "Content"
-    },
-    {
-     "slug": "post",
-     "label": "Single post",
-     "group": "Content"
-    },
-    {
-     "slug": "faq",
-     "label": "FAQ",
-     "group": "Content"
+     "group": "Eat"
     },
     {
      "slug": "menu",
      "label": "Menu",
-     "group": "Special"
+     "group": "Eat"
     },
     {
      "slug": "reservations",
-     "label": "Book a table",
-     "group": "Special"
+     "label": "Save a booth",
+     "group": "Eat"
+    },
+    {
+     "slug": "pricing",
+     "label": "The back room",
+     "group": "Eat"
+    },
+    {
+     "slug": "placemat",
+     "label": "The placemat",
+     "group": "Eat"
+    },
+    {
+     "slug": "shop",
+     "label": "Order",
+     "group": "To pick up"
+    },
+    {
+     "slug": "product",
+     "label": "One dish",
+     "group": "To pick up"
+    },
+    {
+     "slug": "cart",
+     "label": "Your slip",
+     "group": "To pick up"
+    },
+    {
+     "slug": "checkout",
+     "label": "Pick-up time",
+     "group": "To pick up"
+    },
+    {
+     "slug": "about",
+     "label": "Our story",
+     "group": "The diner"
+    },
+    {
+     "slug": "contact",
+     "label": "Find us",
+     "group": "The diner"
+    },
+    {
+     "slug": "faq",
+     "label": "Questions",
+     "group": "The diner"
     },
     {
      "slug": "careers",
-     "label": "Careers",
-     "group": "Utility"
+     "label": "Work here",
+     "group": "The diner"
     },
     {
      "slug": "privacy",
-     "label": "Privacy policy",
-     "group": "Utility"
+     "label": "Privacy",
+     "group": "More"
     },
     {
      "slug": "404",
-     "label": "404 error",
-     "group": "Utility"
+     "label": "Page not found",
+     "group": "More"
     },
     {
      "slug": "coming-soon",
-     "label": "Coming soon",
-     "group": "Utility"
+     "label": "Second diner",
+     "group": "More"
     }
    ],
    "needs": [
@@ -3772,29 +3732,30 @@
    "format": "fragments",
    "tokens": {
     "colors": {
-     "primary": "#c8102e",
-     "secondary": "#00a3a1",
-     "text": "#14213d",
-     "accent": "#14213d",
-     "surface": "#fff4e0",
-     "border": "#14213d"
+     "primary": "#1a1512",
+     "secondary": "#ffb81c",
+     "text": "#1a1512",
+     "accent": "#cf1f1e",
+     "surface": "#ffffff",
+     "border": "#d6d1c8"
     },
     "fonts": {
-     "head": "Bungee",
-     "body": "Manrope"
+     "head": "League Gothic",
+     "body": "Barlow Semi Condensed"
     },
     "tok": {
-     "hlh": "1.05",
+     "radius": "4px",
+     "hlh": ".9",
      "hw": "400",
      "hcase": "uppercase",
-     "hls": ".01em",
-     "h1": "80px",
-     "h2": "40px",
-     "h3": "22px",
-     "pad": "72px",
+     "hls": "0",
+     "h1": "220px",
+     "h2": "118px",
+     "h3": "46px",
+     "pad": "108px",
      "ew": "700",
-     "stat": "var(--c-primary)",
-     "radius": "0"
+     "stat": "var(--c-accent)",
+     "fsb": "19px"
     }
    },
    "files": {
@@ -4950,15 +4911,15 @@
    "id": "template:green-acre",
    "kind": "template",
    "slug": "green-acre",
-   "name": "Green Acre Farm",
+   "name": "Green Acre",
    "name_zh": "绿野农场",
    "tracks": [
     "web",
     "elementor"
    ],
    "local_only": false,
-   "summary": "Farm shop: crate-edge double rules, a veg-box builder that lists what is in season this month, and a 12-month harvest calendar with the current month marked.",
-   "summary_zh": "自己配一箱蔬菜，列出当季有什么",
+   "summary": "A hillside farm that sells by the crate: pages planted in rows of real vegetables, a crate you fill yourself, and a twelve-month calendar where the crop grows across its own season.",
+   "summary_zh": "自己装一箱当季蔬菜，还有十二个月的采收日历",
    "tags": [
     "ecommerce",
     "agriculture",
@@ -4973,137 +4934,102 @@
    "styles": [
     "warm"
    ],
-   "page_count": 26,
+   "page_count": 19,
    "pages": [
     {
      "slug": "home",
      "label": "Home",
-     "group": "Main"
-    },
-    {
-     "slug": "about",
-     "label": "About",
-     "group": "Main"
-    },
-    {
-     "slug": "services",
-     "label": "Farm Boxes",
-     "group": "Main"
-    },
-    {
-     "slug": "service",
-     "label": "Single Box",
-     "group": "Main"
+     "group": "Buy"
     },
     {
      "slug": "pricing",
-     "label": "Farm Box Plans",
-     "group": "Main"
-    },
-    {
-     "slug": "contact",
-     "label": "Contact",
-     "group": "Main"
+     "label": "Build a box",
+     "group": "Buy"
     },
     {
      "slug": "shop",
-     "label": "Farm Shop",
-     "group": "Shop"
+     "label": "Shop",
+     "group": "Buy"
     },
     {
      "slug": "product",
-     "label": "Single Product",
-     "group": "Shop"
+     "label": "One vegetable",
+     "group": "Buy"
     },
     {
      "slug": "cart",
-     "label": "Cart",
-     "group": "Shop"
+     "label": "Basket",
+     "group": "Buy"
     },
     {
      "slug": "checkout",
-     "label": "Checkout",
-     "group": "Shop"
+     "label": "Delivery morning",
+     "group": "Buy"
     },
     {
-     "slug": "testimonials",
-     "label": "Testimonials",
-     "group": "Proof"
-    },
-    {
-     "slug": "team",
-     "label": "Team",
-     "group": "Proof"
-    },
-    {
-     "slug": "projects",
-     "label": "From the Farm",
-     "group": "Proof"
-    },
-    {
-     "slug": "project",
-     "label": "Single Farm story",
-     "group": "Proof"
-    },
-    {
-     "slug": "gallery",
-     "label": "Gallery",
-     "group": "Proof"
-    },
-    {
-     "slug": "blog",
-     "label": "Journal",
-     "group": "Content"
-    },
-    {
-     "slug": "post",
-     "label": "Single post",
-     "group": "Content"
-    },
-    {
-     "slug": "faq",
-     "label": "FAQ",
-     "group": "Content"
-    },
-    {
-     "slug": "schedule",
-     "label": "Delivery days",
-     "group": "Special"
-    },
-    {
-     "slug": "booking",
-     "label": "Visit the farm",
-     "group": "Special"
+     "slug": "gift-cards",
+     "label": "Give a box",
+     "group": "Buy"
     },
     {
      "slug": "service-areas",
      "label": "Delivery areas",
-     "group": "Special"
+     "group": "Buy"
     },
     {
-     "slug": "gift-cards",
-     "label": "Gift a box",
-     "group": "Special"
+     "slug": "schedule",
+     "label": "What is growing",
+     "group": "Grow and cook"
+    },
+    {
+     "slug": "blog",
+     "label": "Recipes",
+     "group": "Grow and cook"
+    },
+    {
+     "slug": "post",
+     "label": "One recipe",
+     "group": "Grow and cook"
+    },
+    {
+     "slug": "booking",
+     "label": "Visit",
+     "group": "Grow and cook"
+    },
+    {
+     "slug": "about",
+     "label": "Our story",
+     "group": "The farm"
+    },
+    {
+     "slug": "contact",
+     "label": "Contact",
+     "group": "The farm"
+    },
+    {
+     "slug": "faq",
+     "label": "Questions",
+     "group": "The farm"
     },
     {
      "slug": "careers",
-     "label": "Careers",
-     "group": "Utility"
+     "label": "Work here",
+     "group": "The farm"
     },
     {
      "slug": "privacy",
-     "label": "Privacy policy",
-     "group": "Utility"
+     "label": "Privacy",
+     "group": "More"
     },
     {
      "slug": "404",
-     "label": "404 error",
-     "group": "Utility"
+     "label": "Page not found",
+     "group": "More"
     },
     {
      "slug": "coming-soon",
-     "label": "Coming soon",
-     "group": "Utility"
+     "label": "Next town",
+     "group": "More"
     }
    ],
    "needs": [
@@ -5113,29 +5039,30 @@
    "format": "fragments",
    "tokens": {
     "colors": {
-     "primary": "#3d2b1f",
-     "secondary": "#ffb703",
-     "text": "#3d2b1f",
-     "accent": "#8ac926",
-     "surface": "#faf6ea",
-     "border": "#e4dcc0"
+     "primary": "#12301d",
+     "secondary": "#cdea5c",
+     "text": "#12301d",
+     "accent": "#d2301c",
+     "surface": "#ffffff",
+     "border": "#cfdac3"
     },
     "fonts": {
-     "head": "Rokkitt",
-     "body": "Catamaran"
+     "head": "Sansita",
+     "body": "Hanken Grotesk"
     },
     "tok": {
-     "hlh": "1.05",
-     "hw": "700",
+     "radius": "8px",
+     "hlh": "1",
+     "hw": "900",
      "hcase": "none",
      "hls": "0",
-     "h1": "88px",
-     "h2": "46px",
-     "h3": "26px",
-     "pad": "72px",
+     "h1": "160px",
+     "h2": "92px",
+     "h3": "36px",
+     "pad": "104px",
      "ew": "700",
-     "stat": "var(--c-primary)",
-     "radius": "6px"
+     "stat": "var(--c-accent)",
+     "fsb": "19px"
     }
    },
    "files": {
@@ -8885,8 +8812,8 @@
     "elementor"
    ],
    "local_only": false,
-   "summary": "Craft café and bakery site with a chalkboard of today's bakes, swing-tag product cards and order-ahead pick-up slots.",
-   "summary_zh": "拱形照片旁边挂着今天出炉的面包",
+   "summary": "A bakery printed like a butter wrapper: cobalt on butter yellow, a loaf you slice to the millimetre, and baking trays that empty as the day goes on.",
+   "summary_zh": "自己决定面包切多厚，烤盘会随着时间越来越空",
    "tags": [
     "company",
     "restaurant",
@@ -8901,57 +8828,87 @@
    "styles": [
     "warm"
    ],
-   "page_count": 10,
+   "page_count": 16,
    "pages": [
     {
      "slug": "home",
-     "label": "Home",
-     "group": "Café"
+     "label": "What is out now",
+     "group": "Buy"
     },
     {
      "slug": "menu",
-     "label": "Menu",
-     "group": "Café"
+     "label": "Price list",
+     "group": "Buy"
     },
     {
-     "slug": "bakes",
-     "label": "Today’s bakes",
-     "group": "Café"
-    },
-    {
-     "slug": "order",
+     "slug": "shop",
      "label": "Order ahead",
-     "group": "Café"
+     "group": "Buy"
+    },
+    {
+     "slug": "product",
+     "label": "One thing",
+     "group": "Buy"
+    },
+    {
+     "slug": "cart",
+     "label": "Your bag",
+     "group": "Buy"
+    },
+    {
+     "slug": "checkout",
+     "label": "Pick a time",
+     "group": "Buy"
+    },
+    {
+     "slug": "club",
+     "label": "Bread club",
+     "group": "Buy"
     },
     {
      "slug": "catering",
-     "label": "Catering",
-     "group": "Café"
+     "label": "For a crowd",
+     "group": "Buy"
     },
     {
-     "slug": "story",
-     "label": "Our story",
-     "group": "Visit"
+     "slug": "about",
+     "label": "Our oven",
+     "group": "Bread"
     },
     {
-     "slug": "visit",
+     "slug": "keeping",
+     "label": "Keeping bread",
+     "group": "Bread"
+    },
+    {
+     "slug": "contact",
      "label": "Find us",
-     "group": "Visit"
+     "group": "The shop"
     },
     {
      "slug": "faq",
-     "label": "FAQ",
-     "group": "Visit"
+     "label": "Questions",
+     "group": "The shop"
+    },
+    {
+     "slug": "careers",
+     "label": "Work here",
+     "group": "The shop"
     },
     {
      "slug": "privacy",
-     "label": "Privacy policy",
-     "group": "Utility"
+     "label": "Privacy",
+     "group": "More"
     },
     {
      "slug": "404",
-     "label": "404 error",
-     "group": "Utility"
+     "label": "Page not found",
+     "group": "More"
+    },
+    {
+     "slug": "coming-soon",
+     "label": "Second oven",
+     "group": "More"
     }
    ],
    "needs": [
@@ -8961,29 +8918,30 @@
    "format": "fragments",
    "tokens": {
     "colors": {
-     "primary": "#5c6b1e",
-     "secondary": "#8a5a2b",
-     "text": "#2a2418",
-     "accent": "#d9482b",
-     "surface": "#fbf4df",
-     "border": "#d8cfa9"
+     "primary": "#1636a8",
+     "secondary": "#ffe06a",
+     "text": "#1636a8",
+     "accent": "#d1490c",
+     "surface": "#ffffff",
+     "border": "#c4cdea"
     },
     "fonts": {
-     "head": "Caprasimo",
-     "body": "Outfit"
+     "head": "Corben",
+     "body": "Albert Sans"
     },
     "tok": {
-     "hlh": "1",
-     "hw": "400",
+     "radius": "6px",
+     "hlh": "1.05",
+     "hw": "700",
      "hcase": "none",
-     "hls": "-.01em",
-     "h1": "86px",
-     "h2": "46px",
-     "h3": "24px",
-     "pad": "84px",
+     "hls": "-.02em",
+     "h1": "120px",
+     "h2": "72px",
+     "h3": "30px",
+     "pad": "104px",
      "ew": "700",
-     "stat": "var(--c-accent)",
-     "radius": "14px"
+     "stat": "var(--c-primary)",
+     "fsb": "19px"
     }
    },
    "files": {
@@ -10719,8 +10677,8 @@
     "elementor"
    ],
    "local_only": false,
-   "summary": "Showa-era Japanese coffee house: striped awning header, enamel-plate logo, dotted-leader menu board, open/closed sign and special of the day by weekday.",
-   "summary_zh": "昭和老咖啡店，菜单板直接当首屏",
+   "summary": "A Showa coffee house with wax food in the window: point at a dish to order it, tear days off the calendar, and print your own matchbox label in one ink.",
+   "summary_zh": "橱窗里摆着蜡做的样品，火柴盒标签可以自己印",
    "tags": [
     "company",
     "restaurant",
@@ -10735,62 +10693,77 @@
    "styles": [
     "japanese"
    ],
-   "page_count": 11,
+   "page_count": 14,
    "pages": [
     {
      "slug": "home",
-     "label": "Home",
-     "group": "Café"
+     "label": "The window",
+     "group": "Eat and drink"
     },
     {
      "slug": "menu",
      "label": "Menu",
-     "group": "Café"
+     "group": "Eat and drink"
     },
     {
      "slug": "morning",
-     "label": "Morning set",
-     "group": "Café"
+     "label": "Morning",
+     "group": "Eat and drink"
+    },
+    {
+     "slug": "siphon",
+     "label": "Siphon",
+     "group": "Eat and drink"
+    },
+    {
+     "slug": "cart",
+     "label": "Your slip",
+     "group": "Eat and drink"
+    },
+    {
+     "slug": "seats",
+     "label": "Keep a seat",
+     "group": "Eat and drink"
     },
     {
      "slug": "beans",
-     "label": "Roasted beans",
-     "group": "Café"
+     "label": "Beans",
+     "group": "Take home"
+    },
+    {
+     "slug": "matchbox",
+     "label": "Matchboxes",
+     "group": "Take home"
     },
     {
      "slug": "story",
      "label": "Our story",
-     "group": "Shop"
-    },
-    {
-     "slug": "gallery",
-     "label": "Gallery",
-     "group": "Shop"
+     "group": "The house"
     },
     {
      "slug": "news",
      "label": "Notice board",
-     "group": "Shop"
+     "group": "The house"
     },
     {
      "slug": "access",
-     "label": "Access & hours",
-     "group": "Visit"
+     "label": "Finding us",
+     "group": "The house"
     },
     {
      "slug": "faq",
-     "label": "FAQ",
-     "group": "Visit"
+     "label": "Questions",
+     "group": "The house"
     },
     {
      "slug": "privacy",
-     "label": "Privacy policy",
-     "group": "Utility"
+     "label": "Privacy",
+     "group": "More"
     },
     {
      "slug": "404",
-     "label": "404 error",
-     "group": "Utility"
+     "label": "Page not found",
+     "group": "More"
     }
    ],
    "needs": [
@@ -10800,29 +10773,30 @@
    "format": "fragments",
    "tokens": {
     "colors": {
-     "primary": "#4a2a1a",
-     "secondary": "#b8873a",
-     "text": "#3a2418",
-     "accent": "#2f8f78",
-     "surface": "#f7eed8",
-     "border": "#dcc9a0"
+     "primary": "#7a0f22",
+     "secondary": "#b5ecc6",
+     "text": "#2a0d10",
+     "accent": "#d3202c",
+     "surface": "#ffffff",
+     "border": "#e3c9c4"
     },
     "fonts": {
-     "head": "Kaisei Decol",
-     "body": "M PLUS Rounded 1c"
+     "head": "Tsukimi Rounded",
+     "body": "Zen Maru Gothic"
     },
     "tok": {
-     "hlh": "1.3",
-     "hw": "400",
+     "radius": "9px",
+     "hlh": "1.16",
+     "hw": "700",
      "hcase": "none",
-     "hls": ".08em",
-     "h1": "72px",
-     "h2": "40px",
-     "h3": "24px",
-     "pad": "96px",
-     "ew": "600",
-     "stat": "var(--c-accent)",
-     "radius": "12px"
+     "hls": "-.01em",
+     "h1": "96px",
+     "h2": "62px",
+     "h3": "29px",
+     "pad": "100px",
+     "ew": "900",
+     "stat": "var(--c-primary)",
+     "fsb": "19px"
     }
    },
    "files": {

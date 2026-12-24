@@ -1,159 +1,126 @@
 {
- "format": "fragments",
- "slug": "retro-diner",
- "name": "Sunny's Diner",
- "zh": "阳光餐厅",
- "tag": "1950s diner: chequerboard band, red counter header, tap-to-order printed receipt pad with serrated edge and milkshake of the month.",
- "line": "美式老餐馆，点餐会写进一张小票",
- "colors": {
-  "primary": "#c8102e",
-  "secondary": "#00a3a1",
-  "text": "#14213d",
-  "accent": "#14213d",
-  "surface": "#fff4e0",
-  "border": "#14213d"
- },
- "fonts": {
-  "head": "Bungee",
-  "body": "Manrope"
- },
- "tok": {
-  "hlh": "1.05",
-  "hw": "400",
-  "hcase": "uppercase",
-  "hls": ".01em",
-  "h1": "80px",
-  "h2": "40px",
-  "h3": "22px",
-  "pad": "72px",
-  "ew": "700",
-  "stat": "var(--c-primary)",
-  "radius": "0"
- },
- "types": ["booking"],
- "industries": ["restaurant"],
- "styles": ["retro"],
- "license": "库内自有",
- "pages": [
-  {
-   "slug": "home",
-   "label": "Home",
-   "group": "Main"
+  "format": "fragments",
+  "slug": "retro-diner",
+  "name": "Sunny's Diner",
+  "zh": "阳光餐厅",
+  "tag": "An all-night diner in ketchup red and egg yellow: order slips on a steel rail written in counter talk, one dense laminated menu, and a printed placemat with games you can play.",
+  "line": "美式老餐馆：点餐会用店员的行话写进一张点餐单，还有一张可以玩的垫纸",
+  "colors": {
+    "primary": "#1a1512",
+    "secondary": "#ffb81c",
+    "text": "#1a1512",
+    "accent": "#cf1f1e",
+    "surface": "#ffffff",
+    "border": "#d6d1c8"
   },
-  {
-   "slug": "about",
-   "label": "About",
-   "group": "Main"
+  "fonts": {
+    "head": "League Gothic",
+    "body": "Barlow Semi Condensed"
   },
-  {
-   "slug": "services",
-   "label": "Specials",
-   "group": "Main"
+  "tok": {
+    "radius": "4px",
+    "hlh": ".9",
+    "hw": "400",
+    "hcase": "uppercase",
+    "hls": "0",
+    "h1": "220px",
+    "h2": "118px",
+    "h3": "46px",
+    "pad": "108px",
+    "ew": "700",
+    "stat": "var(--c-accent)",
+    "fsb": "19px"
   },
-  {
-   "slug": "service",
-   "label": "Single Special",
-   "group": "Main"
-  },
-  {
-   "slug": "pricing",
-   "label": "Party Packages",
-   "group": "Main"
-  },
-  {
-   "slug": "contact",
-   "label": "Contact",
-   "group": "Main"
-  },
-  {
-   "slug": "shop",
-   "label": "Order Online",
-   "group": "Shop"
-  },
-  {
-   "slug": "product",
-   "label": "Single Dish",
-   "group": "Shop"
-  },
-  {
-   "slug": "cart",
-   "label": "Cart",
-   "group": "Shop"
-  },
-  {
-   "slug": "checkout",
-   "label": "Checkout",
-   "group": "Shop"
-  },
-  {
-   "slug": "testimonials",
-   "label": "Testimonials",
-   "group": "Proof"
-  },
-  {
-   "slug": "team",
-   "label": "Team",
-   "group": "Proof"
-  },
-  {
-   "slug": "projects",
-   "label": "Gallery",
-   "group": "Proof"
-  },
-  {
-   "slug": "project",
-   "label": "Single Photo",
-   "group": "Proof"
-  },
-  {
-   "slug": "gallery",
-   "label": "Gallery",
-   "group": "Proof"
-  },
-  {
-   "slug": "blog",
-   "label": "News",
-   "group": "Content"
-  },
-  {
-   "slug": "post",
-   "label": "Single post",
-   "group": "Content"
-  },
-  {
-   "slug": "faq",
-   "label": "FAQ",
-   "group": "Content"
-  },
-  {
-   "slug": "menu",
-   "label": "Menu",
-   "group": "Special"
-  },
-  {
-   "slug": "reservations",
-   "label": "Book a table",
-   "group": "Special"
-  },
-  {
-   "slug": "careers",
-   "label": "Careers",
-   "group": "Utility"
-  },
-  {
-   "slug": "privacy",
-   "label": "Privacy policy",
-   "group": "Utility"
-  },
-  {
-   "slug": "404",
-   "label": "404 error",
-   "group": "Utility"
-  },
-  {
-   "slug": "coming-soon",
-   "label": "Coming soon",
-   "group": "Utility"
-  }
- ]
+  "types": [
+    "booking"
+  ],
+  "industries": [
+    "restaurant"
+  ],
+  "styles": [
+    "retro"
+  ],
+  "license": "库内自有",
+  "pages": [
+    {
+      "slug": "home",
+      "label": "Home",
+      "group": "Eat"
+    },
+    {
+      "slug": "menu",
+      "label": "Menu",
+      "group": "Eat"
+    },
+    {
+      "slug": "reservations",
+      "label": "Save a booth",
+      "group": "Eat"
+    },
+    {
+      "slug": "pricing",
+      "label": "The back room",
+      "group": "Eat"
+    },
+    {
+      "slug": "placemat",
+      "label": "The placemat",
+      "group": "Eat"
+    },
+    {
+      "slug": "shop",
+      "label": "Order",
+      "group": "To pick up"
+    },
+    {
+      "slug": "product",
+      "label": "One dish",
+      "group": "To pick up"
+    },
+    {
+      "slug": "cart",
+      "label": "Your slip",
+      "group": "To pick up"
+    },
+    {
+      "slug": "checkout",
+      "label": "Pick-up time",
+      "group": "To pick up"
+    },
+    {
+      "slug": "about",
+      "label": "Our story",
+      "group": "The diner"
+    },
+    {
+      "slug": "contact",
+      "label": "Find us",
+      "group": "The diner"
+    },
+    {
+      "slug": "faq",
+      "label": "Questions",
+      "group": "The diner"
+    },
+    {
+      "slug": "careers",
+      "label": "Work here",
+      "group": "The diner"
+    },
+    {
+      "slug": "privacy",
+      "label": "Privacy",
+      "group": "More"
+    },
+    {
+      "slug": "404",
+      "label": "Page not found",
+      "group": "More"
+    },
+    {
+      "slug": "coming-soon",
+      "label": "Second diner",
+      "group": "More"
+    }
+  ]
 }

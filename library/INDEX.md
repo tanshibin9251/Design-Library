@@ -21,14 +21,14 @@
 | [Nexus AI](./templates/neon-nexus/TEMPLATE.md)（`neon-nexus`） | 22 | IT & Technology | Minimal & Clean | 完整可定制 |
 | [Estate Prime](./templates/estate-prime/TEMPLATE.md)（`estate-prime`） | 24 | Real Estate | Corporate & Professional | 完整可定制 |
 | [Smile Dental](./templates/dental-care/TEMPLATE.md)（`dental-care`） | 19 | Medical & Dental | Minimal & Clean | 完整可定制 |
-| [Sunny's Diner](./templates/retro-diner/TEMPLATE.md)（`retro-diner`） | 24 | Restaurant & Cafe | Retro & Vintage | 完整可定制 |
+| [Sunny's Diner](./templates/retro-diner/TEMPLATE.md)（`retro-diner`） | 16 | Restaurant & Cafe | Retro & Vintage | 完整可定制 |
 | [Bright Academy](./templates/bright-academy/TEMPLATE.md)（`bright-academy`） | 20 | Education & Courses | Playful & Colorful | 完整可定制 |
 | [Clay Beauty Studio](./templates/clay-beauty/TEMPLATE.md)（`clay-beauty`） | 25 | Beauty & Salon | Elegant & Luxury | 完整可定制 |
 | [Nordic Interiors](./templates/nordic-interiors/TEMPLATE.md)（`nordic-interiors`） | 21 | Interior Design | Minimal & Clean | 完整可定制 |
 | [Pixel Arena](./templates/pixel-arena/TEMPLATE.md)（`pixel-arena`） | 25 | Gaming & Esports | Bold & Loud | 完整可定制 |
 | [Aurora Cowork](./templates/aurora-cowork/TEMPLATE.md)（`aurora-cowork`） | 22 | Coworking & Offices | Warm & Natural | 完整可定制 |
 | [Quiet Grace Community](./templates/quiet-grace/TEMPLATE.md)（`quiet-grace`） | 20 | Church & Faith | Warm & Natural | 完整可定制 |
-| [Green Acre Farm](./templates/green-acre/TEMPLATE.md)（`green-acre`） | 26 | Agriculture & Farming | Warm & Natural | 完整可定制 |
+| [Green Acre](./templates/green-acre/TEMPLATE.md)（`green-acre`） | 19 | Agriculture & Farming | Warm & Natural | 完整可定制 |
 | [Swiftline Logistics](./templates/swiftline/TEMPLATE.md)（`swiftline`） | 23 | Logistics & Transport | Corporate & Professional | 完整可定制 |
 | [Happy Paws](./templates/happy-paws/TEMPLATE.md)（`happy-paws`） | 25 | Pets & Veterinary | Playful & Colorful | 完整可定制 |
 | [FixIt Home Services](./templates/fixit-home/TEMPLATE.md)（`fixit-home`） | 25 | Home Services | Bold & Loud | 完整可定制 |
@@ -52,7 +52,7 @@
 | [Thai Touch](./templates/thai-touch/TEMPLATE.md)（`thai-touch`） | 12 | Massage & Wellness | Warm & Natural | 完整可定制 |
 | [Reflex Point](./templates/reflex-point/TEMPLATE.md)（`reflex-point`） | 11 | Massage & Wellness | Japanese | 完整可定制 |
 | [Tuina Heritage](./templates/tuina-heritage/TEMPLATE.md)（`tuina-heritage`） | 12 | Massage & Wellness | Retro & Vintage | 完整可定制 |
-| [Crumb & Co](./templates/cafe-bakery/TEMPLATE.md)（`cafe-bakery`） | 10 | Restaurant & Cafe | Warm & Natural | 完整可定制 |
+| [Crumb & Co](./templates/cafe-bakery/TEMPLATE.md)（`cafe-bakery`） | 16 | Restaurant & Cafe | Warm & Natural | 完整可定制 |
 | [Maison Verde](./templates/salon-studio/TEMPLATE.md)（`salon-studio`） | 11 | Beauty & Salon | Bold & Loud | 完整可定制 |
 | [Torque Garage](./templates/auto-workshop/TEMPLATE.md)（`auto-workshop`） | 10 | Automotive | Bold & Loud | 完整可定制 |
 | [Rumah Singgah](./templates/homestay-stays/TEMPLATE.md)（`homestay-stays`） | 10 | Travel & Hotels | Warm & Natural | 完整可定制 |
@@ -66,7 +66,7 @@
 | [Aizome Goods](./templates/aizome-goods/TEMPLATE.md)（`aizome-goods`） | 13 | Fashion & Beauty | Japanese | 完整可定制 |
 | [Tsukimi Ryokan](./templates/tsukimi-ryokan/TEMPLATE.md)（`tsukimi-ryokan`） | 13 | Travel & Hotels | Japanese | 完整可定制 |
 | [Diamond Shop](./templates/diamond-shop/TEMPLATE.md)（`diamond-shop`） | 15 | Sports & Outdoor Gear | Bold & Loud | 完整可定制 |
-| [Kissa Maruyo](./templates/kissa-showa/TEMPLATE.md)（`kissa-showa`） | 11 | Restaurant & Cafe | Japanese | 完整可定制 |
+| [Kissa Maruyo](./templates/kissa-showa/TEMPLATE.md)（`kissa-showa`） | 14 | Restaurant & Cafe | Japanese | 完整可定制 |
 | [Ippon Dojo](./templates/ippon-dojo/TEMPLATE.md)（`ippon-dojo`） | 12 | Fitness & Sports | Japanese | 完整可定制 |
 | [Hanabi Matsuri](./templates/hanabi-matsuri/TEMPLATE.md)（`hanabi-matsuri`） | 11 | Events & Weddings | Japanese | 完整可定制 |
 | [Commit Camp](./templates/commit-camp/TEMPLATE.md)（`commit-camp`） | 11 | Coding & Tech Skills | Futuristic & Technical | 完整可定制 |

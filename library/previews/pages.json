@@ -167,18 +167,18 @@
   }
  },
  "cafe-bakery": {
-  "v": "3893a874",
-  "h": 3810,
+  "v": "a87fcf64",
+  "h": 5200,
   "sec": {
-   "footer": 489,
+   "footer": 710,
    "price": 1000,
-   "faq": 350,
-   "contact": 1000
+   "faq": 752,
+   "contact": 915
   },
   "pg": {
    "price": "menu",
    "faq": "faq",
-   "contact": "visit"
+   "contact": "contact"
   }
  },
  "casa-makeover": {
@@ -466,20 +466,18 @@
   }
  },
  "green-acre": {
-  "v": "3ec620d3",
-  "h": 2995,
+  "v": "dfaa6446",
+  "h": 5200,
   "sec": {
-   "footer": 754,
+   "footer": 611,
    "price": 1000,
-   "faq": 862,
-   "contact": 1000,
-   "team": 1000
+   "faq": 873,
+   "contact": 1000
   },
   "pg": {
    "price": "pricing",
    "faq": "faq",
-   "contact": "contact",
-   "team": "team"
+   "contact": "contact"
   }
  },
  "hanabi-matsuri": {
@@ -599,12 +597,12 @@
   }
  },
  "kissa-showa": {
-  "v": "c7808ae7",
-  "h": 2410,
+  "v": "e7f210f5",
+  "h": 4977,
   "sec": {
-   "footer": 483,
-   "price": 719,
-   "faq": 348
+   "footer": 805,
+   "price": 1000,
+   "faq": 670
   },
   "pg": {
    "price": "menu",
@@ -913,20 +911,18 @@
   }
  },
  "retro-diner": {
-  "v": "0b33ad9f",
-  "h": 2936,
+  "v": "0c650ce1",
+  "h": 5200,
   "sec": {
-   "footer": 752,
+   "footer": 481,
    "price": 1000,
-   "faq": 885,
-   "contact": 1000,
-   "team": 1000
+   "faq": 836,
+   "contact": 1000
   },
   "pg": {
    "price": "pricing",
    "faq": "faq",
-   "contact": "contact",
-   "team": "team"
+   "contact": "contact"
   }
  },
  "salon-studio": {

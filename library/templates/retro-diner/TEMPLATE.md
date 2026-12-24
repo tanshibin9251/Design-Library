@@ -1,37 +1,35 @@
 # Sunny's Diner（阳光餐厅）
 
-1950s diner: chequerboard band, red counter header, tap-to-order printed receipt pad with serrated edge and milkshake of the month.
+一间开到半夜两点的美式老餐馆。蛋黄色和番茄酱红，加一条钢制挂单杆：客人点的菜会用老餐馆店员的行话写进一张点餐单，挂在杆子上。菜单是一整张护贝菜单，垫纸可以真的玩。
 
-- **字体**：标题 Bungee · 正文 Manrope
+- **适合**：美式餐馆、汉堡店、早午餐、奶昔店、深夜食堂、有包场的餐厅
+- **字体**：标题 League Gothic · 正文 Barlow Semi Condensed · 店名 Yellowtail · 点餐单手写字 Nanum Pen Script
+- **与温暖餐饮的分别**：温暖餐饮是马来西亚老咖啡店，从桌子上方看；这一套是美式餐馆，看的是吧台、卡座和单子
 
-## 页面（24）
-- Home（`home`）
-- About（`about`）
-- Specials（`services`）
-- Single Special（`service`）
-- Party Packages（`pricing`）
-- Contact（`contact`）
-- Order Online（`shop`）
-- Single Dish（`product`）
-- Cart（`cart`）
-- Checkout（`checkout`）
-- Testimonials（`testimonials`）
-- Team（`team`）
-- Gallery（`projects`）
-- Single Photo（`project`）
-- Gallery（`gallery`）
-- News（`blog`）
-- Single post（`post`）
-- FAQ（`faq`）
-- Menu（`menu`）
-- Book a table（`reservations`）
-- Careers（`careers`）
-- Privacy policy（`privacy`）
-- 404 error（`404`）
-- Coming soon（`coming-soon`）
+## 页面（16）
+| 页面 | 重点 |
+|---|---|
+| `home` | 整叠汉堡和薯条做首屏；选一样东西，点餐单上出现店员的喊法和价钱，可以直接下单；四杯奶昔；可以玩的找字游戏 |
+| `menu` | 一整张三栏菜单，按价钱就加入单子；打开开关，菜名全部换成行话 |
+| `placemat` | 餐桌垫纸：找字、走迷宫（用手指画）、井字棋、行话对照表、邻居广告，可以打印 |
+| `reservations` | 三种座位用照片选，标题跟着座位和人数改，坐不下会说 |
+| `pricing` | 包场：选套餐、拉人数，派对单马上算出总价；15 人以下加场地费 |
+| `shop` `product` `cart` `checkout` | 十七样外带；单品的选项跟着种类换；取餐时间按营业时间排，半夜的时段也算进去 |
+| `about` `contact` `careers` `faq` | 巴士司机食堂的来历和年表、营业时间（会标出今天）、三份工作、九个问题 |
+| `privacy` `404` `coming-soon` | 其余页面；404 用店里喊「86」（卖完了）的说法 |
 
-## 高清外链摄影版本（2026-11-07）
-已添加按行业选择的外链示意摄影，来源、作者、原始宽高见 images.json。首图/特色图维持比例、按位置裁切，非首屏延迟加载；加载失败显示缺图。照片不保存在仓库或导出包内，预览及导出需要联网。库存图不代表实际产品、人员、房源、客户项目或成果；未找到对应真实资产的占位保留，不冒用照片。
+## 换成客户的店
+1. **照片**：放进 `img/`，用原来的文件名就会自动换上，单张不超过 300 KB。`burger-tower` 和 `nine-burgers` 的背景是同一种橙黄 `#ffa600`，换照片时底色也要跟着改。
+2. **菜和价钱**：写在 `menu.html`、`shop.html`、`product.html`；订单用的名称和价钱在 `interactions.js` 最上面的 `CAT`，行话在 `CALL`，几边要一起改。
+3. **营业时间**：`interactions.js` 的 `HOURS`，从星期日开始排；26 代表隔天凌晨两点。页首、取餐时间和今天的标记都会用到。时间以马来西亚为准。
+4. **找字游戏**：`data-ws` 里是要找的字，格子是十乘十，换字要连格子一起换。
+5. **颜色**：红 `--c-accent` 是按钮和页首，蛋黄 `--c-secondary`，黑褐 `--c-primary`；薄荷 `--sd-m` 和墨水蓝 `--sd-n` 写在 `nav.html` 的 `:root`。
+6. **所有表单、订位和付款都是示范**，不会寄出资料，也不会收钱。
 
-## 共用交互基础（2026-11-07）
-构建与 MCP 读取 fragments 时，build/template_enhance.py 将共用键盘焦点、跳转正文、手机菜单补齐、页脚分组、无动作表单的本地验证/反馈和静态购物演示打入 nav/pages/footer；HTML、PHP、JSON 导出与预览共用，不依赖 Live。原有业务专属脚本保留。购物车仅本浏览器示例数据，不是真实库存、税费、支付或订单服务；表单不发送信息，勿填写真实凭据。可选 interactions.js 为本模板专属行为。未提供实际照片的位置保留缺图；具名人员、实际客户项目与效果对比不可用无关库存图替代。
+## 技术
+- 图片在模板的 `img/`，38 张，单张都在 300 KB 以内。下载网页版、PHP 版和 Elementor 版时会一起带走。
+- 单子和最后看的菜只存在访客自己的浏览器（`retro-diner-order`、`retro-diner-dish`）。
+- 系统设为减少动画时，单子不会晃动。
+
+## 照片
+Pexels，授权可以商用，不强制署名；页脚仍然写了摄影师，每张的来源在 `images.json`。照片里的店和人与本模板无关，交付客户前最好换成客户自己的菜和店。没有写着猪肉的内容；照片里的培根在文字中写成牛肉培根。

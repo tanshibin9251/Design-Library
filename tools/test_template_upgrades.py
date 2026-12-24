@@ -34,7 +34,6 @@ class TemplateUpgrades(unittest.TestCase):
     def test_shared_behaviour_is_exported_and_demo_forms_opt_in(self):
         for slug in dlib.template_slugs():
             x=dlib.load_template(slug)
-            if slug=='cafe-bakery':continue
             self.assertIn('data-dl-template="'+slug+'"',x['nav'])
             if '<footer' in x['foot']:
                 self.assertIn('data-dl-footer',x['foot'])

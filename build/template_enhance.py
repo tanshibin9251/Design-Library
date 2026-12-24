@@ -32,7 +32,7 @@ def normalize_cart(x):
         x['pages']['checkout']=checkout
 
 def enhance(x):
-    if x['format'] != 'fragments' or x['slug'] == 'cafe-bakery':
+    if x['format'] != 'fragments':
         return x
     normalize_cart(x)
     nav = x['nav']

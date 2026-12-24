@@ -17,8 +17,6 @@ def image(item, eager=False):
 def run(write=False):
     manifest = json.loads((ROOT/'library/photography/remote.json').read_text(encoding='utf-8'))
     items = {x['id']:x for x in manifest['images']}
-    cafe = json.loads((ROOT/'library/templates/cafe-bakery/images.json').read_text(encoding='utf-8'))
-    items.update({x['id']:x for x in cafe['images']})
     plans = json.loads((ROOT/'library/photography/placements.json').read_text(encoding='utf-8'))
     # These labels describe spaces, never the identity of a named individual or product.
     hero_labels = {'casa-makeover':'Happy room (缺图)',
@@ -26,7 +24,6 @@ def run(write=False):
         'reflex-point':'Quiet room, window light (缺图)','renovo-studio':'Hero project image (缺图)',
         'thai-touch':'Treatment room (缺图)','trailhead-outdoor':'Full-bleed mountain photo (缺图)',
         'wedding-photo':'Hero wedding photo (缺图)',
-        'kissa-showa':'Counter & siphon, afternoon light (缺图)',
         'pet-boutique':'Hero pet (缺图)', 'curve-modern':'Sofa (缺图)',
         'heirloom-classic':'The Dining Room'}
     for slug,plan in plans.items():

@@ -1,89 +1,126 @@
 {
- "format": "fragments",
- "slug": "cafe-bakery",
- "name": "Crumb & Co",
- "zh": "面包咖啡馆",
- "tag": "Craft café and bakery site with a chalkboard of today's bakes, swing-tag product cards and order-ahead pick-up slots.",
- "line": "拱形照片旁边挂着今天出炉的面包",
- "colors": {
-  "primary": "#5c6b1e",
-  "secondary": "#8a5a2b",
-  "text": "#2a2418",
-  "accent": "#d9482b",
-  "surface": "#fbf4df",
-  "border": "#d8cfa9"
- },
- "fonts": {
-  "head": "Caprasimo",
-  "body": "Outfit"
- },
- "tok": {
-  "hlh": "1",
-  "hw": "400",
-  "hcase": "none",
-  "hls": "-.01em",
-  "h1": "86px",
-  "h2": "46px",
-  "h3": "24px",
-  "pad": "84px",
-  "ew": "700",
-  "stat": "var(--c-accent)",
-  "radius": "14px"
- },
- "types": ["company"],
- "industries": ["restaurant"],
- "styles": ["warm"],
- "license": "库内自有",
- "pages": [
-  {
-   "slug": "home",
-   "label": "Home",
-   "group": "Café"
+  "format": "fragments",
+  "slug": "cafe-bakery",
+  "name": "Crumb & Co",
+  "zh": "面包咖啡馆",
+  "tag": "A bakery printed like a butter wrapper: cobalt on butter yellow, a loaf you slice to the millimetre, and baking trays that empty as the day goes on.",
+  "line": "自己决定面包切多厚，烤盘会随着时间越来越空",
+  "colors": {
+    "primary": "#1636a8",
+    "secondary": "#ffe06a",
+    "text": "#1636a8",
+    "accent": "#d1490c",
+    "surface": "#ffffff",
+    "border": "#c4cdea"
   },
-  {
-   "slug": "menu",
-   "label": "Menu",
-   "group": "Café"
+  "fonts": {
+    "head": "Corben",
+    "body": "Albert Sans"
   },
-  {
-   "slug": "bakes",
-   "label": "Today’s bakes",
-   "group": "Café"
+  "tok": {
+    "radius": "6px",
+    "hlh": "1.05",
+    "hw": "700",
+    "hcase": "none",
+    "hls": "-.02em",
+    "h1": "120px",
+    "h2": "72px",
+    "h3": "30px",
+    "pad": "104px",
+    "ew": "700",
+    "stat": "var(--c-primary)",
+    "fsb": "19px"
   },
-  {
-   "slug": "order",
-   "label": "Order ahead",
-   "group": "Café"
-  },
-  {
-   "slug": "catering",
-   "label": "Catering",
-   "group": "Café"
-  },
-  {
-   "slug": "story",
-   "label": "Our story",
-   "group": "Visit"
-  },
-  {
-   "slug": "visit",
-   "label": "Find us",
-   "group": "Visit"
-  },
-  {
-   "slug": "faq",
-   "label": "FAQ",
-   "group": "Visit"
-  },
-  {
-   "slug": "privacy",
-   "label": "Privacy policy",
-   "group": "Utility"
-  },
-  {
-   "slug": "404",
-   "label": "404 error",
-   "group": "Utility"
-  }
- ]
+  "types": [
+    "company"
+  ],
+  "industries": [
+    "restaurant"
+  ],
+  "styles": [
+    "warm"
+  ],
+  "license": "库内自有",
+  "pages": [
+    {
+      "slug": "home",
+      "label": "What is out now",
+      "group": "Buy"
+    },
+    {
+      "slug": "menu",
+      "label": "Price list",
+      "group": "Buy"
+    },
+    {
+      "slug": "shop",
+      "label": "Order ahead",
+      "group": "Buy"
+    },
+    {
+      "slug": "product",
+      "label": "One thing",
+      "group": "Buy"
+    },
+    {
+      "slug": "cart",
+      "label": "Your bag",
+      "group": "Buy"
+    },
+    {
+      "slug": "checkout",
+      "label": "Pick a time",
+      "group": "Buy"
+    },
+    {
+      "slug": "club",
+      "label": "Bread club",
+      "group": "Buy"
+    },
+    {
+      "slug": "catering",
+      "label": "For a crowd",
+      "group": "Buy"
+    },
+    {
+      "slug": "about",
+      "label": "Our oven",
+      "group": "Bread"
+    },
+    {
+      "slug": "keeping",
+      "label": "Keeping bread",
+      "group": "Bread"
+    },
+    {
+      "slug": "contact",
+      "label": "Find us",
+      "group": "The shop"
+    },
+    {
+      "slug": "faq",
+      "label": "Questions",
+      "group": "The shop"
+    },
+    {
+      "slug": "careers",
+      "label": "Work here",
+      "group": "The shop"
+    },
+    {
+      "slug": "privacy",
+      "label": "Privacy",
+      "group": "More"
+    },
+    {
+      "slug": "404",
+      "label": "Page not found",
+      "group": "More"
+    },
+    {
+      "slug": "coming-soon",
+      "label": "Second oven",
+      "group": "More"
+    }
+  ]
 }

@@ -1,5 +1,19 @@
 # Design Library 上传记录（流水账）
 
+## 2026-12-24 · 阳光餐厅、绿野农场、面包咖啡馆、喫茶まるよ重做（随同日的提交推送到 main）
+
+- 重做：四套整套换新，模板 id 和公开网址不变，四份 `library/styles/<slug>/DESIGN.md` 和 `TEMPLATE.md` 一起重写。
+  - `retro-diner` → Sunny's Diner，24 页变 16 页：点餐会用老餐馆的行话写进点餐单，还有一张可以玩的垫纸。
+  - `green-acre` → Green Acre，26 页变 19 页：自己装一箱当季蔬菜、十二个月的采收日历、按邮编查送货。
+  - `cafe-bakery` → Crumb & Co，10 页变 16 页：拉刀切面包、烤盘跟着时间卖空、每星期留面包、多人订餐算价。
+  - `kissa-showa` → Kissa Maruyo，11 页变 14 页：橱窗点餐、撕日历、纸条菜单、三分钟虹吸咖啡、印自己的火柴盒。
+- 拿掉的旧页面：retro-diner 的 blog、gallery、post、project、projects、service、services、team、testimonials；green-acre 的 gallery、project、projects、service、services、team、testimonials；cafe-bakery 的 bakes、order、story、visit；kissa-showa 的 gallery。旧的分页链接会打开该模板的首页。
+- 照片存在库里：四套的 `img/` 共 202 张 WebP，约 30 MB，最大 279 KB，没有一张和其他模板重复。来自 Pexels 和 Unsplash（免费商用授权），逐张记在 `images.json`，页脚有署名。部分照片去背、裁切或做成单色网点。
+- 其他：四套都不再自动加通用动效（`library/runtime/live-map.json`）；`library/photography/placements.json`、`remote.json`，`tools/apply_template_photography.py`、`template_inventory.py`、`test_template_upgrades.py` 和 `build/template_enhance.py` 里针对旧版的写法一起拿掉或更新。
+- 备份：`CUSTOM SITE BUILDER/.workflow-backups/design-library/2026-12-24-{retro-diner,green-acre,cafe-bakery,kissa-showa}/`（改之前共 103 个文件）。
+- 验证：65 页在 390、834、1440px 逐页看过，没有横向溢出和坏图；文字对比和按钮大小逐页量过；各套的互动在 360、390 和 1440px 点过；库里的预览 65 页和购物车点过（顺手修了绿野农场配菜箱在预览里不能用）；HTML 和 PHP 版共 130 页实际跑过，没有错误和死链接；Elementor 包只检查了文件和照片齐全，没有真的导入 Elementor；全站 75 套首页的手机检查、收藏状态、模板升级、发布工具和全站操作测试通过；公开输出 1,811 个文件、225 个有效 ZIP，无 local_only 条目。未测：Safari、Firefox、真手机。
+- 未运行 FTP、deploy.py 或 --mark-uploaded。
+
 ## 2026-12-24 · 温暖餐饮模板重做（随同日的提交推送到 main）
 
 - 重做：`library/templates/restaurant-warm/` 整套换新，做成马来西亚老咖啡店，示范名改为 Kopi & Kaya，模板 id 和公开网址不变。现在 20 页：首页、菜单、点 kopi、订位、包场外烩、外带、单品、购物车、付款（选取餐时间）、kopi 卡、故事、店里的一天、找我们、文章列表、文章、常见问题、招聘、隐私、404、即将开张。旧的通用页拿掉。`library/styles/restaurant-warm/DESIGN.md` 一起重写。

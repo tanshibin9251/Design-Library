@@ -71,9 +71,7 @@ def inspect():
         own_footer = classes.group(1).split() if classes else []
         footer_check = bool('class="cols"' in footer and 'foot' not in own_footer and not any(re.search(r'\.' + re.escape(c) + r'[^{}]*\.cols\s*\{[^}]*display\s*:\s*grid', nav + common_css) for c in own_footer))
         industries = item['ind']
-        if slug == 'cafe-bakery':
-            group, priority = '已完成示范', 0
-        elif set(industries) & PHOTO_FIRST:
+        if set(industries) & PHOTO_FIRST:
             group, priority = '优先摄影与布局升级', 1
         elif set(industries) & DIGITAL:
             group, priority = '保留插画/排版，完善功能', 3
@@ -89,8 +87,6 @@ def inspect():
             notes.append('页脚 class 与多栏 CSS 需专项核对（静态线索，非已复现 bug）')
         if slug == 'modern-saas':
             notes.insert(0, '已确认：试用/视频 CTA 目的不一致，Features 重名')
-        if slug == 'cafe-bakery':
-            notes = ['已批准的高清外链摄影 + 手机导航/表单演示 + 三栏页脚；不重复安排升级']
         rows.append(dict(slug=slug, name=item['name'], zh=item['zh'], group=group,
                          priority=priority, pages=len(item['pagelist']), industries=industries,
                          signals=signals, footer_needs_review=footer_check,
