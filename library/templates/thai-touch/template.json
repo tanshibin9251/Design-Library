@@ -4,6 +4,7 @@
  "name": "Thai Touch",
  "zh": "泰式触感",
  "tag": "Warm hand-drawn Thai massage site: arched photography, dotted-leader treatment menu, therapist profiles and gift vouchers.",
+ "line": "拱形照片和点线价目表，温暖有手感",
  "colors": {
   "primary": "#5a3418",
   "secondary": "#7b5a2e",
@@ -39,7 +40,6 @@
  ],
  "styles": [
   "warm",
-  "handdrawn",
   "organic"
  ],
  "license": "库内自有",

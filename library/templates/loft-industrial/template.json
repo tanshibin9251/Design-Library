@@ -4,6 +4,7 @@
  "name": "Loft Industrial",
  "zh": "工业阁楼",
  "tag": "Dark bento-grid store for steel and leather furniture, with spec-sheet product pages and a trade programme.",
+ "line": "黑底橘字的工业风，规格写得很细",
  "colors": {
   "primary": "#2a2a2a",
   "secondary": "#8a8f94",
@@ -38,7 +39,6 @@
  ],
  "styles": [
   "dark",
-  "bento",
   "maximal"
  ],
  "license": "库内自有",

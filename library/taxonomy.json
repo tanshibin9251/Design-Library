@@ -2,231 +2,277 @@
  "types": [
   {
    "id": "company",
-   "name": "Company Website"
+   "name": "Company Website",
+   "zh": "公司网站"
   },
   {
    "id": "landing",
-   "name": "Landing Page"
+   "name": "Landing Page",
+   "zh": "单页宣传"
   },
   {
    "id": "ecommerce",
-   "name": "E-commerce"
+   "name": "E-commerce",
+   "zh": "网店"
   },
   {
    "id": "portfolio",
-   "name": "Portfolio"
+   "name": "Portfolio",
+   "zh": "作品集"
   },
   {
    "id": "blog",
-   "name": "Blog & Magazine"
+   "name": "Blog & Magazine",
+   "zh": "博客和杂志"
   }
  ],
  "industries": [
   {
    "id": "corporate",
-   "name": "Business & Consulting"
+   "name": "Business & Consulting",
+   "zh": "公司和顾问"
   },
   {
    "id": "saas",
-   "name": "SaaS & Startup"
+   "name": "SaaS & Startup",
+   "zh": "软件服务"
   },
   {
    "id": "agency",
-   "name": "Agency & Studio"
+   "name": "Agency & Studio",
+   "zh": "设计和营销公司"
   },
   {
    "id": "fashion",
-   "name": "Fashion & Beauty"
+   "name": "Fashion & Beauty",
+   "zh": "时装和美妆"
   },
   {
    "id": "media",
-   "name": "News & Magazine"
+   "name": "News & Magazine",
+   "zh": "新闻和杂志"
   },
   {
    "id": "restaurant",
-   "name": "Restaurant & Cafe"
+   "name": "Restaurant & Cafe",
+   "zh": "餐厅和咖啡店"
   },
   {
    "id": "health",
-   "name": "Health & Wellness"
+   "name": "Health & Wellness",
+   "zh": "健康养生"
   },
   {
    "id": "fitness",
-   "name": "Fitness & Sports"
+   "name": "Fitness & Sports",
+   "zh": "健身"
   },
   {
    "id": "construction",
-   "name": "Construction & Trades"
+   "name": "Construction & Trades",
+   "zh": "装修和工程"
   },
   {
    "id": "realestate",
-   "name": "Real Estate"
+   "name": "Real Estate",
+   "zh": "房地产"
   },
   {
    "id": "education",
-   "name": "Education & Courses"
+   "name": "Education & Courses",
+   "zh": "补习和课程"
   },
   {
    "id": "medical",
-   "name": "Medical & Dental"
+   "name": "Medical & Dental",
+   "zh": "诊所和牙科"
   },
   {
    "id": "nonprofit",
-   "name": "Non-profit & Charity"
+   "name": "Non-profit & Charity",
+   "zh": "公益团体"
   },
   {
    "id": "photography",
-   "name": "Photography"
+   "name": "Photography",
+   "zh": "摄影"
   },
   {
    "id": "events",
-   "name": "Events & Weddings"
+   "name": "Events & Weddings",
+   "zh": "活动和婚礼"
   },
   {
    "id": "travel",
-   "name": "Travel & Hotels"
+   "name": "Travel & Hotels",
+   "zh": "旅游和民宿"
   },
   {
    "id": "automotive",
-   "name": "Automotive"
+   "name": "Automotive",
+   "zh": "汽车"
   },
   {
    "id": "legal",
-   "name": "Legal & Finance"
+   "name": "Legal & Finance",
+   "zh": "律师和法律"
   },
   {
    "id": "tech",
-   "name": "IT & Technology"
+   "name": "IT & Technology",
+   "zh": "资讯科技"
   },
   {
    "id": "music",
-   "name": "Music & Entertainment"
+   "name": "Music & Entertainment",
+   "zh": "音乐和娱乐"
   },
   {
    "id": "finance",
-   "name": "Finance & Banking"
+   "name": "Finance & Banking",
+   "zh": "会计和金融"
   },
   {
    "id": "beauty",
-   "name": "Beauty & Salon"
+   "name": "Beauty & Salon",
+   "zh": "美容美发"
   },
   {
    "id": "pets",
-   "name": "Pets & Veterinary"
+   "name": "Pets & Veterinary",
+   "zh": "宠物"
   },
   {
    "id": "agriculture",
-   "name": "Agriculture & Farming"
+   "name": "Agriculture & Farming",
+   "zh": "农业"
   },
   {
    "id": "logistics",
-   "name": "Logistics & Transport"
+   "name": "Logistics & Transport",
+   "zh": "物流运输"
   },
   {
    "id": "interior",
-   "name": "Interior Design"
+   "name": "Interior Design",
+   "zh": "室内设计"
   },
   {
    "id": "gaming",
-   "name": "Gaming & Esports"
+   "name": "Gaming & Esports",
+   "zh": "游戏和电竞"
   },
   {
    "id": "government",
-   "name": "Government & Community"
+   "name": "Government & Community",
+   "zh": "政府和社区"
   },
   {
    "id": "homeservices",
-   "name": "Home Services"
+   "name": "Home Services",
+   "zh": "上门维修"
   },
   {
    "id": "faith",
-   "name": "Church & Faith"
+   "name": "Church & Faith",
+   "zh": "教会和信仰"
   },
   {
    "id": "coworking",
-   "name": "Coworking & Offices"
+   "name": "Coworking & Offices",
+   "zh": "共享办公"
   },
   {
    "id": "sports",
-   "name": "Sports & Outdoor Gear"
+   "name": "Sports & Outdoor Gear",
+   "zh": "运动和户外用品"
   },
   {
    "id": "furniture",
-   "name": "Furniture & Home Decor"
+   "name": "Furniture & Home Decor",
+   "zh": "家具家居"
   },
   {
    "id": "massage",
-   "name": "Massage & Wellness"
+   "name": "Massage & Wellness",
+   "zh": "按摩推拿"
   },
   {
    "id": "language",
-   "name": "Language Learning"
+   "name": "Language Learning",
+   "zh": "学语言"
   },
   {
    "id": "coding",
-   "name": "Coding & Tech Skills"
+   "name": "Coding & Tech Skills",
+   "zh": "学编程"
   },
   {
    "id": "arts",
-   "name": "Arts & Design Courses"
+   "name": "Arts & Design Courses",
+   "zh": "学艺术和音乐"
   },
   {
    "id": "exam",
-   "name": "Exams & Certification"
+   "name": "Exams & Certification",
+   "zh": "考试和证书"
   },
   {
    "id": "culinary",
-   "name": "Recipes & Cooking"
+   "name": "Recipes & Cooking",
+   "zh": "食谱和烹饪"
   },
   {
    "id": "lifestyle",
-   "name": "Life Skills & Know-how"
+   "name": "Life Skills & Know-how",
+   "zh": "生活技能"
   },
   {
    "id": "psychology",
-   "name": "Psychology & Mind"
+   "name": "Psychology & Mind",
+   "zh": "心理"
   }
  ],
  "styles": [
   {
    "id": "minimal",
    "name": "Minimal & Clean",
-   "zh": "极简干净"
+   "zh": "简洁"
   },
   {
    "id": "editorial",
    "name": "Editorial & Magazine",
-   "zh": "杂志编辑"
+   "zh": "杂志"
   },
   {
    "id": "bold",
    "name": "Bold & Brutalist",
-   "zh": "粗犷大胆"
+   "zh": "大胆"
   },
   {
    "id": "elegant",
    "name": "Elegant & Luxury",
-   "zh": "优雅奢华"
+   "zh": "优雅"
   },
   {
    "id": "corporate",
    "name": "Corporate & Professional",
-   "zh": "商务专业"
+   "zh": "商务"
   },
   {
    "id": "playful",
    "name": "Playful & Colorful",
-   "zh": "活泼多彩"
+   "zh": "活泼"
   },
   {
    "id": "dark",
    "name": "Dark & Moody",
-   "zh": "深色氛围"
+   "zh": "深色"
   },
   {
    "id": "organic",
    "name": "Organic & Natural",
-   "zh": "自然有机"
+   "zh": "自然"
   },
   {
    "id": "retro",
@@ -234,109 +280,44 @@
    "zh": "复古"
   },
   {
-   "id": "glass",
-   "name": "Glassmorphism",
-   "zh": "毛玻璃"
-  },
-  {
    "id": "neobrutal",
    "name": "Neo-Brutalism",
-   "zh": "新粗野主义"
-  },
-  {
-   "id": "swiss",
-   "name": "Swiss & Grid",
-   "zh": "瑞士网格"
+   "zh": "粗线条"
   },
   {
    "id": "geometric",
    "name": "Geometric & Memphis",
-   "zh": "几何孟菲斯"
+   "zh": "几何"
   },
   {
    "id": "warm",
    "name": "Warm & Handcrafted",
-   "zh": "温暖手作"
+   "zh": "温暖"
   },
   {
    "id": "futuristic",
    "name": "Futuristic & Gradient",
-   "zh": "未来渐变"
-  },
-  {
-   "id": "photo",
-   "name": "Photography-led",
-   "zh": "摄影主导"
+   "zh": "科技"
   },
   {
    "id": "typographic",
    "name": "Typographic",
-   "zh": "字体主导"
+   "zh": "大字排版"
   },
   {
    "id": "pastel",
    "name": "Pastel & Soft",
-   "zh": "粉彩柔和"
-  },
-  {
-   "id": "monochrome",
-   "name": "Monochrome",
-   "zh": "黑白单色"
+   "zh": "粉彩"
   },
   {
    "id": "maximal",
    "name": "Maximalist",
-   "zh": "繁复华丽"
-  },
-  {
-   "id": "clay",
-   "name": "Claymorphism",
-   "zh": "黏土拟物"
-  },
-  {
-   "id": "aurora",
-   "name": "Aurora & Mesh Gradient",
-   "zh": "极光网格渐变"
-  },
-  {
-   "id": "bento",
-   "name": "Bento Grid",
-   "zh": "便当格"
-  },
-  {
-   "id": "artdeco",
-   "name": "Art Deco",
-   "zh": "装饰艺术"
-  },
-  {
-   "id": "scandi",
-   "name": "Scandinavian",
-   "zh": "北欧"
+   "zh": "热闹"
   },
   {
    "id": "japanese",
    "name": "Japanese Minimal",
-   "zh": "日式极简"
-  },
-  {
-   "id": "y2k",
-   "name": "Y2K",
-   "zh": "千禧风"
-  },
-  {
-   "id": "handdrawn",
-   "name": "Hand-drawn",
-   "zh": "手绘"
-  },
-  {
-   "id": "darkluxury",
-   "name": "Dark Luxury",
-   "zh": "暗黑奢华"
-  },
-  {
-   "id": "earthy",
-   "name": "Sustainable & Earthy",
-   "zh": "可持续大地色"
+   "zh": "日式"
   }
  ],
  "effect_groups": [
@@ -358,7 +339,7 @@
    "group": "Layout & Sections",
    "id": "header",
    "name": "Header & Navigation",
-   "zh": "页头导航",
+   "zh": "页头",
    "desc": "Sticky bars, mega menus, mobile drawers.",
    "planned": []
   },
@@ -390,7 +371,7 @@
    "group": "Layout & Sections",
    "id": "decor",
    "name": "Page Decoration",
-   "zh": "网页点缀",
+   "zh": "页面装饰",
    "desc": "Fluid and wave backgrounds, gradients, colour rhythm, shape dividers, custom illustrations and icons, animated scenes, slideshow and animated backgrounds.",
    "planned": [
     "photo-overlay",
@@ -441,7 +422,7 @@
    "group": "Content",
    "id": "images",
    "name": "Images & Gallery",
-   "zh": "图片画廊",
+   "zh": "图片",
    "desc": "Hover zoom, masks, masonry, lightbox.",
    "planned": []
   },
@@ -457,7 +438,7 @@
    "group": "Content",
    "id": "marquee",
    "name": "Marquee & Tickers",
-   "zh": "滚动字幕",
+   "zh": "跑马灯",
    "desc": "Endless scrolling text and logos.",
    "planned": []
   },
@@ -465,7 +446,7 @@
    "group": "Content",
    "id": "stats",
    "name": "Numbers & Stats",
-   "zh": "数字统计",
+   "zh": "数字",
    "desc": "Counters, progress bars, rings.",
    "planned": []
   },
@@ -473,7 +454,7 @@
    "group": "Content",
    "id": "accordion",
    "name": "Accordion & Tabs",
-   "zh": "折叠标签页",
+   "zh": "折叠和标签",
    "desc": "FAQ lists, tabs, toggles.",
    "planned": []
   },
@@ -489,7 +470,7 @@
    "group": "Content",
    "id": "pricing",
    "name": "Pricing",
-   "zh": "价格表",
+   "zh": "价格",
    "desc": "Plans, toggles, highlight cards.",
    "planned": []
   },
@@ -497,7 +478,7 @@
    "group": "Content",
    "id": "timeline",
    "name": "Timeline & Steps",
-   "zh": "时间线步骤",
+   "zh": "时间线",
    "desc": "Processes, roadmaps, histories.",
    "planned": []
   },
@@ -513,7 +494,7 @@
    "group": "Interaction",
    "id": "cursor",
    "name": "Cursor",
-   "zh": "鼠标",
+   "zh": "光标",
    "desc": "Custom cursors, trails, magnetic hover.",
    "planned": []
   },
@@ -521,7 +502,7 @@
    "group": "Interaction",
    "id": "loaders",
    "name": "Loaders & Preloaders",
-   "zh": "加载动画",
+   "zh": "加载",
    "desc": "Spinners, skeletons, page-intro screens.",
    "planned": []
   },
@@ -545,7 +526,7 @@
    "group": "Commerce & Media",
    "id": "ecom",
    "name": "E-commerce",
-   "zh": "电商",
+   "zh": "网店",
    "desc": "Product cards, quick view, cart drawer.",
    "planned": []
   },
@@ -553,7 +534,7 @@
    "group": "Commerce & Media",
    "id": "icons",
    "name": "Icons & Badges",
-   "zh": "图标徽章",
+   "zh": "图标",
    "desc": "Icon hovers, ribbons, status dots.",
    "planned": []
   },
@@ -561,7 +542,7 @@
    "group": "Commerce & Media",
    "id": "video",
    "name": "Video & Audio",
-   "zh": "视频音频",
+   "zh": "影片",
    "desc": "Play buttons, custom players.",
    "planned": []
   },
@@ -569,7 +550,7 @@
    "group": "Interaction",
    "id": "widgets",
    "name": "Widgets",
-   "zh": "小组件",
+   "zh": "小工具",
    "desc": "Small floating helpers: chat buttons, status badges and live indicators.",
    "planned": []
   },
@@ -577,7 +558,7 @@
    "group": "Layout & Sections",
    "id": "nav",
    "name": "Navigation",
-   "zh": "导航",
+   "zh": "手机导航",
    "desc": "Navigation patterns for mobile and desktop: tab bars, rails and command menus.",
    "planned": []
   }

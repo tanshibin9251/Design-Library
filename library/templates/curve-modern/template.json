@@ -4,6 +4,7 @@
  "name": "Curve Modern",
  "zh": "圆润现代",
  "tag": "Round, colour-blocked furniture store with a floating pill nav, sticker badges and a colour quiz.",
+ "line": "圆滚滚的色块，家具也可以很活泼",
  "colors": {
   "primary": "#e4572e",
   "secondary": "#3a6ea5",
@@ -37,9 +38,8 @@
   "furniture"
  ],
  "styles": [
-  "clay",
-  "maximal",
-  "playful"
+  "playful",
+  "maximal"
  ],
  "license": "库内自有",
  "pages": [

@@ -122,19 +122,6 @@ S["construction-pro"] = dict(
     foot=["Services", "Company", "Contact"], sections=["hero_split_dark", "stats", "services_alt", "steps", "cta_band"], foot_v="cols",
 )
 
-S["calm-spa"] = dict(
-    tok=dict(radius="24px", hlh="1.12", hw="600", hcase="none", hls="0", h1="64px", h2="42px", h3="26px", pad="96px", ew="600", stat="var(--c-primary)"),
-    brand="Still Water", nav=["Treatments", "Packages", "About", "Journal"], navcta="Book now", navv="center",
-    eyebrow="Day spa & wellness", h1="Slow down. You have arrived.",
-    lead="Massage, facials and quiet rooms, designed to let your shoulders drop the moment you walk in.",
-    cta1="Book a treatment", cta2="View packages",
-    items_title="Treatments", items_eyebrow="Restore",
-    items=[I("Deep tissue massage", "Slow, focused work on tension you have been carrying for months."), I("Hydrating facial", "Gentle, plant-based, and finished with a warm towel ritual."), I("Couples retreat", "Private suite, two therapists, tea and silence in between.")],
-    quote=("I fell asleep in the first ten minutes and woke up a different person.", "Mei Ling, monthly guest"),
-    cta_title="Your hour is waiting.", cta_text="First visit? Enjoy a complimentary foot soak.",
-    foot=["Visit", "Treatments", "Follow"], sections=["hero_center_soft", "services_alt", "quote", "cta_band"], foot_v="cols",
-)
-
 S["fitness-energy"] = dict(
     tok=dict(radius="4px", hlh=".98", hw="800", hcase="uppercase", hls="-.01em", h1="96px", h2="52px", h3="26px", pad="92px", ew="800", stat="var(--c-accent)", h1big="140px"),
     brand="Forge Fitness", nav=["Programs", "Trainers", "Schedule", "Join"], navcta="Free trial", navv="bar",

@@ -4,6 +4,7 @@
  "name": "Bright Academy",
  "zh": "明亮学院",
  "tag": "Tuition centre with folder-tab nav and a hands-on weekly timetable builder that totals classes and monthly fee, plus a one-page parent report.",
+ "line": "家长自己排课表，学费当场算出来",
  "colors": {
   "primary": "#1f2933",
   "secondary": "#d9f0a0",

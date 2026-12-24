@@ -4,6 +4,7 @@
  "name": "Frame & Vow",
  "zh": "婚礼摄影",
  "tag": "Quiet wedding-photography site with a snap-scrolling polaroid strip, full-bleed love-story tiles and hairline package table.",
+ "line": "照片铺满整个画面，字放得很轻",
  "colors": {
   "primary": "#14182b",
   "secondary": "#8a8576",
@@ -39,7 +40,6 @@
  ],
  "styles": [
   "elegant",
-  "photo",
   "minimal"
  ],
  "license": "库内自有",

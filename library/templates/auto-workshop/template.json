@@ -4,6 +4,7 @@
  "name": "Torque Garage",
  "zh": "扭矩车厂",
  "tag": "Honest workshop site with a licence-plate status lookup, size-based service packages and a job-card progress tracker.",
+ "line": "输入车牌就知道车修到哪里",
  "colors": {
   "primary": "#1f2f46",
   "secondary": "#5b6676",

@@ -18,7 +18,7 @@ library/
 
 ## template.json
 ```json
-{ "format": "fragments | documents", "slug": "dental-care", "name": "Smile Dental", "zh": "微笑牙科", "tag": "一句话",
+{ "format": "fragments | documents", "slug": "dental-care", "name": "Smile Dental", "zh": "微笑牙科", "tag": "英文一句话", "line": "中文一句话，卡片上显示",
   "colors": {"primary":"#123456","secondary":"#E8EEF4","text":"#15202B","accent":"#925400","surface":"#FFFFFF","border":"#CCD4DC"},
   "fonts": {"head": "Manrope", "body": "Inter"},
   "tok": {},
@@ -44,7 +44,7 @@ library/
 ```json
 { "slug": "swiss-event-poster", "name": "Swiss Event Poster", "zh": "瑞士网格活动海报", "tag": "一句话",
   "type": "poster", "size": {"label": "A-series poster", "w": 1200, "h": 1697},
-  "styles": ["swiss"], "industries": ["events"],
+  "styles": ["typographic"], "industries": ["events"],
   "colors": {"primary":"#123456","secondary":"#E8EEF4","text":"#15202B","accent":"#925400","surface":"#FFFFFF","border":"#CCD4DC"}, "fonts": {"head": "Archivo", "body": "IBM Plex Mono"},
   "license": "local_only" }
 ```

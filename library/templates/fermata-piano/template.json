@@ -4,6 +4,7 @@
  "name": "Fermata Piano",
  "zh": "钢琴课程",
  "tag": "Online piano school on sheet-music paper: five-line staff header with notes as nav links, playable on-page keyboard, concert-programme course list and a metronome.",
+ "line": "导航排在五线谱上，琴键可以弹",
  "colors": {
   "primary": "#201c17",
   "secondary": "#8a7d68",

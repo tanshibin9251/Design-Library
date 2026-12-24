@@ -4,6 +4,7 @@
  "name": "Estate Prime",
  "zh": "豪宅地产",
  "tag": "Listings-first agency: buy/rent search bar with live filtering, horizontal listing cards and a sticky mortgage repayment panel.",
+ "line": "先搜房子，旁边就能算每月供多少",
  "colors": {
   "primary": "#243b53",
   "secondary": "#81b29a",

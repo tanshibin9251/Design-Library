@@ -4,6 +4,7 @@
  "name": "Wok & Steam",
  "zh": "家常中餐",
  "tag": "Chinese home-cooking recipe site: red seal logo, a CSS plate with steam, round dish thumbnails, serving-scaler ingredient card and a 'what to eat today' roller.",
+ "line": "中餐食谱，还能帮你抽今晚吃什么",
  "colors": {
   "primary": "#2b1d16",
   "secondary": "#4f7f6f",
@@ -39,8 +40,7 @@
  ],
  "styles": [
   "warm",
-  "earthy",
-  "handdrawn"
+  "organic"
  ],
  "license": "库内自有",
  "pages": [

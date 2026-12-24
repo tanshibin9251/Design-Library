@@ -4,6 +4,7 @@
  "name": "Sugar & Crumb",
  "zh": "烘焙甜点",
  "tag": "Baking and dessert recipe site: sprinkle-dot background, pastel cupcake-label nav, CSS layer-cake hero, gram-first recipes and a pan-size converter.",
+ "line": "蛋糕插画和糖粒底纹，适合甜点",
  "colors": {
   "primary": "#8a3b55",
   "secondary": "#f7c6c7",
@@ -39,8 +40,7 @@
  ],
  "styles": [
   "pastel",
-  "playful",
-  "clay"
+  "playful"
  ],
  "license": "库内自有",
  "pages": [

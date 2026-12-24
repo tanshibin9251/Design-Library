@@ -47,10 +47,9 @@ def js_safe(s):
 
 def guide_html(cat):
     counts = cat["counts"]
-    summary = " · ".join(f"{counts.get(kind, 0)} {name}" for kind, name in
-                         (("template", "templates"), ("effect", "effects"),
-                          ("transition", "transitions"), ("graphic", "designs"),
-                          ("asset", "assets")))
+    summary = "、".join(f"{counts[kind]} {name}" for kind, name in
+                       (("template", "套网站模板"), ("effect", "个动态效果"), ("transition", "种换页动画"),
+                        ("graphic", "张平面设计"), ("asset", "个素材")) if counts.get(kind))
     return read(SRC / "guide.html").replace("{{COUNTS}}", summary)
 PV_HASH = {}
 TPL_GROUP = {}
@@ -65,10 +64,10 @@ def live_for(x):
     if x["slug"] in LIVE_MAP: return LIVE_MAP[x["slug"]]
     m = ["reveal", "count", "lift", "progress"]
     st, ty = set(x.get("styles", [])), set(x.get("types", []))
-    if st & {"bold", "neobrutal", "maximal", "y2k", "playful"}: m += ["headline", "tilt"]
-    if st & {"elegant", "editorial", "photo", "darkluxury", "artdeco"}: m += ["parallax", "headline"]
-    if st & {"dark", "futuristic", "glass", "aurora", "bento"}: m += ["magnetic", "cursor"]
-    if st & {"minimal", "japanese", "swiss", "scandi", "typographic", "monochrome"}: m += ["headline"]
+    if st & {"bold", "neobrutal", "maximal", "playful"}: m += ["headline", "tilt"]
+    if st & {"elegant", "editorial"}: m += ["parallax", "headline"]
+    if st & {"dark", "futuristic"}: m += ["magnetic", "cursor"]
+    if st & {"minimal", "japanese", "typographic"}: m += ["headline"]
     if "ecommerce" in ty: m += ["magnetic"]
     return list(dict.fromkeys(m))
 _pvf = LIB / "previews" / "hashes.json"
@@ -79,6 +78,7 @@ if _pvf.exists():
 
 def build_manifest(cat):
     tax = dlib.taxonomy(); pal = dlib.palettes()
+    pf = LIB / "previews" / "pages.json"; pages = json.loads(pf.read_text(encoding="utf-8")) if pf.exists() else {}   # 整页长图和区块图（tools/gen_page_images.mjs）
     tpls = []
     for s in dlib.template_slugs():
         x = dlib.load_template(s, full=False)
@@ -89,6 +89,10 @@ def build_manifest(cat):
         if PV_HASH.get("t-" + s) and (LIB / "previews" / "templates" / x["pg"] / f"{s}.jpg").exists():
             x["pv"] = PV_HASH["t-" + s]                    # 有静态缩略图：首页不再内联 nav / foot / home，点开时再读 api/templates
             for k in ("nav", "foot", "pages"): x.pop(k, None)
+        im = pages.get(s)
+        if im and (LIB / "previews" / "pages" / x["pg"] / f"{s}.avif").exists():
+            x["pi"] = im["v"]; x["h"] = im["h"]                # pi = 图片版本，h = 1440 宽时的整页高度
+        x["sec"] = im["sec"] if im else {}; x["sp"] = im["pg"] if im else {}   # 各区块图的高度 / 区块所在的页面
         tpls.append(x)
     fx = []
     FX_DETAIL.clear(); FX_PATH.clear()
@@ -105,7 +109,7 @@ def build_manifest(cat):
            for a in dlib.load_assets() if a["license"] != "local_only"]
     trs = [dict(slug=t["slug"], name=t["name"], zh=t["zh"], tag=t["tag"], group=t["group"], css=t["css"]) for t in dlib.load_transitions()]
     return dict(templates=tpls, graphics=gfx, assets=ast, acats=tax["asset_cats"], agroups=tax["asset_groups"], gtypes=tax["graphic_types"], domains=tax["domains"], transitions=trs, ptgroups=tax["transition_groups"], effects=fx, palettes=pal["palettes"], pcats=pal["cats"], ecats=tax["effect_cats"], egroups=tax["effect_groups"],
-                types=[[t["id"], t["name"]] for t in tax["types"]], inds=tax["industries"], styletax=tax["styles"], css=dlib.runtime_css(), runtime=dlib.runtime_js(),
+                types=tax["types"], inds=tax["industries"], styletax=tax["styles"], css=dlib.runtime_css(), runtime=dlib.runtime_js(),
                 fxbase=read(LIB / "runtime/fx-demo.html"), ptbase=read(LIB / "runtime/pt-demo.html"), ptbaseAuto=read(LIB / "runtime/pt-demo-auto.html"), guide=guide_html(cat),
                 livejs=read(LIB / "runtime/live.js"), livecss=read(LIB / "runtime/live.css"))
 
@@ -140,16 +144,15 @@ echo strtr((string) file_get_contents($shellFile), [
 """
 
 SHELL = """<!doctype html>
-<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Design Library</title><meta name="description" content="%(desc)s"><meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Mulish:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;600&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Mulish:wght@500;600;700&family=Noto+Serif+SC:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="assets/app.css?v={{CSS_V}}">
 </head><body>
-%(sprite)s<div id="app"></div><div class="toast" id="toast"></div>
-<noscript><div class="ns"><h1>%(logo)s</h1><p>This library needs JavaScript to preview templates. The raw files are available at <a href="api/catalog.json">api/catalog.json</a>.</p></div></noscript>
+%(sprite)s<div id="app"></div><div class="scrim"></div><div class="toast" id="toast" role="status" hidden></div>
+<noscript><div class="ns"><h1>%(logo)s</h1><p>这个资源库要开启 JavaScript 才能预览。原始资料在 <a href="api/catalog.json">api/catalog.json</a>。</p></div></noscript>
 <script>window.DL_DATA={{DATA}};</script>
 <script src="assets/library-state.js?v={{JS_V}}"></script>
 <script src="assets/app.js?v={{JS_V}}"></script>
@@ -162,6 +165,7 @@ DirectoryIndex index.php
 AddDefaultCharset UTF-8
 AddType application/json .json
 AddType image/svg+xml .svg
+AddType image/avif .avif
 
 <IfModule mod_deflate.c>
   AddOutputFilterByType DEFLATE text/html text/css text/plain application/javascript application/json image/svg+xml
@@ -170,7 +174,7 @@ AddType image/svg+xml .svg
 <IfModule mod_headers.c>
   Header always set X-Content-Type-Options "nosniff"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
-  <FilesMatch "\\.(css|js|svg)$">
+  <FilesMatch "\\.(css|js|svg|avif)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
   <FilesMatch "\\.(json|zip)$">
@@ -242,6 +246,10 @@ def build(quiet=False):
             dst = OUT / "previews" / "website" / f.relative_to(pvdir)
             dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy(f, dst)
+    for f in sorted((pvdir / "pages").rglob("*.avif")):       # 封面、手机、整页和区块图（都有 ?v= 版本号，可以长期缓存）
+        dst = OUT / "previews" / "website" / f.relative_to(pvdir)
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy(f, dst)
     w(OUT / "data/.htaccess", DENY); w(OUT / "includes/.htaccess", DENY)
     w(OUT / "includes/shell.html", SHELL)
     w(OUT / "index.php", INDEX_PHP)

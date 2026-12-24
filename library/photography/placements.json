@@ -70,14 +70,6 @@
     "heading": "Learn by doing",
     "description": "A closer look at practice, discovery and the everyday joy of learning."
   },
-  "calm-spa": {
-    "images": [
-      "spa-room",
-      "treatment"
-    ],
-    "heading": "A quieter kind of care",
-    "description": "Space to pause, breathe and make time for yourself."
-  },
   "casa-makeover": {
     "images": [
       "living-room",
@@ -92,13 +84,6 @@
     ],
     "heading": "Craft in the details",
     "description": "Materials, texture and the care behind every thoughtful choice."
-  },
-  "cleaning-service": {
-    "images": [
-      "living-room"
-    ],
-    "heading": "Built with care",
-    "description": "A closer look at the spaces, tools and work behind the finished result."
   },
   "court-line": {
     "images": [
@@ -414,13 +399,6 @@
     ],
     "heading": "A quieter kind of care",
     "description": "Space to pause, breathe and make time for yourself."
-  },
-  "tuition-centre": {
-    "images": [
-      "classroom"
-    ],
-    "heading": "Learn by doing",
-    "description": "A closer look at practice, discovery and the everyday joy of learning."
   },
   "wanderlust-travel": {
     "images": [

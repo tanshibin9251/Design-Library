@@ -20,7 +20,7 @@ def load_template(slug,full=True):
     d=LIB/'templates'/slug
     if not (d/'template.json').exists(): return None
     m=jload(d/'template.json')
-    x=dict(slug=m['slug'],name=m['name'],zh=m.get('zh',''),tag=m.get('tag',''),colors=m.get('colors',{}),fonts=m.get('fonts',{}),tok=m.get('tok',{}),
+    x=dict(slug=m['slug'],name=m['name'],zh=m.get('zh',''),tag=m.get('tag',''),line=m.get('line',''),colors=m.get('colors',{}),fonts=m.get('fonts',{}),tok=m.get('tok',{}),
            types=m.get('types',[]),ind=m.get('industries',[]),styles=m.get('styles',[]),license=m.get('license','库内自有'),format=m.get('format','fragments'),
            pagelist=m['pages'],nav='',foot='')
     if x['format']=='fragments':

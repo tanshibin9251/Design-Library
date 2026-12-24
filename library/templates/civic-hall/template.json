@@ -4,6 +4,7 @@
  "name": "Civic Hall",
  "zh": "市政厅",
  "tag": "Municipal service directory: accessibility toolbar with text size and high contrast, task-first hero search, bin-day lookup and council meeting list.",
+ "line": "办事项目排在最前面，字体可以放大",
  "colors": {
   "primary": "#3f2a73",
   "secondary": "#5b5675",

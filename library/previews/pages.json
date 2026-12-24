@@ -1,0 +1,1123 @@
+{
+ "accounting-firm": {
+  "v": "8e5a09dd",
+  "h": 1926,
+  "sec": {
+   "footer": 343,
+   "price": 480,
+   "faq": 350,
+   "contact": 356,
+   "team": 558
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "aizome-goods": {
+  "v": "9a40a08a",
+  "h": 5200,
+  "sec": {
+   "footer": 595,
+   "faq": 436,
+   "contact": 628
+  },
+  "pg": {
+   "faq": "faq",
+   "contact": "contact"
+  }
+ },
+ "atelier-wall": {
+  "v": "6e50d213",
+  "h": 4731,
+  "sec": {
+   "footer": 726,
+   "price": 396,
+   "faq": 344
+  },
+  "pg": {
+   "price": "tuition",
+   "faq": "faq"
+  }
+ },
+ "aurora-cowork": {
+  "v": "1f2cb06c",
+  "h": 3361,
+  "sec": {
+   "footer": 743,
+   "price": 1000,
+   "faq": 881,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "auto-workshop": {
+  "v": "e0ae7b8a",
+  "h": 2703,
+  "sec": {
+   "footer": 381,
+   "price": 600,
+   "faq": 342,
+   "contact": 768
+  },
+  "pg": {
+   "price": "packages",
+   "faq": "faq",
+   "contact": "contact"
+  }
+ },
+ "autoline-motors": {
+  "v": "31fede9d",
+  "h": 3109,
+  "sec": {
+   "footer": 748,
+   "price": 1000,
+   "faq": 890,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "blue-hour": {
+  "v": "b75dc424",
+  "h": 5200,
+  "sec": {
+   "footer": 730,
+   "contact": 1000
+  },
+  "pg": {
+   "contact": "contact"
+  }
+ },
+ "blueprint-build": {
+  "v": "95b15c3f",
+  "h": 3230,
+  "sec": {
+   "footer": 367,
+   "faq": 445,
+   "contact": 419
+  },
+  "pg": {
+   "faq": "faq",
+   "contact": "contact"
+  }
+ },
+ "bold-studio": {
+  "v": "43854adc",
+  "h": 4163,
+  "sec": {
+   "footer": 603,
+   "price": 1000,
+   "faq": 1000,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "boutique-rose": {
+  "v": "5adb3bd6",
+  "h": 3045,
+  "sec": {
+   "footer": 739,
+   "price": 1000,
+   "faq": 1000,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "bright-academy": {
+  "v": "304abcc0",
+  "h": 2814,
+  "sec": {
+   "footer": 743,
+   "price": 1000,
+   "faq": 865,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "cafe-bakery": {
+  "v": "3893a874",
+  "h": 3810,
+  "sec": {
+   "footer": 489,
+   "price": 1000,
+   "faq": 350,
+   "contact": 1000
+  },
+  "pg": {
+   "price": "menu",
+   "faq": "faq",
+   "contact": "visit"
+  }
+ },
+ "casa-makeover": {
+  "v": "50df3853",
+  "h": 4083,
+  "sec": {
+   "footer": 427,
+   "price": 566,
+   "faq": 419,
+   "contact": 436
+  },
+  "pg": {
+   "price": "packages",
+   "faq": "faq",
+   "contact": "contact"
+  }
+ },
+ "civic-hall": {
+  "v": "20b104ef",
+  "h": 2527,
+  "sec": {
+   "footer": 684,
+   "price": 1000,
+   "faq": 883,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "clay-beauty": {
+  "v": "1d754829",
+  "h": 3662,
+  "sec": {
+   "footer": 749,
+   "price": 1000,
+   "faq": 900,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "commit-camp": {
+  "v": "d3c9ad81",
+  "h": 1438,
+  "sec": {
+   "price": 479,
+   "faq": 329,
+   "team": 267
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "team": "mentors"
+  }
+ },
+ "construction-pro": {
+  "v": "a24e95f3",
+  "h": 2411,
+  "sec": {
+   "footer": 739,
+   "price": 1000,
+   "faq": 900,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "court-line": {
+  "v": "51c6a96b",
+  "h": 4697,
+  "sec": {
+   "footer": 524,
+   "contact": 1000
+  },
+  "pg": {
+   "contact": "contact"
+  }
+ },
+ "curve-modern": {
+  "v": "7a95d913",
+  "h": 5200,
+  "sec": {
+   "footer": 656,
+   "contact": 413
+  },
+  "pg": {
+   "contact": "contact"
+  }
+ },
+ "daily-table": {
+  "v": "a6cc7328",
+  "h": 2746,
+  "sec": {
+   "footer": 519,
+   "faq": 321
+  },
+  "pg": {
+   "faq": "faq"
+  }
+ },
+ "dental-care": {
+  "v": "d70a8aaf",
+  "h": 3838,
+  "sec": {
+   "footer": 739,
+   "price": 1000,
+   "faq": 962,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "diamond-shop": {
+  "v": "8b031c90",
+  "h": 5200,
+  "sec": {
+   "footer": 537,
+   "contact": 1000
+  },
+  "pg": {
+   "contact": "contact"
+  }
+ },
+ "enterprise-blue": {
+  "v": "1549b0bb",
+  "h": 2965,
+  "sec": {
+   "footer": 522,
+   "price": 1000,
+   "faq": 964,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "estate-prime": {
+  "v": "12e5cfc5",
+  "h": 2911,
+  "sec": {
+   "footer": 742,
+   "price": 1000,
+   "faq": 791,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "evergreen-weddings": {
+  "v": "150ce399",
+  "h": 4456,
+  "sec": {
+   "footer": 713,
+   "price": 1000,
+   "faq": 1000,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "expo-summit": {
+  "v": "1dcf1685",
+  "h": 3745,
+  "sec": {
+   "footer": 557,
+   "price": 545,
+   "faq": 352,
+   "contact": 408,
+   "team": 943
+  },
+  "pg": {
+   "price": "tickets",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "speakers"
+  }
+ },
+ "fermata-piano": {
+  "v": "8b45d1ff",
+  "h": 3341,
+  "sec": {
+   "footer": 487,
+   "price": 432,
+   "faq": 330
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq"
+  }
+ },
+ "fine-dining": {
+  "v": "ad33c992",
+  "h": 3183,
+  "sec": {
+   "footer": 605,
+   "price": 1000,
+   "faq": 990,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "fitness-energy": {
+  "v": "e389462b",
+  "h": 3642,
+  "sec": {
+   "footer": 757,
+   "price": 1000,
+   "faq": 882,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "fixit-home": {
+  "v": "dd83216d",
+  "h": 2772,
+  "sec": {
+   "footer": 739,
+   "price": 398,
+   "faq": 799,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "folio-portfolio": {
+  "v": "1cb54d7a",
+  "h": 2782,
+  "sec": {
+   "footer": 145,
+   "contact": 696
+  },
+  "pg": {
+   "contact": "contact"
+  }
+ },
+ "green-acre": {
+  "v": "3ec620d3",
+  "h": 2995,
+  "sec": {
+   "footer": 754,
+   "price": 1000,
+   "faq": 862,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "grownotic": {
+  "v": "fbe3b90a",
+  "h": 5200,
+  "sec": {
+   "footer": 947,
+   "contact": 1000
+  },
+  "pg": {
+   "contact": "contact"
+  }
+ },
+ "hanabi-matsuri": {
+  "v": "54f688a3",
+  "h": 4149,
+  "sec": {
+   "footer": 488,
+   "price": 456,
+   "faq": 395
+  },
+  "pg": {
+   "price": "tickets",
+   "faq": "faq"
+  }
+ },
+ "happy-paws": {
+  "v": "536345ce",
+  "h": 3324,
+  "sec": {
+   "footer": 739,
+   "price": 1000,
+   "faq": 834,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "heirloom-classic": {
+  "v": "9da75e55",
+  "h": 5200,
+  "sec": {
+   "footer": 813,
+   "contact": 554
+  },
+  "pg": {
+   "contact": "enquire"
+  }
+ },
+ "herbal-clinic": {
+  "v": "a7b77a0f",
+  "h": 3033,
+  "sec": {
+   "footer": 427,
+   "faq": 356,
+   "contact": 471,
+   "team": 640
+  },
+  "pg": {
+   "faq": "faq",
+   "contact": "book",
+   "team": "practitioners"
+  }
+ },
+ "homestay-stays": {
+  "v": "88db9dfb",
+  "h": 3278,
+  "sec": {
+   "footer": 382,
+   "faq": 360,
+   "contact": 404
+  },
+  "pg": {
+   "faq": "faq",
+   "contact": "contact"
+  }
+ },
+ "hope-foundation": {
+  "v": "f9d106bc",
+  "h": 2831,
+  "sec": {
+   "footer": 522,
+   "price": 1000,
+   "faq": 1000,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "ippon-dojo": {
+  "v": "98ba7877",
+  "h": 4149,
+  "sec": {
+   "footer": 571,
+   "price": 492,
+   "faq": 368,
+   "team": 440
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "team": "sensei"
+  }
+ },
+ "job-atlas": {
+  "v": "914d4f17",
+  "h": 4422,
+  "sec": {
+   "footer": 430
+  },
+  "pg": {}
+ },
+ "kissa-showa": {
+  "v": "c7808ae7",
+  "h": 2410,
+  "sec": {
+   "footer": 483,
+   "price": 719,
+   "faq": 348
+  },
+  "pg": {
+   "price": "menu",
+   "faq": "faq"
+  }
+ },
+ "knack-index": {
+  "v": "2df5a357",
+  "h": 3560,
+  "sec": {
+   "footer": 521,
+   "faq": 342
+  },
+  "pg": {
+   "faq": "faq"
+  }
+ },
+ "lens-light": {
+  "v": "19d18e61",
+  "h": 3292,
+  "sec": {
+   "footer": 737,
+   "price": 1000,
+   "faq": 1000,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "lexington-law": {
+  "v": "6266394c",
+  "h": 2371,
+  "sec": {
+   "footer": 659,
+   "price": 1000,
+   "faq": 884,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "loft-industrial": {
+  "v": "f23dbbe8",
+  "h": 3796,
+  "sec": {
+   "footer": 813,
+   "faq": 419,
+   "contact": 746
+  },
+  "pg": {
+   "faq": "faq",
+   "contact": "contact"
+  }
+ },
+ "magazine-classic": {
+  "v": "340cf396",
+  "h": 3355,
+  "sec": {
+   "footer": 605,
+   "price": 1000,
+   "faq": 886,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "mind-notes": {
+  "v": "5f343023",
+  "h": 3189,
+  "sec": {
+   "footer": 470
+  },
+  "pg": {}
+ },
+ "modern-saas": {
+  "v": "867364aa",
+  "h": 3406,
+  "sec": {
+   "footer": 520,
+   "price": 1000,
+   "faq": 950,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "neon-nexus": {
+  "v": "f6c9cb3d",
+  "h": 3056,
+  "sec": {
+   "footer": 652,
+   "price": 1000,
+   "faq": 956,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "nihongo-path": {
+  "v": "043617b5",
+  "h": 2860,
+  "sec": {
+   "footer": 460,
+   "price": 570,
+   "faq": 518,
+   "team": 449
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "team": "teachers"
+  }
+ },
+ "nordic-interiors": {
+  "v": "4c9ee696",
+  "h": 3938,
+  "sec": {
+   "footer": 750,
+   "price": 1000,
+   "faq": 995,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "oakline-furniture": {
+  "v": "70a3d3f3",
+  "h": 4898,
+  "sec": {
+   "footer": 501,
+   "faq": 524,
+   "contact": 955
+  },
+  "pg": {
+   "faq": "faq",
+   "contact": "contact"
+  }
+ },
+ "pass-lab": {
+  "v": "7ef3aaf2",
+  "h": 1704,
+  "sec": {
+   "footer": 408,
+   "price": 471,
+   "faq": 356
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq"
+  }
+ },
+ "peak-performance": {
+  "v": "a161642c",
+  "h": 3793,
+  "sec": {
+   "footer": 530,
+   "faq": 306
+  },
+  "pg": {
+   "faq": "faq"
+  }
+ },
+ "pet-boutique": {
+  "v": "41ddff36",
+  "h": 3015,
+  "sec": {
+   "footer": 425,
+   "price": 489,
+   "faq": 350,
+   "contact": 776
+  },
+  "pg": {
+   "price": "membership",
+   "faq": "faq",
+   "contact": "visit"
+  }
+ },
+ "petal-desk": {
+  "v": "1d8f994b",
+  "h": 1260,
+  "sec": {},
+  "pg": {}
+ },
+ "pixel-arena": {
+  "v": "dc2931d4",
+  "h": 2760,
+  "sec": {
+   "footer": 518,
+   "price": 1000,
+   "faq": 931,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "plainspeak-english": {
+  "v": "792b7994",
+  "h": 2555,
+  "sec": {
+   "footer": 625,
+   "price": 446,
+   "faq": 343,
+   "team": 467
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "team": "tutors"
+  }
+ },
+ "pulse-records": {
+  "v": "3abb326e",
+  "h": 3767,
+  "sec": {
+   "footer": 739,
+   "price": 1000,
+   "faq": 930,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "quiet-grace": {
+  "v": "682c4f4a",
+  "h": 3618,
+  "sec": {
+   "footer": 747,
+   "price": 1000,
+   "faq": 901,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "reflex-point": {
+  "v": "cc3ce87a",
+  "h": 4055,
+  "sec": {
+   "footer": 663,
+   "price": 458,
+   "faq": 382,
+   "contact": 399
+  },
+  "pg": {
+   "price": "tickets",
+   "faq": "faq",
+   "contact": "reserve"
+  }
+ },
+ "renovo-studio": {
+  "v": "bf99c1d5",
+  "h": 5200,
+  "sec": {
+   "footer": 794,
+   "price": 354,
+   "faq": 283,
+   "contact": 277
+  },
+  "pg": {
+   "price": "investment",
+   "faq": "faq",
+   "contact": "visit"
+  }
+ },
+ "restaurant-warm": {
+  "v": "1584f2a7",
+  "h": 2915,
+  "sec": {
+   "footer": 755,
+   "price": 1000,
+   "faq": 885,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "retro-diner": {
+  "v": "0b33ad9f",
+  "h": 2936,
+  "sec": {
+   "footer": 752,
+   "price": 1000,
+   "faq": 885,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "salon-studio": {
+  "v": "54501e4d",
+  "h": 4351,
+  "sec": {
+   "footer": 469,
+   "price": 543,
+   "faq": 366,
+   "contact": 792,
+   "team": 1000
+  },
+  "pg": {
+   "price": "packages",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "stylists"
+  }
+ },
+ "sprint-gear": {
+  "v": "a22b1771",
+  "h": 4094,
+  "sec": {
+   "footer": 632,
+   "faq": 328
+  },
+  "pg": {
+   "faq": "faq"
+  }
+ },
+ "sugar-and-crumb": {
+  "v": "163a2f97",
+  "h": 2808,
+  "sec": {
+   "footer": 522,
+   "faq": 315
+  },
+  "pg": {
+   "faq": "faq"
+  }
+ },
+ "swiftline": {
+  "v": "55f6bc99",
+  "h": 2124,
+  "sec": {
+   "footer": 658,
+   "price": 1000,
+   "faq": 861,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "thai-touch": {
+  "v": "18b26e41",
+  "h": 4442,
+  "sec": {
+   "footer": 521,
+   "price": 452,
+   "faq": 427,
+   "contact": 555,
+   "team": 677
+  },
+  "pg": {
+   "price": "packages",
+   "faq": "faq",
+   "contact": "book",
+   "team": "therapists"
+  }
+ },
+ "trailhead-outdoor": {
+  "v": "c8c5cabe",
+  "h": 5128,
+  "sec": {
+   "footer": 434,
+   "faq": 366
+  },
+  "pg": {
+   "faq": "faq"
+  }
+ },
+ "tsukimi-ryokan": {
+  "v": "5ed53b7d",
+  "h": 4776,
+  "sec": {
+   "footer": 559,
+   "price": 539,
+   "faq": 456,
+   "contact": 750
+  },
+  "pg": {
+   "price": "plans",
+   "faq": "faq",
+   "contact": "reserve"
+  }
+ },
+ "tuina-heritage": {
+  "v": "893b2f36",
+  "h": 4905,
+  "sec": {
+   "footer": 520,
+   "price": 519,
+   "faq": 435,
+   "contact": 800
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact"
+  }
+ },
+ "wanderlust-travel": {
+  "v": "24f18e5f",
+  "h": 3762,
+  "sec": {
+   "footer": 749,
+   "price": 1000,
+   "faq": 816,
+   "contact": 1000,
+   "team": 1000
+  },
+  "pg": {
+   "price": "pricing",
+   "faq": "faq",
+   "contact": "contact",
+   "team": "team"
+  }
+ },
+ "washoku-note": {
+  "v": "011beba0",
+  "h": 3294,
+  "sec": {
+   "footer": 524,
+   "faq": 368
+  },
+  "pg": {
+   "faq": "faq"
+  }
+ },
+ "wedding-photo": {
+  "v": "9df0db30",
+  "h": 3938,
+  "sec": {
+   "footer": 426,
+   "price": 594,
+   "faq": 390,
+   "contact": 538
+  },
+  "pg": {
+   "price": "packages",
+   "faq": "faq",
+   "contact": "enquire"
+  }
+ },
+ "wok-and-steam": {
+  "v": "945b048b",
+  "h": 2990,
+  "sec": {
+   "footer": 580,
+   "faq": 330
+  },
+  "pg": {
+   "faq": "faq"
+  }
+ }
+}

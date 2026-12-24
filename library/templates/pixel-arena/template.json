@@ -4,6 +4,7 @@
  "name": "Pixel Arena",
  "zh": "像素竞技场",
  "tag": "Chunky, loud esports and gaming-cafe theme: lilac, bubblegum and violet with big rounded type.",
+ "line": "紫色电竞风，标题又大又吵",
  "colors": {
   "primary": "#3b1a8f",
   "secondary": "#7a1fa2",
@@ -39,7 +40,7 @@
   "gaming"
  ],
  "styles": [
-  "y2k",
+  "playful",
   "neobrutal",
   "maximal"
  ],

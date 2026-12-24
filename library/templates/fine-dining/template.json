@@ -4,6 +4,7 @@
  "name": "Fine Dining",
  "zh": "高端餐饮",
  "tag": "Hushed, dark and restrained. Like a printed tasting menu.",
+ "line": "深色菜单式首屏，适合要订位的餐厅",
  "colors": {
   "primary": "#1C1917",
   "secondary": "#44403C",

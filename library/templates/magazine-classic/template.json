@@ -4,6 +4,7 @@
  "name": "Magazine Classic",
  "zh": "经典杂志",
  "tag": "Authoritative, read-first. Newspaper columns, rules and hierarchy.",
+ "line": "报纸式分栏，头条和次要新闻分得清楚",
  "colors": {
   "primary": "#18181B",
   "secondary": "#991B1B",

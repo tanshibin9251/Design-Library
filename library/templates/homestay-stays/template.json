@@ -4,6 +4,7 @@
  "name": "Rumah Singgah",
  "zh": "归栖民宿",
  "tag": "Warm homestay booking site with a floating search bar, stay cards with amenity chips, a photo-mosaic detail page and a real availability calendar.",
+ "line": "满版房间照片，直接选日期查空房",
  "colors": {
   "primary": "#4d7c0f",
   "secondary": "#8a6d3b",
@@ -39,7 +40,6 @@
  ],
  "styles": [
   "warm",
-  "photo",
   "organic"
  ],
  "license": "库内自有",

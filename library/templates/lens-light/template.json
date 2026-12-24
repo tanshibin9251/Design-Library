@@ -4,6 +4,7 @@
  "name": "Lens & Light",
  "zh": "镜头与光",
  "tag": "Proof-sheet photographer portfolio: numbered contact-sheet frames that colour on hover, click-to-pull large frame with EXIF panel, mono caption typography.",
+ "line": "像摄影底片一样排作品，点一格放大看",
  "colors": {
   "primary": "#151413",
   "secondary": "#8c877b",
@@ -36,8 +37,6 @@
   "photography"
  ],
  "styles": [
-  "photo",
-  "monochrome",
   "typographic"
  ],
  "license": "库内自有",

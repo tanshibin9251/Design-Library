@@ -4,6 +4,7 @@
  "name": "Heirloom Classic",
  "zh": "传世古典",
  "tag": "Symmetrical, gold-framed classic furniture house with Roman-numeral collections and quotation-led enquiry instead of a cart.",
+ "line": "金线框和罗马数字，适合订制家具",
  "colors": {
   "primary": "#4a1c24",
   "secondary": "#7a6a52",
@@ -39,7 +40,6 @@
  ],
  "styles": [
   "elegant",
-  "artdeco",
   "editorial"
  ],
  "license": "库内自有",

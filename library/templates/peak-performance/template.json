@@ -4,6 +4,7 @@
  "name": "Peak Performance",
  "zh": "巅峰科技",
  "tag": "Dark, instrument-style store for performance wearables and race shoes, with glass nav, conic activity rings and spec tabs.",
+ "line": "黑底仪表风，适合卖运动手表",
  "colors": {
   "primary": "#10141c",
   "secondary": "#8d9bb3",
@@ -37,9 +38,8 @@
   "tech"
  ],
  "styles": [
-  "darkluxury",
-  "futuristic",
-  "glass"
+  "dark",
+  "futuristic"
  ],
  "license": "库内自有",
  "pages": [

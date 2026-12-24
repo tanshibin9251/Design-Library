@@ -4,6 +4,7 @@
  "name": "FixIt Home Services",
  "zh": "到家维修",
  "tag": "Handyman service: phone bar header, a three-tap job estimator that returns a price range, and job-ticket price cards with punched edges.",
+ "line": "点三下就知道维修大概多少钱",
  "colors": {
   "primary": "#2d4a6b",
   "secondary": "#cfd8e3",

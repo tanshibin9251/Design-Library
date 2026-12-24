@@ -4,6 +4,7 @@
  "name": "Clay Beauty Studio",
  "zh": "黏土美学",
  "tag": "Skin-first beauty brand: arch-shaped shade finder that recolours a swatch by undertone and depth, arch product frames and an announcement bar.",
+ "line": "拉一下滑杆就找到自己的粉底色号",
  "colors": {
   "primary": "#5c3b3b",
   "secondary": "#f0cdbf",
@@ -38,7 +39,7 @@
   "fashion"
  ],
  "styles": [
-  "clay",
+  "playful",
   "pastel",
   "elegant"
  ],

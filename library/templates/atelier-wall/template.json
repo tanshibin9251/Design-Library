@@ -4,6 +4,7 @@
  "name": "Atelier Wall",
  "zh": "美术课程",
  "tag": "Online art school as a gallery: symmetric header, hung-works wall with museum labels and filters, numbered studios and a drag-to-compare before/after slider.",
+ "line": "像走进画廊，作品旁边挂说明牌",
  "colors": {
   "primary": "#121212",
   "secondary": "#7a7a75",
@@ -40,8 +41,7 @@
  ],
  "styles": [
   "minimal",
-  "editorial",
-  "monochrome"
+  "editorial"
  ],
  "license": "库内自有",
  "pages": [

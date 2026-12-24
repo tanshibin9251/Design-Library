@@ -4,6 +4,7 @@
  "name": "Blue Hour",
  "zh": "蓝调时刻",
  "tag": "An immersive photo-expedition site: type that holds a moving picture, a pinned scene stack, an image that follows your cursor, a route that draws itself and prints that ripple. Night-violet with first-light gold.",
+ "line": "文字里会流动画面，滚动很有电影感",
  "colors": {
   "primary": "#f3ecdf",
   "secondary": "#9a93d0",
@@ -39,10 +40,9 @@
   "photography"
  ],
  "styles": [
-  "photo",
-  "darkluxury",
+  "dark",
   "typographic",
-  "aurora"
+  "futuristic"
  ],
  "license": "库内自有",
  "pages": [

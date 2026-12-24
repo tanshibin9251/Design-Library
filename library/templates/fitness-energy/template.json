@@ -4,6 +4,7 @@
  "name": "Fitness Energy",
  "zh": "活力健身",
  "tag": "Strength gym: pulsing live-count header, class board with spots-left bars you can book, and a heart-rate zone calculator driven by an age slider.",
+ "line": "今天有什么课、剩几个位子，一眼看完",
  "colors": {
   "primary": "#1a0f2e",
   "secondary": "#08d9d6",

@@ -4,6 +4,7 @@
  "name": "Aurora Cowork",
  "zh": "极光共享办公",
  "tag": "Warm light coworking site: floating pill nav, a clickable floor plan with prices, membership 'keys' and a week-at-a-glance events strip.",
+ "line": "在平面图上点座位，价钱跟着出来",
  "colors": {
   "primary": "#232a3b",
   "secondary": "#b9c9a3",
@@ -39,7 +40,6 @@
  ],
  "styles": [
   "playful",
-  "bento",
   "warm"
  ],
  "license": "库内自有",

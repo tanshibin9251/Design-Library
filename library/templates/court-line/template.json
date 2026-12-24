@@ -4,6 +4,7 @@
  "name": "Court Line",
  "zh": "球场线",
  "tag": "Light sports-brand site drawn in badminton-court geometry: hairline zones, mono dimension labels, a court diagram hero, strictly black / grey / white.",
+ "line": "用羽毛球场的线条排版，只有黑白灰",
  "colors": {
   "primary": "#0b0b0c",
   "secondary": "#131416",

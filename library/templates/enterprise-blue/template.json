@@ -4,6 +4,7 @@
  "name": "Enterprise Blue",
  "zh": "企业蓝",
  "tag": "Reliable and orderly. Reads like a well-set annual report.",
+ "line": "蓝白稳重，用四个阶段说明怎么合作",
  "colors": {
   "primary": "#1E3A5F",
   "secondary": "#334155",
@@ -39,7 +40,7 @@
  ],
  "styles": [
   "corporate",
-  "swiss"
+  "typographic"
  ],
  "license": "库内自有",
  "pages": [

@@ -4,6 +4,7 @@
  "name": "Crumb & Co",
  "zh": "面包咖啡馆",
  "tag": "Craft café and bakery site with a chalkboard of today's bakes, swing-tag product cards and order-ahead pick-up slots.",
+ "line": "拱形照片旁边挂着今天出炉的面包",
  "colors": {
   "primary": "#5c6b1e",
   "secondary": "#8a5a2b",
@@ -37,7 +38,6 @@
   "restaurant"
  ],
  "styles": [
-  "handdrawn",
   "warm",
   "playful"
  ],

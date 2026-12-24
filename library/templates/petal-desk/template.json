@@ -4,6 +4,7 @@
  "name": "Petal Desk",
  "zh": "花瓣项目台",
  "tag": "Warm project & task desk for web freelancers: floating dock nav, colour-block accordion tasks, scalloped phase path, tickable steps and a hand-drawn how-to guide.",
+ "line": "酒红色的接案工作台，一周事情摊开看",
  "colors": {
   "primary": "#4a2c36",
   "secondary": "#5e7d68",
@@ -41,7 +42,6 @@
  "styles": [
   "warm",
   "organic",
-  "handdrawn",
   "editorial"
  ],
  "license": "库内自有",

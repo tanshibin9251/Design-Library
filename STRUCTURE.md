@@ -24,7 +24,7 @@ library/                  内容源
   palettes/               palettes.json
   kits/、theme-parts/     本地 Elementor 参考资源
   runtime/                共享预览样式、脚本与 Live 层
-  previews/               缩略图源
+  previews/               缩略图源；pages/ 是高清封面、手机画面、整页长图和区块图（AVIF），pages.json 是它的索引
   catalog.json、INDEX.md   生成目录，不直接维护
 build/
   dlib.py                 读取内容的共用入口
@@ -34,11 +34,12 @@ build/
   site_export.py          HTML / PHP / JSON / Elementor 参考包
   src/app.js、app.css     网站界面源码
   src/library-state.js    项目收藏验证、迁移、备份合并
-  src/guide.html          网站使用指南正文
+  src/guide.html          网站使用说明正文
+  ui_icons.py             Logo 和 favicon
   template_review.py      模板源码检查信号（非浏览器验收）
   deploy.py               真正联网上传的独立脚本
 mcp-server/               本地 stdio MCP，server.py 与 requirements.txt
-tools/                    导入、缩略图、手机检查、触屏补丁
+tools/                    导入、缩略图、高清图（gen_page_images.mjs 拍、encode_page_images.py 压）、手机检查、触屏补丁
 .github/workflows/         自动构建、检查并发布 deploy 分支
 public_html/              生成的 Hostinger 网站
 _work/                    inbox、临时文件、上传包与本地基线
@@ -50,10 +51,10 @@ UPLOAD_LOG.md             人工维护的变更/上传交接记录
 | 想改什么 | 源码位置 |
 |---|---|
 | 导航、搜索、收藏、筛选和预览 UI | `build/src/app.js`、`build/src/app.css` |
-| 网站 Guide | `build/src/guide.html`；构建时注入数量 |
+| 网站使用说明 | `build/src/guide.html`；构建时注入数量 |
 | 模板内容、品牌变量 | `library/templates/<slug>/` |
 | 效果的实现和使用说明 | `library/effects/<cat>/<slug>/` |
-| 分类名称与分组 | `library/taxonomy.json`，同时检查 paths / 前端映射 |
+| 分类名称与分组 | `library/taxonomy.json`（`zh` 就是网站上的按钮名称），同时检查 paths 和 app.js 的 WHO / FEEL / STY_OLD |
 | 目录字段与公开过滤 | `build/catalog.py`、`build/build.py` |
 | AI 读取和导出行为 | `mcp-server/server.py`、共用 dlib / site_export |
 | GitHub 自动部署 | `.github/workflows/deploy.yml`、`tools/check_public_build.py`、`tools/publish_deploy.py` |

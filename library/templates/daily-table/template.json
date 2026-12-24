@@ -4,6 +4,7 @@
  "name": "Daily Table",
  "zh": "家常餐桌",
  "tag": "Home-cooking recipe site built around a weekly meal planner: week board hero, filterable recipe rows, planner with auto-merged shopping list saved locally.",
+ "line": "一周菜单排好，购物清单自动合并",
  "colors": {
   "primary": "#3a2745",
   "secondary": "#7a5a8a",

@@ -4,6 +4,7 @@
  "name": "Bold Studio",
  "zh": "粗犷工作室",
  "tag": "High contrast, oversized type. Black or white with one coral accent.",
+ "line": "超大黑字占满首屏，一开口就很有态度",
  "colors": {
   "primary": "#18181B",
   "secondary": "#BE123C",
@@ -39,8 +40,7 @@
  ],
  "styles": [
   "bold",
-  "typographic",
-  "swiss"
+  "typographic"
  ],
  "license": "库内自有",
  "pages": [

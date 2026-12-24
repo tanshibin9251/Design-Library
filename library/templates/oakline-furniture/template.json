@@ -4,6 +4,7 @@
  "name": "Oakline Furniture",
  "zh": "橡木线家具",
  "tag": "Made-to-order solid-wood furniture store in oak, walnut and terracotta, with shop-the-room hotspots, wood swatches and lead-time labels.",
+ "line": "大张实景照配木头色，适合实木家具",
  "colors": {
   "primary": "#6b4a2f",
   "secondary": "#2f3b34",
@@ -37,9 +38,8 @@
   "interior"
  ],
  "styles": [
-  "scandi",
-  "photo",
-  "earthy"
+  "minimal",
+  "organic"
  ],
  "license": "库内自有",
  "pages": [

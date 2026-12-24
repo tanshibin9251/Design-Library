@@ -4,6 +4,7 @@
  "name": "Autoline Motors",
  "zh": "汽车行",
  "tag": "Dealership with tick-to-compare cars that build a side-by-side spec table (best value highlighted) and a monthly finance estimator.",
+ "line": "勾两台车就能并排比较规格",
  "colors": {
   "primary": "#101820",
   "secondary": "#8d99a6",
@@ -38,8 +39,7 @@
  ],
  "styles": [
   "corporate",
-  "futuristic",
-  "monochrome"
+  "futuristic"
  ],
  "license": "库内自有",
  "pages": [

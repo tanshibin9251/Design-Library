@@ -4,6 +4,7 @@
  "name": "Baoshan Herbal Clinic",
  "zh": "保善堂中医诊所",
  "tag": "Bilingual TCM clinic site with a herb-drawer cabinet hero, 四诊 consultation flow, one-character condition cards and physician profiles.",
+ "line": "一整面药材抽屉，中英双语",
  "colors": {
   "primary": "#2f6f5e",
   "secondary": "#8b6b4a",
@@ -38,7 +39,6 @@
   "health"
  ],
  "styles": [
-  "earthy",
   "organic",
   "minimal"
  ],

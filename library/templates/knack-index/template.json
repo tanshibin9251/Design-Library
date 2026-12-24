@@ -4,6 +4,7 @@
  "name": "Knack Index",
  "zh": "生活知识",
  "tag": "Everyday know-how site: giant live-search hero, colour-banded index cards that expand in place, tip of the day, A–Z index and tick-off checklists.",
+ "line": "一个大搜索框，生活问题直接查",
  "colors": {
   "primary": "#2b2d42",
   "secondary": "#8d99ae",
@@ -38,7 +39,6 @@
   "education"
  ],
  "styles": [
-  "bento",
   "playful",
   "minimal"
  ],

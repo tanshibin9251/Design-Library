@@ -4,6 +4,7 @@
  "name": "Pawsh Pet Boutique",
  "zh": "宠物精品店",
  "tag": "Upscale pet boutique and grooming spa with a three-column centred header, circular category entries and size-tiered grooming price cards.",
+ "line": "墨绿底配圆形照片，走精品路线",
  "colors": {
   "primary": "#1f3d36",
   "secondary": "#6b7b73",
@@ -39,7 +40,7 @@
  "styles": [
   "pastel",
   "minimal",
-  "earthy"
+  "organic"
  ],
  "license": "库内自有",
  "pages": [

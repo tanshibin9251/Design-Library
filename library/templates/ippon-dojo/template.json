@@ -4,6 +4,7 @@
  "name": "Ippon Dojo",
  "zh": "一本道場",
  "tag": "Japanese martial-arts dojo: brush-drawn enso hero, caution-yellow tape, belt-rank ladder and a filterable weekly timetable.",
+ "line": "毛笔大字配黄色，适合武术馆",
  "colors": {
   "primary": "#111111",
   "secondary": "#6b6b6b",
@@ -38,8 +39,7 @@
  ],
  "styles": [
   "japanese",
-  "bold",
-  "monochrome"
+  "bold"
  ],
  "license": "库内自有",
  "pages": [

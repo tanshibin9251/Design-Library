@@ -4,6 +4,7 @@
  "name": "Pulse Records",
  "zh": "脉冲唱片",
  "tag": "Record-label shop with a CSS turntable that spins with 33/45 RPM, a sideways scroll record crate with price stickers and catalogue-number rows.",
+ "line": "会转的黑胶唱机，加一箱可以翻的唱片",
  "colors": {
   "primary": "#1a35d6",
   "secondary": "#ff6f91",

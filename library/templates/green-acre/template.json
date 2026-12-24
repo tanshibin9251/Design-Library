@@ -4,6 +4,7 @@
  "name": "Green Acre Farm",
  "zh": "绿野农场",
  "tag": "Farm shop: crate-edge double rules, a veg-box builder that lists what is in season this month, and a 12-month harvest calendar with the current month marked.",
+ "line": "自己配一箱蔬菜，列出当季有什么",
  "colors": {
   "primary": "#3d2b1f",
   "secondary": "#ffb703",
@@ -37,7 +38,6 @@
   "agriculture"
  ],
  "styles": [
-  "earthy",
   "organic",
   "warm"
  ],

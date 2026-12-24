@@ -4,6 +4,7 @@
   "name": "Restaurant Warm",
   "zh": "温暖餐饮",
   "tag": "Family kitchen: dotted-stitch header with live open/closed pill, an interactive rice-set builder and a spice-dot menu.",
+  "line": "客人可以自己配一份饭，马上看到价钱",
   "colors": {
     "primary": "#a31f2e",
     "secondary": "#5c7a3a",
@@ -38,10 +39,10 @@
     "restaurant"
   ],
   "styles": [
-    "warm",
-    "playful",
-    "earthy"
-  ],
+  "warm",
+  "playful",
+  "organic"
+ ],
   "license": "库内自有",
   "pages": [
     {

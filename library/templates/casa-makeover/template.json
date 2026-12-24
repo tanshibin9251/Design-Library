@@ -4,6 +4,7 @@
  "name": "Casa Makeover",
  "zh": "居家焕新",
  "tag": "Friendly pastel home-makeover site with wave dividers, public package prices, a budget buddy calculator and before/after cards.",
+ "line": "粉色和紫色的居家改造，配套价格公开",
  "colors": {
   "primary": "#6c4ad9",
   "secondary": "#ff8fa3",
@@ -39,8 +40,7 @@
  ],
  "styles": [
   "pastel",
-  "playful",
-  "clay"
+  "playful"
  ],
  "license": "库内自有",
  "pages": [

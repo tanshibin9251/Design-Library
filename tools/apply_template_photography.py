@@ -21,7 +21,7 @@ def run(write=False):
     items.update({x['id']:x for x in cafe['images']})
     plans = json.loads((ROOT/'library/photography/placements.json').read_text(encoding='utf-8'))
     # These labels describe spaces, never the identity of a named individual or product.
-    hero_labels = {'calm-spa':'Hero image','casa-makeover':'Happy room (缺图)',
+    hero_labels = {'casa-makeover':'Happy room (缺图)',
         'homestay-stays':'Hero stay photo (缺图)','oakline-furniture':'Room scene · living room (缺图)',
         'reflex-point':'Quiet room, window light (缺图)','renovo-studio':'Hero project image (缺图)',
         'thai-touch':'Treatment room (缺图)','trailhead-outdoor':'Full-bleed mountain photo (缺图)',

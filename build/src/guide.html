@@ -1,23 +1,18 @@
-<h1>Find it. Try it. Make it yours.</h1>
-<p>设计资源库：先挑一个合适的设计，再预览、定制和导出。无需先安装 MCP。</p>
-<p class="guide-counts">{{COUNTS}}</p>
-<h2>1 · Browse and preview / 挑选与预览</h2>
-<ol><li>Choose <b>Website</b> for templates, effects and page transitions, or <b>Graphic</b> for designs and assets.</li><li>Search in the current category, or choose <b>All resources · 全库</b>. Filters apply when browsing one category.</li><li>Open a card and read <b>Overview</b>: page list, customization options and what still needs integration.</li><li>Preview Desktop, Tablet and Mobile. <b>Compare edits</b> compares the original with your version on desktop; it does not compare different templates.</li></ol>
-<p>Use <b>+ Compare</b> on template cards to compare up to three different candidates, then open <b>Compare templates</b>.</p>
-<p><b>Live</b> adds preview-only enhancements. Template-native interactions and exported behaviour should be checked in the downloaded files.</p>
-<h2>2 · Make a project shortlist / 按项目收藏</h2>
-<p>Tap a heart to add a resource to the active project. Open <b>My list</b> to create or switch projects, add a brief and copy an AI brief for Claude Code or Codex.</p>
-<p><b>Back up projects</b> saves your picks and notes as JSON. <b>Restore backup</b> adds projects without replacing existing ones. These lists live only in this browser; they are not an account or cloud sync. Preview color/font settings are not included in the project backup.</p>
-<h2>3 · Choose the right export / 选择导出格式</h2>
-<table><thead><tr><th>Your goal</th><th>Choose</th><th>What you get</th></tr></thead><tbody><tr><td>Static hosting / quick preview</td><td>HTML site</td><td>Pages and shared CSS. Open index.html.</td></tr><tr><td>Hostinger with PHP</td><td>PHP site</td><td>Pages with a shared header/footer. Requires PHP hosting.</td></tr><tr><td>WordPress / Elementor</td><td>Elementor reference</td><td>Style values, HTML and a prompt to rebuild with widgets. <b>Not an importable Kit.</b></td></tr><tr><td>AI handoff / portable source</td><td>JSON site</td><td>Tokens, navigation, footer and page source in one file.</td></tr></tbody></table>
-<p>Exports use the current customization settings. Imported full-page templates retain their own CSS and have different customization options. Effects provide snippets; graphics provide fixed-size HTML compositions; assets provide their source file.</p>
-<h2>4 · Know what is a demo / 分清演示与真实服务</h2>
-<p>Templates contain example text and business details. A form, checkout or booking page does not imply that email, payment, accounts or a booking backend is connected. Read the item’s notes, replace content and test the complete flow before launching a customer site.</p>
-<p>Images, external photos and Google Fonts can require an internet connection. Image counts and placeholder counts in Overview are source-inspection signals, not browser certification. External photographs retain their own licences and credits.</p>
-<h2>5 · Use Claude Code or Codex / 交给 AI</h2>
-<p>Start with <b>Copy AI brief</b> in My list. Fill in your goal, audience, real content and absolute project folder. Ask the agent to read the chosen design instructions before exporting.</p>
-<p>If <code>design-library</code> MCP is registered in your client: <code>library_overview → search_library → get_template / get_effect → export_site</code>. The local entry is <code>mcp-server/server.py</code>; dependencies are listed in <code>mcp-server/requirements.txt</code>. Claude Code and Codex manage MCP registration separately.</p>
-<p>Without MCP, an agent with access to the source project can read <code>library/catalog.json</code> and the resource’s documentation. Online public metadata is available at <code>/api/catalog.json</code>; template files are under <code>/api/website/templates/&lt;group&gt;/&lt;slug&gt;/</code>.</p>
-<h2>6 · Add resources / 收集新资源</h2>
-<p>The website is the browsing and reuse interface. Collection happens in the source project: put a resource in <code>_work/inbox/</code>, check its source and licence, classify and import it, then build. Follow <code>AGENTS.md</code>, <code>docs/CONTENT_WORKFLOWS.md</code> and <code>library/FORMAT.md</code>. Website deployment then follows the configured GitHub workflow.</p>
-<p>Unclear licences stay in the inbox. <code>local_only</code> resources stay local and must not enter the public site or downloadable source repository.</p>
+<h1>使用说明</h1>
+<p>这里放的是可以重复用的网站设计：挑一个，换成客户的样子，再拿去做网站。现在有 {{COUNTS}}。</p>
+<h2>挑设计</h2>
+<p>在首页把第一句话的客户和感觉换成你要的，下面会出现推荐。想自己逛，就去「找网站」，左边可以同时勾选颜色、行业、风格和类型。把鼠标停在图片上，会从头滚到尾给你看。</p>
+<p>如果网站已经有了，只差一个价格表或联系页，去「区块」比较快。左边选区块，点一张图，右边会放大给你看，也会列出同一套网站的其他区块。</p>
+<p>「效果」和「素材」也是一样的看法：左边选分类，点一个，右边就能试用和复制。素材可以先在左边选好颜色，再挑形状。</p>
+<h2>换成客户的样子</h2>
+<p>按右上角的「套上客户品牌」，填客户名称和颜色，每一套模板都会一起换。打开某一套之后，按右边的「换样式」，还能再改颜色、字体、宽度和间距，中间马上看到结果。想看得更清楚，按「全屏预览」。</p>
+<h2>给客户挑</h2>
+<p>看到合适的就按「收进项目」。在「项目」里可以并排比较、写备注，再按「复制给客户的链接」。客户打开链接只会看到你挑的那几套，不会看到你的备注。客户选好之后，要自己按 WhatsApp 或复制文字发回来给你，这里不会自动通知。</p>
+<p>项目只存在这个浏览器。换电脑或清除浏览记录之前，先到项目页的左边下载备份。</p>
+<h2>拿去做网站</h2>
+<table><thead><tr><th>你要做什么</th><th>选哪一个</th></tr></thead><tbody><tr><td>让 Claude Code 或 Codex 做</td><td>按「复制说明」，贴过去，再补上客户资料和项目文件夹。</td></tr><tr><td>放上 Hostinger</td><td>下载 PHP。每一页共用同一份页头和页脚。</td></tr><tr><td>放在一般的网页空间</td><td>下载 HTML，解压后打开 index.html。</td></tr><tr><td>用 WordPress 和 Elementor</td><td>下载 Elementor 参考包，照着里面的颜色、字体和页面重做。它不能直接导入 Elementor。</td></tr></tbody></table>
+<h2>上线之前要自己做的事</h2>
+<ul><li>店名、文字、价格和照片都是示范，要换成客户自己的。</li><li>表单、预约、付款和会员只是画面，要另外接服务。</li><li>照片和字体需要连网才会显示。外部照片各有授权，请看页面里写的来源。</li></ul>
+<h2>给 AI 和开发用的入口</h2>
+<p>有接 <code>design-library</code> MCP 的话，AI 可以直接找模板和导出，入口是 <code>mcp-server/server.py</code>。没有 MCP，也能读 <code>/api/catalog.json</code>。</p>
+<p>要加新的模板或素材，先把资料放进源项目的 <code>_work/inbox/</code>，查清楚授权，再照 <code>docs/CONTENT_WORKFLOWS.md</code> 入库。</p>

@@ -4,6 +4,7 @@
  "name": "Nexus AI",
  "zh": "未来科技",
  "tag": "Paper-white AI platform site: live request/response demo with streaming output, model price table, usage-cost estimator and changelog.",
+ "line": "白底技术风，首屏直接试用接口",
  "colors": {
   "primary": "#1a1a1a",
   "secondary": "#6b6a63",

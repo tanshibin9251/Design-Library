@@ -4,6 +4,7 @@
  "name": "Tsukimi Ryokan",
  "zh": "月見荘",
  "tag": "Japanese night inn: live moon-phase hero behind a shoji lattice, sliding fusuma room panels, kaiseki timeline.",
+ "line": "深夜的格子窗和当天的月相",
  "colors": {
   "primary": "#efe6d0",
   "secondary": "#a79d88",
@@ -39,7 +40,7 @@
  ],
  "styles": [
   "japanese",
-  "darkluxury",
+  "dark",
   "elegant"
  ],
  "license": "库内自有",

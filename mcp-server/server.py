@@ -36,7 +36,7 @@ def _abs(rel):
 
 
 def _brief(it):
-    out = {k: it[k] for k in ("id", "kind", "name", "name_zh", "tracks", "summary") if k in it}
+    out = {k: it[k] for k in ("id", "kind", "name", "name_zh", "tracks", "summary", "summary_zh") if k in it}
     for k in ("domain", "graphic_type", "size", "types", "industries", "styles", "page_count", "category", "group"):
         if k in it:
             out[k] = it[k]
@@ -115,7 +115,7 @@ def search_library(query: str = "", kind: str = "", track: str = "", industry: s
                    domain: str = "", graphic_type: str = "") -> str:
     """搜索库。query 用空格分隔多个关键词（匹配名称、摘要、标签，如 'spa 健身 hover'）；
     domain：website（网站线）/ graphic（平面设计线）；kind：template / effect / transition / graphic / kit / part；track：web / elementor / graphic；
-    模板还可按 industry（如 restaurant）、style（如 darkluxury）、site_type（如 ecommerce）筛选；
+    模板还可按 industry（如 restaurant）、style（如 dark）、site_type（如 ecommerce）筛选；
     平面设计可按 graphic_type（poster / thumbnail / banner / social / product）、industry、style 筛选，ID 见 library_overview。"""
     words = [w.lower() for w in query.split() if w.strip()]
     res = []

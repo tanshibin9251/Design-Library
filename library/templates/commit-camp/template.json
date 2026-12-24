@@ -4,6 +4,7 @@
  "name": "Commit Camp",
  "zh": "编程训练营",
  "tag": "Online coding bootcamp platform in an IDE shell: file-tree navigation, terminal hero, git-log roadmap and a live HTML/CSS playground.",
+ "line": "整个网站做成写程序的编辑器",
  "colors": {
   "primary": "#e6edf3",
   "secondary": "#8b949e",
@@ -39,8 +40,7 @@
  ],
  "styles": [
   "dark",
-  "futuristic",
-  "monochrome"
+  "futuristic"
  ],
  "license": "库内自有",
  "pages": [

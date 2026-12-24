@@ -4,6 +4,7 @@
  "name": "Nordic Interiors",
  "zh": "北欧室内",
  "tag": "Interior studio built around materials and light: staggered room panels with swatch dots, filterable material library and a time-of-day light study.",
+ "line": "用材质色板讲空间，安静耐看",
  "colors": {
   "primary": "#4a4f5c",
   "secondary": "#9aa597",
@@ -37,9 +38,8 @@
   "interior"
  ],
  "styles": [
-  "scandi",
   "minimal",
-  "earthy"
+  "organic"
  ],
  "license": "库内自有",
  "pages": [

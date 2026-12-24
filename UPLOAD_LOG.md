@@ -1,5 +1,37 @@
 # Design Library 上传记录（流水账）
 
+## 2026-12-24 · 六个新效果（和下面三条一起推送 main）
+
+- 新增效果：`ecom-flavour-stage` 整页跟着商品换色、`scroll-product-pour` 商品一路跟着滚动变化、`carousel-card-expand` 小卡片放大成背景、`carousel-arc-strip` 弧形图片带、`img-accordion-strips` 选到会变宽的图片条、`card-menu-book` 翻开的菜单。来源和做法见 `docs/COLLECTION_PLAN_2026-12-24.md`。效果 127 → 133。
+- 图片：瓶子和玻璃杯是自己算图的示范图；其余照片直接连 Unsplash，出处写在各自的 EFFECT.md。六张缩略图由示范页实际画面截取，不是 `gen_previews.py` 的默认画面；用 `--force` 重跑会被换掉（倒咖啡那张会变回空杯）。
+- 验证：键盘、连续快点、减少动态、关闭 JS、390 / 768 / 1440px 版面和触控尺寸；全站操作测试与六种宽度重跑通过；收藏状态、模板升级、发布工具测试通过；公开输出 1,486 个文件、231 个有效 ZIP，无 local_only 条目。未测：Safari、Firefox、真手机。
+- 发布：使用者已同意 commit 并推送 main → Actions → deploy。实际上线结果以 GitHub 和 Hostinger 为准。未运行 FTP、deploy.py 或 --mark-uploaded。
+
+## 2026-12-24 · 全宽版面、深色页头和页脚（本地完成，未推送）
+
+- 界面：`build/src/app.css` 重写，`app.js` 改首页、页头、页脚和筛选。全站用满窗口宽度，取代下一条的 1440px；页头、导航、页脚改深色；首页放大一套推荐并列出颜色和字体；新增按颜色找（网址参数 `col=`）；页头可以直接换项目；页脚改成目录。效果页默认打开「图片」分类。
+- 文档：新增 `docs/COLLECTION_PLAN_2026-12-24.md`（收集计划，还没有执行）。
+- 验证：旧链接与旧收藏、换样式与六种下载、品牌与客户链接、149 个效果和换页动画逐个打开、手机弹出面板、1920 / 1440 / 1280 / 1024 / 768 / 390px 满宽与横向溢出；收藏状态、模板升级、发布工具测试通过；公开输出 1,468 个文件、231 个有效 ZIP，无 local_only 条目。未测：Safari、Firefox、真手机。
+- 构建输出文件数和下一条相同，模板内容没有改。推送 main 会触发 Actions → deploy。未运行 FTP、deploy.py 或 --mark-uploaded。
+
+## 2026-12-24 · 仪表板版面、高清缩略图（本地完成，未推送）
+
+- 界面：`build/src/app.js`、`app.css`、`guide.html` 与 `build.py` 外壳改成仪表板版面。全站同宽 1440px（页头、内容、页脚对齐）；左边深色导航加分类栏；首页是工作台；区块、效果、素材点一张图，右边放大看并直接复制（手机从底部弹出）；项目页左边切换项目、右边并排候选。深色模式已移除，旧的深色设定不再读取。
+- 缩略图：`tools/gen_page_images.mjs` 重写，新增 `tools/encode_page_images.py`，77 套模板 523 张 AVIF（1200px 宽），最大 206KB，超过 300KB 会报错。旧的 368 张 WebP（从未提交过）由工具换掉。不支持 AVIF 的浏览器用原来的 JPG。
+- 换页动画卡片改成停在半途的画面，鼠标指到会播一次。
+- 修正模板：fine-dining 手机菜单按钮黑底黑字；bold-studio 首页和 404 页头白底白字（都在 `library/runtime/site.css`）。
+- 验证：旧链接与旧收藏、换样式与六种下载、品牌与客户链接、149 个效果和换页动画逐个打开、手机弹出面板、1920 / 1440 / 1280 / 1024 / 768 / 390px 对齐与横向溢出；收藏状态、模板升级、发布工具测试通过；公开输出 1,468 个文件、231 个有效 ZIP，无 local_only 条目。未测：Safari、Firefox、真手机。
+- 构建输出相对上一条记录：新增 523、修改 315、删除 368（旧 WebP）。推送 main 会触发 Actions → deploy。未运行 FTP、deploy.py 或 --mark-uploaded。
+
+## 2026-12-24 · 网站界面重做、重复内容清理（本地完成，未推送）
+
+- 界面：`build/src/` 的 app.js、app.css、library-state.js、guide.html 与 build.py 的外壳重做成中文、浅色默认；新增首页推荐、按区块找、客户品牌、项目并排比较、客户链接。导出、换色、换页动画、备份恢复保留；拿掉排序选单和左右对照（改成按一下看原本的样子）。旧网址和旧收藏可用。
+- 删除（使用者确认过路径）：模板 tuition-centre、gilded-ledger、app-landing、cleaning-service、calm-spa；效果 testi-quote-slider、scroll-parallax-layers、divider-wave、divider-slant、divider-curve、divider-torn-paper（四种分隔线并入 decor-divider-sampler，波浪动画保留）；色板 Wellness、Trattoria、Paper。风格标签 30 → 17。
+- 修正：expo-summit、folio-portfolio、pet-boutique、wedding-photo 首页大标题缩成 16px；restaurant-warm 在电脑上多出手机菜单按钮；`build/catalog.py` 的中文乱码。
+- 新增：每套模板的中文简介（`line`）、`library/previews/pages/` 368 张整页和区块图、`tools/gen_page_images.mjs`。
+- 验证：六组浏览器操作测试（旧链接与旧收藏、换样式与六种下载、品牌与客户链接、390px、768px、149 个效果和换页动画逐个打开）；下载的 PHP 站 25 页可执行；公开输出 1,313 个文件、231 个有效 ZIP，无 local_only；改过的 5 套模板逐页在 390 / 768px 检查。
+- 构建输出相对改动前：新增 369、修改 367、删除 48。推送 main 会触发 Actions → deploy。未运行 FTP、deploy.py 或 --mark-uploaded。
+
 ## 2026-11-11 · 新增效果分类「网页点缀」（本地完成，未推送）
 
 - 内容源：`taxonomy.json` 新增效果分类 `decor`（Page Decoration / 网页点缀，Layout & Sections 组），11 个库内自有条目：波浪背景、流体背景、渐层背景（线性 / 放射 / 网格）、颜色背景节奏、区块分隔形状对照、特制点插画、插画动画（滑到才播）、特制图标、线描花纹、轮播图背景（缺图占位）、漂浮形状动画背景；`effects/order.json` 追加；`planned` 列了下一批（照片遮罩、纹理、玻璃拟态、光晕、角落装饰、贴纸、手绘标注、视差、视频背景、吉祥物）。

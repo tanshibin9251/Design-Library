@@ -19,11 +19,40 @@
 
 ## 浏览器状态
 
-`build/src/app.js` 把列表筛选写入 hash 查询参数，支持刷新和返回。搜索可选择当前类别或全库；全库结果按资源类型分组。
+`build/src/app.js` 把列表筛选写进网址（`#/?s=template&g=food,shop&sty=warm&q=咖啡&o=pages`），刷新、返回和分享都会保留。`s` 是 template / effect / transition / asset / graphic；`#/parts/<区块>` 是按区块找；`#/saved` 是项目；`#/client?…` 是给客户看的页面。旧网址继续可用：`#/compare` 会打开项目页，已合并的风格 id 由 `STY_OLD` 对应，合并掉的分隔线由 `MOVED` 转过去。以后再合并风格或条目，要在这两处补上对应。
 
-My list 使用浏览器 localStorage，支持最多 30 个项目、项目备注和 JSON 备份恢复。library-state.js 负责验证、迁移旧收藏及非覆盖合并；重复恢复相同备份不会重复添加项目。备份只有收藏与备注，不含预览定制，不跨设备自动同步，也不等于素材入库。
+首页推荐由 `WHO`（行业组）和 `FEEL`（感觉）对应 taxonomy 的行业和风格 id。新增行业或风格时，要检查是否该放进这两个表。
 
-Reverse featured 反转推荐顺序，不声称按真实入库时间排序。Compare templates 支持最多三套候选；Compare edits 仅在桌面宽度与 Desktop 模式启用。Live 是预览增强层，不能单凭预览就断言导出包含同样行为。
+项目存在 localStorage 的 `dl_projects_v1`，最多 30 个。`library-state.js` 负责验证、迁移旧收藏和合并备份。2026-12-24 起每个项目可以有 `itemNotes`（每一项的备注）和 `brand`（客户名称、两种颜色、缩小过的 PNG Logo），旧备份没有这两项也能恢复。
+
+套上客户品牌后，卡片会从图片换成真的页面（滑到附近才载入，离开就移除），名称和 Logo 由 `PVJS` 换到页头。`PVJS` 和滚动动画只存在于预览，下载的文件不会有；下载的文件会带上当时选的颜色和字体，店名仍是示范内容。
+
+界面只有浅色（2026-12-24 起拿掉深色切换，旧的 `dl_theme` 不再读取）。
+
+## 版面
+
+全站用满窗口宽度，没有最大栏宽。`app.css` 开头的变量管尺寸：`--hd` 页头高、`--rail` 导航宽、`--side` 左栏宽、`--mp` 内容左右留白。页头、导航和页脚是深色（`--bar`、`--bar2`、`--bar3`），内容是浅色。页脚上缘的色带由 `byHue` 画出，每一格是一套模板的颜色。`shell(目前的导航, 内容, 左边的面板)` 负责整个外框：页头和搜索、深色导航栏（`.rail`）、左边面板（`.ctx`）、右边内容。导航图标画在 `ICON`，跟 logo 同一个画法：一个实心形状站在橙色横条上，新增时照这个画。
+
+- 首页 `homeView`：上面深色区由 `recsHTML` 放大一套推荐，列出颜色、字体和适合的客户，右边可以换另外几套（`S.rec`）。下面是按颜色找、区块、目前的项目、效果、按行业找和最近看过（`dl_recent`，最多 8 套）。
+- 找网站 `findView`：左边的筛选由 `facetsHTML` 算出来，数量会跟着其他筛选变。`g`（行业）可以多选，`col` 是颜色（分类在 `HUES`，由 `hueOf` 算出），`o` 是排序。
+- 打开模板 `viewerView`：页面清单、预览、资料三栏。`big()` 是全屏预览，不会重新载入预览。
+- 区块、效果、素材共用 `listPage`：左边 `ctxInner` 是分类，中间 `listResults` 是卡片，右边 `peekHTML` 放大看。宽度 1080px 以下，右边改成从底部滑上来的面板，左边改成抽屉。
+- 项目 `projectView`：候选并排比较、备注、客户品牌和要求。
+
+有列表的页面改了筛选之后都走 `relist()`，它会一起更新左边、中间、右边、数量和网址。
+
+## 卡片用的图片
+
+`library/previews/pages/<大组>/` 放每套模板的高清图，全部是 AVIF，宽 1200px，每张不超过 300KB：
+
+- `<slug>.avif`：电脑封面（1200×750）。列表只载入这一张和手机画面。
+- `<slug>-m.avif`：手机画面。
+- `<slug>-full.avif`：整页长图，鼠标停在卡片上才载入。
+- `<slug>--<区块>.avif`：价格、常见问题、联系、团队和页脚。
+
+`node tools/gen_page_images.mjs` 用本机 Chrome 拍图，再交给 `tools/encode_page_images.py` 压缩（需要 Pillow 11.3 以上），索引写在 `library/previews/pages.json`。封面拍到空白会自动重拍，压不到 300KB 会报错并保留旧图。改了模板首页、价格、常见问题、联系、团队或页脚的样子之后，要用 `--only <slug>` 重拍；工具不会自己发现内容改过。浏览器读不了 AVIF 时，卡片会换成下面的 640×400 JPG。卡片的中文简介来自 `template.json` 的 `line`，没填就显示英文 `tag`。
+
+640×400 缩略图仍由 `tools/gen_previews.py` 产生，给效果卡片、目录和旧网址使用。
 
 ## 本地构建与预览
 
@@ -66,7 +95,7 @@ MCP `_items()` 直接调用目录生成逻辑读取源文件，不依赖已生�
 
 ## 网站检查信号
 
-build/template_review.py 读取模板源码中的 img、占位符、form 等信号，写入 manifest 的 review 字段，供 Overview 与候选比较显示。它不解析全部 CSS 图片，也不是视觉或业务流程验收。Guide 的正文源在 build/src/guide.html。状态工具检查运行 `node tools/test_library_state.cjs`。
+build/template_review.py 读取模板源码中的 img、占位符、form 等信号，写入 manifest 的 review 字段，供「看说明」显示。它不解析全部 CSS 图片，也不是视觉或业务流程验收。Guide 的正文源在 build/src/guide.html。状态工具检查运行 `node tools/test_library_state.cjs`。
 
 ## 模板交互基础层
 

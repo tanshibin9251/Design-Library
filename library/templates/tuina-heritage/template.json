@@ -4,6 +4,7 @@
  "name": "Tuina Heritage",
  "zh": "推拿传承",
  "tag": "Art deco Chinese medical massage clinic: vermilion hero with radiating gold lines, hanzi cards, master profile and a body-constitution check.",
+ "line": "朱红底加金色放射线，老字号的气派",
  "colors": {
   "primary": "#a52a1d",
   "secondary": "#6d5a3a",
@@ -38,9 +39,8 @@
   "health"
  ],
  "styles": [
-  "artdeco",
-  "earthy",
-  "elegant"
+  "elegant",
+  "organic"
  ],
  "license": "库内自有",
  "pages": [

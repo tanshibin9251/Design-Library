@@ -4,6 +4,7 @@
  "name": "Nexus Summit",
  "zh": "亚洲产品设计峰会",
  "tag": "High-energy conference site with a gradient hero, live-style countdown, Day 1/Day 2 agenda tabs, speaker grid and ticket tiers.",
+ "line": "倒数计时加讲者名单，适合办大会",
  "colors": {
   "primary": "#6d28d9",
   "secondary": "#4b5563",

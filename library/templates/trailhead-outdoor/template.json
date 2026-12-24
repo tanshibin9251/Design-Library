@@ -4,6 +4,7 @@
  "name": "Trailhead Outdoor",
  "zh": "山径户外",
  "tag": "Outdoor gear store organised by activity, with a trail-conditions strip, spec badges, a gear planner and rentals.",
+ "line": "满版山景照，附步道当天的状况",
  "colors": {
   "primary": "#2f4a3a",
   "secondary": "#8a6f4e",
@@ -37,8 +38,6 @@
   "travel"
  ],
  "styles": [
-  "earthy",
-  "photo",
   "organic"
  ],
  "license": "库内自有",

@@ -4,6 +4,7 @@
  "name": "Blueprint Build",
  "zh": "蓝图营造",
  "tag": "Drafting-sheet contractor site: grid-paper background, SVG floor plan, Gantt schedule of works, project register and a quick estimator.",
+ "line": "整站像一张蓝图，平面图画在首屏",
  "colors": {
   "primary": "#14407f",
   "secondary": "#8fb4ea",

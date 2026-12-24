@@ -23,7 +23,8 @@ py -X utf8 tools/ingest_template.py "<source>" --slug my-template --name "My Tem
 实际 flags 先查看脚本 / `--help`。`--replace` 会覆盖旧内容，先看目标并保留备份，不默认使用。
 
 - `.site.json` 对应可定制 fragments；目录 / ZIP 对应 documents，保留原始页面样式。
-- 模板文件为 `template.json`、`nav.html`、`footer.html`、`pages/*.html`、`TEMPLATE.md`；具体使用取决于 format。
+- 模板文件为 `template.json`、`nav.html`、`footer.html`、`pages/*.html`、`TEMPLATE.md`；具体使用取决于 format。`template.json` 要写 `line`：一句中文，说清这套最特别的地方和适合谁，卡片会直接显示。
+- 新模板或改过版面的模板：build → `node tools/gen_page_images.mjs --only <slug>` 与 `py -X utf8 tools/gen_previews.py --only <slug>` → 再 build。
 - 内部页面链接使用 `{{p:slug}}`，首页 `{{p:home}}`。核对所有声明页面都有文件，菜单没有死链。
 - 更新 `templates/order.json` 展示顺序，分类取自 taxonomy；页面 group 可使用项目适合的名称。
 - TEMPLATE.md 写：适用场景、页面清单、定制能力、外部依赖、来源许可与限制。设计配方写在 `library/styles/<slug>/DESIGN.md`，与当前工具读取位置一致。
@@ -71,7 +72,7 @@ get_asset(slug="<slug>")
 
 这些是工具调用示意，不是 shell 命令。先读当前工具定义再传参数。品牌色、字体、宽度、间距通过 export 参数输入；documents 模板不保证支持参数定制。
 
-没有 MCP 时读本地 catalog 和条目文件。用网站 My list 复制的提示词时，补齐项目目标、内容和真实绝对路径；浏览器收藏不是备份，不要只靠它保存入库记录。
+没有 MCP 时读本地 catalog 和条目文件。用网站「项目」里复制的说明时，补齐项目目标、内容和真实绝对路径；浏览器收藏不是备份，不要只靠它保存入库记录。
 
 Elementor 先确认 widget / Free / Pro 能力，按目标项目的工具原生重建；受限 kit / part 只从本地读取，不向公共位置输出原文件。
 
