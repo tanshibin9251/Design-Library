@@ -12024,8 +12024,8 @@
     "elementor"
    ],
    "local_only": false,
-   "summary": "Japanese home-cooking notebook: grid-paper background, taped recipe notes, side index tabs, a miso-soup builder and a month-by-month seasonal ingredient picker.",
-   "summary_zh": "方格笔记本贴着食谱便条",
+   "summary": "Japanese home cooking by ratio: every dish is a flag of flat colour bands as deep as its parts of dashi, mirin and soy, with numerals as tall as their band, a seasoning calculator and a dinner planner.",
+   "summary_zh": "按比例做日本家常菜：八份出汁、一份味醂、一份酱油",
    "tags": [
     "blog",
     "culinary",
@@ -12040,57 +12040,72 @@
    "styles": [
     "japanese"
    ],
-   "page_count": 10,
+   "page_count": 13,
    "pages": [
     {
      "slug": "home",
      "label": "Home",
-     "group": "Notes"
+     "group": "Season"
     },
     {
-     "slug": "recipes",
-     "label": "Recipes",
-     "group": "Notes"
-    },
-    {
-     "slug": "recipe",
-     "label": "Recipe: Teriyaki chicken",
-     "group": "Notes"
+     "slug": "ratios",
+     "label": "Nine ratios",
+     "group": "Season"
     },
     {
      "slug": "soup",
-     "label": "Miso soup builder",
-     "group": "Notes"
+     "label": "Miso soup",
+     "group": "Season"
     },
     {
      "slug": "basics",
-     "label": "Basics: dashi & rice",
-     "group": "Notes"
+     "label": "Dashi and rice",
+     "group": "Season"
+    },
+    {
+     "slug": "recipes",
+     "label": "Thirteen dishes",
+     "group": "Cook"
+    },
+    {
+     "slug": "recipe",
+     "label": "One dish",
+     "group": "Cook"
+    },
+    {
+     "slug": "dinner",
+     "label": "Dinner for tonight",
+     "group": "Cook"
     },
     {
      "slug": "seasonal",
-     "label": "Seasonal ingredients",
-     "group": "Notes"
+     "label": "Seasons",
+     "group": "Cook"
     },
     {
      "slug": "about",
      "label": "About the notebook",
-     "group": "Kitchen"
+     "group": "Us"
     },
     {
      "slug": "faq",
-     "label": "FAQ",
-     "group": "Kitchen"
+     "label": "Questions",
+     "group": "Us"
+    },
+    {
+     "slug": "contact",
+     "label": "Write to us",
+     "group": "Us"
     },
     {
      "slug": "privacy",
-     "label": "Privacy policy",
-     "group": "Utility"
+     "label": "Privacy",
+     "group": "More"
     },
     {
      "slug": "404",
-     "label": "404 error",
-     "group": "Utility"
+     "label": "Page not found",
+     "group": "More"
     }
    ],
    "needs": [
@@ -12100,29 +12115,30 @@
    "format": "fragments",
    "tokens": {
     "colors": {
-     "primary": "#3f5a3a",
-     "secondary": "#a3b18a",
-     "text": "#2e2a25",
-     "accent": "#e0763a",
-     "surface": "#fbf8ef",
-     "border": "#d9d3c0"
+     "primary": "#2b130b",
+     "secondary": "#f2c95f",
+     "text": "#2b130b",
+     "accent": "#1d5539",
+     "surface": "#ffffff",
+     "border": "#d8cdbb"
     },
     "fonts": {
-     "head": "Klee One",
-     "body": "Zen Maru Gothic"
+     "head": "Shippori Antique B1",
+     "body": "Klee One"
     },
     "tok": {
-     "hlh": "1.25",
-     "hw": "600",
+     "radius": "0px",
+     "hlh": "1.12",
+     "hw": "400",
      "hcase": "none",
-     "hls": ".03em",
-     "h1": "76px",
-     "h2": "40px",
-     "h3": "24px",
-     "pad": "72px",
-     "ew": "500",
+     "hls": "-.01em",
+     "h1": "84px",
+     "h2": "64px",
+     "h3": "32px",
+     "pad": "124px",
+     "ew": "600",
      "stat": "var(--c-accent)",
-     "radius": "4px"
+     "fsb": "19px"
     }
    },
    "files": {
@@ -12152,8 +12168,8 @@
     "elementor"
    ],
    "local_only": false,
-   "summary": "Baking and dessert recipe site: sprinkle-dot background, pastel cupcake-label nav, CSS layer-cake hero, gram-first recipes and a pan-size converter.",
-   "summary_zh": "蛋糕插画和糖粒底纹，适合甜点",
+   "summary": "Home baking by weight: the bowl stays on a big kitchen dial that turns to each running total, with twelve bakes, a tin changer, cups to grams and cakes cut open to show what went wrong.",
+   "summary_zh": "碗不离秤，转盘秤告诉你下一样加到多少克",
    "tags": [
     "blog",
     "culinary",
@@ -12168,7 +12184,7 @@
    "styles": [
     "playful"
    ],
-   "page_count": 10,
+   "page_count": 12,
    "pages": [
     {
      "slug": "home",
@@ -12177,48 +12193,58 @@
     },
     {
      "slug": "recipes",
-     "label": "All bakes",
+     "label": "Twelve bakes",
      "group": "Bake"
     },
     {
      "slug": "recipe",
-     "label": "Recipe: Vanilla sponge",
+     "label": "One bake",
      "group": "Bake"
     },
     {
+     "slug": "weigh",
+     "label": "Using the scale",
+     "group": "Tools"
+    },
+    {
      "slug": "pans",
-     "label": "Pan converter",
+     "label": "Change the tin",
      "group": "Tools"
     },
     {
      "slug": "conversions",
-     "label": "Cups, grams & oven temps",
+     "label": "Cups to grams",
      "group": "Tools"
     },
     {
      "slug": "troubleshoot",
-     "label": "Why did it sink?",
+     "label": "What went wrong",
      "group": "Tools"
     },
     {
      "slug": "about",
-     "label": "About",
-     "group": "Kitchen"
+     "label": "About us",
+     "group": "Us"
     },
     {
      "slug": "faq",
-     "label": "FAQ",
-     "group": "Kitchen"
+     "label": "Questions",
+     "group": "Us"
+    },
+    {
+     "slug": "contact",
+     "label": "Write to us",
+     "group": "Us"
     },
     {
      "slug": "privacy",
-     "label": "Privacy policy",
-     "group": "Utility"
+     "label": "Privacy",
+     "group": "More"
     },
     {
      "slug": "404",
-     "label": "404 error",
-     "group": "Utility"
+     "label": "Page not found",
+     "group": "More"
     }
    ],
    "needs": [
@@ -12228,29 +12254,30 @@
    "format": "fragments",
    "tokens": {
     "colors": {
-     "primary": "#8a3b55",
-     "secondary": "#f7c6c7",
-     "text": "#4a2c35",
-     "accent": "#f2b84b",
-     "surface": "#fff8f2",
-     "border": "#f1d6cf"
+     "primary": "#3a1420",
+     "secondary": "#f9b9cb",
+     "text": "#3a1420",
+     "accent": "#c4002b",
+     "surface": "#ffffff",
+     "border": "#ecd3da"
     },
     "fonts": {
-     "head": "Grandstander",
-     "body": "Mulish"
+     "head": "Chango",
+     "body": "Onest"
     },
     "tok": {
-     "hlh": "1.1",
-     "hw": "800",
+     "radius": "14px",
+     "hlh": "1.06",
+     "hw": "400",
      "hcase": "none",
-     "hls": ".005em",
-     "h1": "88px",
-     "h2": "44px",
-     "h3": "24px",
-     "pad": "76px",
-     "ew": "800",
-     "stat": "var(--c-primary)",
-     "radius": "28px"
+     "hls": "-.01em",
+     "h1": "100px",
+     "h2": "72px",
+     "h3": "30px",
+     "pad": "120px",
+     "ew": "700",
+     "stat": "var(--c-accent)",
+     "fsb": "19px"
     }
    },
    "files": {

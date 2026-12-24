@@ -37,6 +37,8 @@
  "pass-lab": ["reveal", "count", "lift", "progress", "headline"],
  "daily-table": [],
  "wok-and-steam": [],
+ "washoku-note": [],
+ "sugar-and-crumb": [],
  "knack-index": ["reveal", "count", "lift", "progress", "headline", "tilt"],
  "mind-notes": ["reveal", "count", "lift", "progress", "parallax", "headline"],
  "petal-desk": ["reveal", "count", "lift", "progress", "parallax", "headline"]

@@ -1,87 +1,41 @@
-<style>
-/* Washoku Note — Japanese home-cooking notebook, tokens only */
-body{background-color:var(--c-surface);background-image:linear-gradient(color-mix(in srgb,var(--c-secondary) 28%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--c-secondary) 28%,transparent) 1px,transparent 1px);background-size:28px 28px}
-.wn-head{padding:clamp(16px,2.4vw,28px) clamp(16px,4vw,56px) 0;display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
-.wn-logo{text-decoration:none;color:var(--c-primary);display:block}
-.wn-logo b{display:block;font:600 clamp(26px,3vw,36px)/1.1 var(--f-head);letter-spacing:.04em}
-.wn-logo small{font:500 12px var(--f-body);letter-spacing:.24em;color:var(--c-secondary);text-transform:uppercase}
-.wn-tabs{position:fixed;right:0;top:140px;z-index:40;display:flex;flex-direction:column;gap:6px;list-style:none}
-.wn-tabs a{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 14px 0 12px;background:var(--c-surface);border:2px solid var(--c-primary);border-right:0;border-radius:12px 0 0 12px;text-decoration:none;font:500 14px var(--f-head);color:var(--c-primary);writing-mode:vertical-rl;text-orientation:mixed;letter-spacing:.1em;padding:14px 10px;min-height:96px;transition:transform .2s,background .2s;transform:translateX(8px)}
-.wn-tabs a:hover{transform:translateX(0);background:var(--c-accent);color:var(--on-accent)}
-.wn-tabs li:nth-child(2) a{background:color-mix(in srgb,var(--c-secondary) 50%,var(--c-surface))}.wn-tabs li:nth-child(4) a{background:color-mix(in srgb,var(--c-accent) 35%,var(--c-surface))}
-.wn-tabs .more{position:relative}
-.wn-tabs .dd{position:absolute;right:100%;top:0;display:none;min-width:240px;padding:18px 22px;background:var(--c-surface);border:2px solid var(--c-primary);writing-mode:horizontal-tb;margin-right:6px}
-.wn-tabs .more:hover .dd,.wn-tabs .more:focus-within .dd{display:grid}
-.wn-tabs .dd h4{font:700 11px var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--c-accent);margin:8px 0 4px}
-.wn-tabs .dd a{writing-mode:horizontal-tb;display:block;min-height:0;border:0;padding:5px 0;background:none;transform:none;font:500 14px var(--f-body);letter-spacing:0;color:var(--c-text)}
-.wn-m{display:none}
-.wn-m summary{list-style:none;cursor:pointer;min-height:44px;min-width:44px;display:grid;place-items:center;border:2px solid var(--c-primary);border-radius:10px;padding:0 14px;font:700 12px var(--f-body);letter-spacing:.14em;background:var(--c-surface)}
-.wn-m summary::-webkit-details-marker{display:none}
-.wn-m nav{position:absolute;left:12px;right:12px;top:100%;background:var(--c-surface);border:2px solid var(--c-primary);border-radius:14px;padding:8px 18px;display:grid;z-index:50}
-.wn-m nav a{padding:12px 0;border-bottom:1px dashed var(--c-border);text-decoration:none;font:500 15px var(--f-body);min-height:44px}
-@media(max-width:900px){.wn-tabs{display:none}.wn-m{display:block;position:relative}}
-.wn-main{padding:0 clamp(16px,6vw,110px)}
-.wn-sec{padding:clamp(28px,4vw,60px) 0}
-.wn-hero{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(24px,5vw,70px);align-items:center;padding:clamp(28px,5vw,70px) 0}
-.wn-hero h1{font:600 clamp(40px,6vw,var(--h1))/1.2 var(--f-head);color:var(--c-primary);letter-spacing:.02em}
-.wn-hero h1 u{text-decoration:none;background:linear-gradient(transparent 65%,color-mix(in srgb,var(--c-accent) 45%,transparent) 65% 92%,transparent 92%)}
-.wn-hero p{font:500 17px/1.9 var(--f-body);max-width:42ch;margin:18px 0 24px}
-@media(max-width:860px){.wn-hero{grid-template-columns:1fr}}
-.wn-btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;background:var(--c-primary);color:var(--on-primary);border:2px solid var(--c-primary);text-decoration:none;font:600 15px var(--f-head);letter-spacing:.06em;border-radius:6px;cursor:pointer;box-shadow:3px 3px 0 var(--c-accent)}
-.wn-btn:hover{transform:translate(1px,1px);box-shadow:2px 2px 0 var(--c-accent)}
-.wn-btn.o{background:var(--c-surface);color:var(--c-primary)}
-.wn-note{position:relative;background:#fff;background:color-mix(in srgb,var(--c-surface) 25%,#fff);border:2px solid var(--c-primary);border-radius:4px;padding:clamp(20px,2.6vw,34px);box-shadow:5px 5px 0 color-mix(in srgb,var(--c-primary) 18%,transparent)}
-.wn-note::before{content:"";position:absolute;top:-14px;left:50%;width:96px;height:28px;margin-left:-48px;background:color-mix(in srgb,var(--c-accent) 55%,transparent);transform:rotate(-2deg);border-left:2px dotted color-mix(in srgb,var(--c-primary) 30%,transparent);border-right:2px dotted color-mix(in srgb,var(--c-primary) 30%,transparent)}
-.wn-note.r::before{transform:rotate(3deg);background:color-mix(in srgb,var(--c-secondary) 70%,transparent)}
-.wn-note h3{font:600 24px var(--f-head);letter-spacing:.04em;color:var(--c-primary);margin-bottom:6px}
-.wn-note .jp{font:500 13px var(--f-body);letter-spacing:.2em;color:var(--c-accent)}
-.wn-hd{display:flex;align-items:center;gap:14px;margin:0 0 26px}
-.wn-hd h2{font:600 clamp(24px,3vw,var(--h2)) var(--f-head);color:var(--c-primary);letter-spacing:.04em;background:linear-gradient(transparent 70%,color-mix(in srgb,var(--c-secondary) 45%,transparent) 70%);padding:0 6px}
-.wn-hd span{font:500 12px var(--f-body);letter-spacing:.24em;color:var(--c-secondary);text-transform:uppercase}
-.wn-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px) clamp(16px,2vw,30px)}
-.wn-card{display:block;text-decoration:none;color:inherit}
-.wn-card:nth-child(2n){transform:rotate(.7deg)}.wn-card:nth-child(3n){transform:rotate(-.6deg)}
-.wn-card .ph{aspect-ratio:4/3;border:2px solid var(--c-primary);background:repeating-linear-gradient(45deg,color-mix(in srgb,var(--c-secondary) 30%,var(--c-surface)) 0 10px,color-mix(in srgb,var(--c-secondary) 14%,var(--c-surface)) 10px 20px);margin-bottom:12px;position:relative}
-.wn-card .ph::after{content:"缺图";position:absolute;right:8px;bottom:6px;font:600 10px var(--f-body);letter-spacing:.14em}
-.wn-card .m{font:500 13px var(--f-body);color:var(--c-secondary);display:flex;gap:12px}
-@media(max-width:860px){.wn-grid{grid-template-columns:1fr 1fr}}@media(max-width:560px){.wn-grid{grid-template-columns:1fr}}
-
-/* builder */
-.wn-build{display:grid;grid-template-columns:1fr minmax(260px,420px);gap:clamp(24px,4vw,56px);align-items:start}
-@media(max-width:900px){.wn-build{grid-template-columns:1fr}}
-.wn-step{margin-bottom:26px}
-.wn-step h3{font:600 20px var(--f-head);letter-spacing:.04em;margin-bottom:10px;display:flex;gap:10px;align-items:center}
-.wn-step h3 i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--c-accent);color:var(--on-accent);font:600 16px var(--f-head);font-style:normal}
-.wn-opts{display:flex;gap:8px;flex-wrap:wrap}
-.wn-opts button{min-height:46px;padding:0 18px;border:2px solid var(--c-primary);border-radius:999px;background:var(--c-surface);color:var(--c-primary);font:500 15px var(--f-body);cursor:pointer}
-.wn-opts button[aria-pressed=true]{background:var(--c-primary);color:var(--on-primary)}
-.wn-bowl{position:sticky;top:20px}
-.wn-bowl h3{font:600 26px var(--f-head);letter-spacing:.04em;margin-bottom:12px}
-.wn-bowl ul{list-style:none}.wn-bowl li{padding:8px 0;border-bottom:1px dashed var(--c-secondary);font:500 15px var(--f-body);display:flex;justify-content:space-between;gap:10px}
-.wn-bowl .t{font:600 13px var(--f-body);color:var(--c-accent);letter-spacing:.14em;margin-top:14px}
-.wn-bowl p{font:500 15px/1.8 var(--f-body);margin-top:10px}
-@media(max-width:900px){.wn-bowl{position:static}}
-.wn-months{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:26px}
-.wn-months button{min-height:48px;border:2px solid var(--c-primary);background:var(--c-surface);font:600 15px var(--f-head);cursor:pointer;color:var(--c-primary);border-radius:6px}
-.wn-months button[aria-pressed=true]{background:var(--c-accent);color:var(--on-accent)}
-@media(max-width:600px){.wn-months{grid-template-columns:repeat(4,1fr)}}
-.wn-ing{display:grid;grid-template-columns:repeat(2,1fr);gap:0 clamp(20px,4vw,50px);list-style:none}
-.wn-ing li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed var(--c-secondary);font:500 15px var(--f-body)}
-.wn-ing li b{font-weight:600}
-.wn-steps{counter-reset:s;list-style:none;display:grid;gap:18px}
-.wn-steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:14px}
-.wn-steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border:2px solid var(--c-primary);border-radius:50%;font:600 20px var(--f-head);background:var(--c-surface)}
-.wn-steps p{font:500 16px/1.9 var(--f-body)}
-.wn-two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:start}
-@media(max-width:860px){.wn-two{grid-template-columns:1fr}}
-.wn-foot{margin-top:clamp(40px,6vw,90px);border-top:2px solid var(--c-primary);padding:clamp(30px,4vw,56px) clamp(16px,6vw,110px) 22px;background:color-mix(in srgb,var(--c-surface) 85%,#fff)}
-.wn-foot .top{display:grid;grid-template-columns:1.1fr 2fr;gap:clamp(24px,6vw,90px)}
-.wn-foot .big{font:600 28px var(--f-head);letter-spacing:.06em}
-.wn-foot h4{font:700 11px var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:var(--c-accent);margin-bottom:8px}
-.wn-foot ul{list-style:none}.wn-foot li a{display:inline-block;padding:6px 0;text-decoration:none;font:500 14px var(--f-body);min-height:32px}
-.wn-foot .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.wn-foot .copy{margin-top:24px;font:500 12px var(--f-body);color:var(--c-secondary)}
-@media(max-width:800px){.wn-foot .top{grid-template-columns:1fr}}
-html,body{overflow-x:clip}img,svg{max-width:100%}
-@media(prefers-reduced-motion:reduce){.wn-tabs a,.wn-btn{transition:none}}
-</style><header class="wn-head"><a class="wn-logo" href="{{p:home}}"><b>和食ノート</b><small>Washoku Note · Japanese home cooking</small></a><details class="wn-m"><summary>MENU</summary><nav><a href="{{p:home}}">Home</a><a href="{{p:recipes}}">Recipes</a><a href="{{p:recipe}}">Recipe: Teriyaki chicken</a><a href="{{p:soup}}">Miso soup builder</a><a href="{{p:basics}}">Basics: dashi & rice</a><a href="{{p:seasonal}}">Seasonal ingredients</a><a href="{{p:about}}">About the notebook</a><a href="{{p:faq}}">FAQ</a><a href="{{p:privacy}}">Privacy policy</a><a href="{{p:404}}">404 error</a></nav></details></header><ul class="wn-tabs"><li><a href="{{p:recipes}}">レシピ</a></li><li><a href="{{p:soup}}">味噌汁</a></li><li><a href="{{p:seasonal}}">旬</a></li><li><a href="{{p:basics}}">基本</a></li><li class="more"><a href="#" tabindex="0">他</a><div class="dd"><h4>Notes</h4><a href="{{p:home}}">Home</a><a href="{{p:recipes}}">Recipes</a><a href="{{p:recipe}}">Recipe: Teriyaki chicken</a><a href="{{p:soup}}">Miso soup builder</a><a href="{{p:basics}}">Basics: dashi & rice</a><a href="{{p:seasonal}}">Seasonal ingredients</a><h4>Kitchen</h4><a href="{{p:about}}">About the notebook</a><a href="{{p:faq}}">FAQ</a><h4>Utility</h4><a href="{{p:privacy}}">Privacy policy</a><a href="{{p:404}}">404 error</a></div></li></ul><div class="wn-main">
+<style>/* Washoku Note. Seasoning by ratio: every dish is a flag whose bands are as deep as the parts, and every numeral is as tall as its band. */
+:root{--ink:#2b130b;--nori:#1d5539;--shoyu:#2a120c;--wn-in:max(clamp(16px,2.8vw,40px),(100vw - 1720px)/2);--lb:600 18px/1.35 var(--f-body);--fb:2px solid var(--ink);--fr:0;--fi:600 18px/1.35 var(--f-body);--ok:#f2c95f}
+.l-dashi{background:#f2c95f}.l-mirin{background:#de8a2e}.l-soy{background:#2a120c;color:#fff}.l-sake{background:#e9e4cd}.l-vinegar{background:#f7ee98}.l-sugar{background:#f4ebe3}.l-sesame{background:#cba26c}.l-egg{background:#ffbd1f}.l-miso{background:#9c5220;color:#fff}
+main :is(h1,h2,h3,h4){color:inherit;font-weight:400}main :is(h1,h2,h3){text-wrap:balance}main p{text-wrap:pretty}main [hidden]{display:none!important}
+.wn-h1{font-size:clamp(38px,4.6vw,var(--h1));line-height:1.08}.wn-h2{font-size:clamp(32px,3.5vw,var(--h2));line-height:1.12}.wn-h3{font-size:clamp(23px,1.75vw,var(--h3));line-height:1.2}
+.wn-t{font:600 clamp(18px,1.32vw,20px)/1.6 var(--f-body);max-width:33em}.wn-t+.wn-t{margin-top:.8em}.wn-in{padding-inline:var(--wn-in)}.wn-pd{padding-block:clamp(64px,7.5vw,var(--pad))}.wn-f{display:block;width:100%;height:100%;object-fit:cover}
+/* the flag, small */
+.wn-fl{display:flex;flex-direction:column;overflow:hidden}.wn-fl i{display:block;min-height:0}
+/* the flag, big */
+.wn-bn{--u:calc(var(--h)/var(--n));position:relative;display:flex;flex-direction:column;height:var(--h)}.wn-bn>div{flex:var(--r) 0 0;position:relative;min-height:0;overflow:hidden;transition:flex-grow .7s cubic-bezier(.65,0,.15,1),background-color .4s,color .4s}.wn-bn b{position:absolute;left:clamp(12px,2.2vw,34px);top:50%;font:400 calc(var(--u)*var(--r)*1.14)/1 var(--f-head);transform:translateY(-52%);transition:font-size .7s cubic-bezier(.65,0,.15,1);white-space:nowrap}.wn-bn .nm{position:absolute;right:26px;bottom:max(6px,min(14px,var(--u)*.2));font:600 clamp(17px,1.4vw,21px)/1.25 var(--f-body);white-space:nowrap}.wn-bn .nm [lang]{margin-left:.5em}
+.wn-b{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:.5em 1.3em;border:0;border-radius:0;background:var(--ink);color:#fff;font:400 18px/1.2 var(--f-head);text-decoration:none;cursor:pointer;transition:background .15s,color .15s}.wn-b:hover{background:var(--nori);color:#fff}.wn-b.g{background:var(--nori)}.wn-b.g:hover{background:var(--ink)}.wn-b.w{background:#fff;color:var(--ink)}.wn-b.w:hover{background:#f2c95f}.wn-b:disabled{opacity:.45;cursor:default}
+.wn-a{display:inline-flex;align-items:center;min-height:46px;color:inherit;font:400 18px/1.2 var(--f-head);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px;text-decoration-color:#de8a2e}.wn-a:hover{text-decoration-thickness:6px;text-underline-offset:5px}
+:is(main,.wn-hd,.wn-ft) :is(a,button,input,select,summary):focus-visible{outline:3px solid var(--nori);outline-offset:3px}.l-soy :is(a,button):focus-visible,.wn-ft :is(a,summary):focus-visible{outline-color:#fff}
+.hid{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.wn-st{display:inline-flex;align-items:center;font:400 20px/1 var(--f-head)}.wn-st button{width:48px;height:48px;border:2px solid var(--ink);background:#fff;color:var(--ink);font:400 24px/1 var(--f-head);cursor:pointer;padding:0}.wn-st button:hover{background:var(--ink);color:#fff}.wn-st output{min-width:52px;text-align:center;font-size:30px}.wn-st>span{margin-left:12px}
+.wn-fm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px}.wn-fm>:is(.full,.dl-form-note,.dl-feedback){grid-column:1/-1}.wn-fm label,.wn-lb{display:grid;gap:7px;align-content:start;font:var(--lb)}.wn-fm label small{font-weight:500;font-size:15px}
+.wn-i{width:100%;min-height:54px;padding:10px 14px;border:var(--fb);border-radius:var(--fr);background:#fff;color:#17130f;font:var(--fi)}textarea.wn-i{min-height:116px;resize:vertical}.wn-i:focus{outline:3px solid var(--c-accent);outline-offset:1px}.wn-i::placeholder{color:#6d655d;opacity:1}select.wn-i{appearance:none;-webkit-appearance:none;padding-right:42px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 10'%3E%3Cpath d='M1 1h14L8 9z' fill='%232b130b'/%3E%3C/svg%3E") calc(100% - 15px) 52%/14px auto no-repeat;cursor:pointer}
+.wn-fm .dl-form-note,.wn-fm .dl-feedback{margin:0;border:0;border-radius:var(--fr);background:color-mix(in srgb,currentColor 9%,transparent);color:inherit;font-size:16px}.wn-fm .dl-feedback{background:var(--ok);color:#17130f;font-weight:600}
+.wn-op{border:0;min-width:0;padding:0}.wn-op legend{padding:0;margin-bottom:8px;font:var(--lb)}.wn-op>div{display:flex;flex-wrap:wrap;gap:8px}.wn-op label{position:relative;cursor:pointer;display:block}.wn-op input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer;margin:0}.wn-op input:focus-visible+*{outline:3px solid currentColor;outline-offset:3px}
+.wn-qty{display:inline-flex;align-items:center}.wn-qty button{width:46px;min-height:46px;border:0;background:none;color:inherit;font:700 24px/1 var(--f-body);cursor:pointer}.wn-qty span{min-width:2ch;text-align:center;font:700 19px/1 var(--f-body)}
+@media(max-width:560px){.wn-fm{grid-template-columns:minmax(0,1fr)}}
+main input[type=checkbox]{appearance:none;-webkit-appearance:none;flex:none;width:28px;height:28px;margin:0;padding:0;border:2px solid var(--ink);border-radius:0;background:#fff;cursor:pointer}main input[type=checkbox]:checked{background:var(--nori) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.2'%3E%3Cpath d='M4 12.5l5.5 5.5L20 6'/%3E%3C/svg%3E") center/86% no-repeat}
+/* nine flags in a row, to choose from */
+.wn-fs{list-style:none;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:0 6px;align-items:end}.wn-bn .d2 b{font-size:calc(var(--u)*var(--r)*.66)}.wn-fs small{display:block;margin-top:3px;font:600 clamp(16px,1.1vw,17px)/1.2 var(--f-body);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.wn-fs button{display:flex;flex-direction:column;justify-content:flex-end;width:100%;height:150px;padding:0;border:0;background:none;color:inherit;text-align:left;cursor:pointer;font:400 clamp(15px,1.2vw,19px)/1.2 var(--f-head)}.wn-fs .wn-fl{height:58px;margin-bottom:9px;transition:height .3s cubic-bezier(.4,0,.1,1)}.wn-fs button:hover .wn-fl{height:70px}.wn-fs button[aria-pressed=true] .wn-fl{height:92px}.wn-fs button[aria-pressed=true]{font-weight:400}
+/* a dish and its flag */
+.wn-ds{display:block;color:inherit;text-decoration:none}.wn-ds .ph{display:flex;height:var(--dh,clamp(240px,25vw,430px));overflow:hidden}.wn-ds .wn-fl{flex:0 0 clamp(16px,1.7vw,28px);transition:flex-basis .35s cubic-bezier(.4,0,.1,1)}.wn-ds:hover .wn-fl{flex-basis:clamp(44px,5vw,84px)}.wn-ds img{flex:1 1 0;min-width:0;width:0;height:100%;object-fit:cover}.wn-ds :is(h2,h3){margin-top:14px;font:400 clamp(21px,1.6vw,26px)/1.2 var(--f-head)}.wn-ds .k{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;margin-top:4px;font:600 17px/1.35 var(--f-body)}.wn-ds .k>:last-child{white-space:nowrap}
+/* header */
+.wn-hd{position:relative;z-index:40;background:#fff;color:var(--ink)}.wn-hd>div{display:flex;align-items:center;gap:clamp(12px,2vw,34px);min-height:76px;padding-inline:var(--wn-in)}.wn-lo{display:inline-flex;align-items:center;gap:13px;min-height:48px;margin-right:auto;color:inherit;text-decoration:none;font:400 27px/1 var(--f-head);white-space:nowrap}.wn-lo .wn-fl{width:34px;height:40px}.wn-lo small{font:600 17px/1 var(--f-body)}
+.wn-hd nav.top ul{display:flex;list-style:none;gap:clamp(2px,1vw,18px)}.wn-hd nav.top a{display:flex;align-items:center;min-height:48px;padding:0 9px;font:600 18px/1 var(--f-body);color:inherit;text-decoration:none;white-space:nowrap;background:linear-gradient(#de8a2e,#de8a2e) 9px 34px/0 3px no-repeat;transition:background-size .2s}.wn-hd nav.top a:is(:hover,[aria-current]){background-size:calc(100% - 18px) 3px}
+.wn-m{display:none}@media(max-width:1080px){.wn-hd nav.top{display:none}.wn-hd>div{min-height:66px}.wn-lo{font-size:24px}.wn-lo .wn-fl{width:28px;height:34px}.wn-m{display:block}.wn-m>summary{display:flex;align-items:center;min-height:48px;padding:0 17px;background:var(--ink);color:#fff;font:400 18px/1 var(--f-head);list-style:none;cursor:pointer}.wn-m>summary::-webkit-details-marker{display:none}.wn-m>nav{position:absolute;z-index:50;left:0;right:0;top:100%;height:calc(100dvh - 66px);overflow:auto;padding:4px var(--wn-in) 30px;background:#f2c95f;display:flex;flex-direction:column}.wn-m nav a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:58px;border-top:1px solid rgba(43,19,11,.35);font:400 25px/1.1 var(--f-head);color:var(--ink);text-decoration:none}.wn-m nav a:first-child{border:0}.wn-m nav a span{font-size:20px}}
+html:has(.wn-m[open]){overflow:hidden}
+/* footer: eight, one, one */
+.wn-ft a{color:inherit;text-decoration:none}.wn-ft>div{padding-inline:var(--wn-in)}.wn-ft .a{padding-block:clamp(48px,5vw,84px) clamp(40px,4vw,64px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px 60px;align-items:end;color:var(--ink)}.wn-ft .a>a{font:400 clamp(52px,9.4vw,180px)/.95 var(--f-head);letter-spacing:-.02em;white-space:nowrap}.wn-ft .a ul{list-style:none;columns:2;column-gap:44px}.wn-ft .a li a{display:flex;align-items:center;min-height:46px;font:400 20px/1.2 var(--f-head)}.wn-ft .b{display:flex;flex-wrap:wrap;gap:0 30px;color:var(--ink);padding-block:6px}.wn-ft .b a{display:flex;align-items:center;min-height:48px;font:600 18px/1.2 var(--f-body)}.wn-ft a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}.wn-ft .c{padding-block:22px 26px;font:600 16px/1.5 var(--f-body)}.wn-ft .dl-credits{padding:0;font-size:16px}.wn-ft .dl-credits summary{min-height:44px;display:flex;align-items:center;cursor:pointer}.wn-ft .dl-credits p{max-width:none}.wn-ft .dl-credits ul{columns:4 230px;column-gap:30px;margin-top:8px}.wn-ft .dl-credits li{margin:0;padding:3px 0;break-inside:avoid;line-height:1.4}.wn-ft .dl-credits li a{display:inline!important;min-height:0!important;text-decoration:underline}
+@media(max-width:900px){.wn-ft .a{grid-template-columns:1fr}.wn-fs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin;margin-inline:calc(-1*var(--wn-in));padding-inline:var(--wn-in)}.wn-fs li{flex:0 0 138px}.wn-fs button{font-size:16px}}
+@media(max-width:560px){.wn-lo small{display:none}.wn-ft .a ul{column-gap:20px}.wn-ft .a li a{font-size:18px}}
+@media(prefers-reduced-motion:reduce){main *,.wn-hd *{animation:none!important;transition:none!important}}
+@media print{.wn-hd,.wn-ft,.wn-np{display:none!important}}</style>
+<header class="wn-hd"><div><a class="wn-lo" href="{{p:home}}" aria-label="Washoku Note, home"><span class="wn-fl" aria-hidden="true"><i class="l-dashi" style="flex:8"></i><i class="l-mirin" style="flex:1"></i><i class="l-soy" style="flex:1"></i></span><span lang="ja">和食ノート</span><small>Washoku Note</small></a><nav class="top" aria-label="Main"><ul><li><a href="{{p:ratios}}">Ratios</a></li><li><a href="{{p:recipes}}">Dishes</a></li><li><a href="{{p:dinner}}">Dinner</a></li><li><a href="{{p:soup}}">Miso soup</a></li><li><a href="{{p:basics}}">Dashi and rice</a></li><li><a href="{{p:seasonal}}">Seasons</a></li></ul></nav>
+<details class="wn-m" data-s-menu><summary>Menu</summary><nav aria-label="All pages"><a href="{{p:home}}">Home</a><a href="{{p:ratios}}">Nine ratios<span lang="ja">割合</span></a><a href="{{p:recipes}}">Thirteen dishes<span lang="ja">料理</span></a><a href="{{p:dinner}}">Dinner for tonight<span lang="ja">献立</span></a><a href="{{p:soup}}">Miso soup<span lang="ja">味噌汁</span></a><a href="{{p:basics}}">Dashi and rice<span lang="ja">出汁とご飯</span></a><a href="{{p:seasonal}}">Seasons<span lang="ja">旬</span></a><a href="{{p:about}}">About the notebook</a><a href="{{p:faq}}">Questions</a><a href="{{p:contact}}">Write to us</a></nav></details></div></header>
+<p class="hid" role="status" data-wn-say></p>
+<template data-wn-src><img data-n="nikujaga" src="{{img:nikujaga.webp}}" width="1800" height="1350" alt=""><img data-n="udon" src="{{img:udon.webp}}" width="1800" height="1192" alt=""><img data-n="oyakodon" src="{{img:oyakodon.webp}}" width="1800" height="1350" alt=""><img data-n="tempura" src="{{img:tempura.webp}}" width="1800" height="1192" alt=""><img data-n="soba" src="{{img:soba.webp}}" width="1728" height="1364" alt=""><img data-n="teriyaki" src="{{img:teriyaki.webp}}" width="1800" height="1239" alt=""><img data-n="shogayaki" src="{{img:shogayaki.webp}}" width="1800" height="1350" alt=""><img data-n="ohitashi" src="{{img:ohitashi.webp}}" width="1800" height="1350" alt=""><img data-n="buridaikon" src="{{img:buridaikon.webp}}" width="1800" height="1195" alt=""><img data-n="sunomono" src="{{img:sunomono.webp}}" width="1800" height="1200" alt=""><img data-n="gomaae" src="{{img:gomaae.webp}}" width="1800" height="1350" alt=""><img data-n="tamagoyaki" src="{{img:tamagoyaki.webp}}" width="1800" height="1763" alt=""><img data-n="misoshiru" src="{{img:misoshiru.webp}}" width="1638" height="1386" alt=""><img data-n="daikon" src="{{img:daikon.webp}}" width="1900" height="1425" alt=""><img data-n="broccoli" src="{{img:broccoli.webp}}" width="1900" height="1077" alt=""><img data-n="clams" src="{{img:clams.webp}}" width="1700" height="963" alt=""><img data-n="asparagus" src="{{img:asparagus.webp}}" width="1900" height="1328" alt=""><img data-n="peas" src="{{img:peas.webp}}" width="1700" height="892" alt=""><img data-n="cucumber" src="{{img:cucumber.webp}}" width="1800" height="1200" alt=""><img data-n="edamame" src="{{img:edamame.webp}}" width="1800" height="1134" alt=""><img data-n="aubergine" src="{{img:aubergine.webp}}" width="1700" height="905" alt=""><img data-n="sweet-potato" src="{{img:sweet-potato.webp}}" width="1700" height="1067" alt=""><img data-n="shiitake" src="{{img:shiitake.webp}}" width="1800" height="1133" alt=""><img data-n="persimmon" src="{{img:persimmon.webp}}" width="1800" height="1350" alt=""><img data-n="kabocha" src="{{img:kabocha.webp}}" width="1800" height="1350" alt=""><a data-p="recipe" href="{{p:recipe}}"></a><a data-p="ratios" href="{{p:ratios}}"></a><a data-p="dinner" href="{{p:dinner}}"></a><a data-p="recipes" href="{{p:recipes}}"></a></template>

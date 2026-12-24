@@ -1,7 +1,7 @@
 # 82 套模板执行记录
 
 > 2026-12-25：现有 75 套。移除了 8 套（tuition-centre、gilded-ledger、app-landing、cleaning-service、calm-spa、grownotic、lens-light、job-atlas），新增了 hap-lok。
-> 下面八套后来整套重做过，页数和照片以各自的 `TEMPLATE.md` 和 `UPLOAD_LOG.md` 为准：fine-dining、restaurant-warm、retro-diner、green-acre、cafe-bakery、kissa-showa、daily-table、wok-and-steam。其余保留当时的记录。
+> 下面十套后来整套重做过，页数和照片以各自的 `TEMPLATE.md` 和 `UPLOAD_LOG.md` 为准：fine-dining、restaurant-warm、retro-diner、green-acre、cafe-bakery、kissa-showa、daily-table、wok-and-steam、washoku-note、sugar-and-crumb。其余保留当时的记录。
 
 2026-11-07：已按用户授权完成本轮全库升级。这里记录实际落地范围；原评审清单保留为基线，不能将所有建议都视为逐页业务验收完成。
 

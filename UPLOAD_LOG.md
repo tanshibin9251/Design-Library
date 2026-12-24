@@ -1,5 +1,17 @@
 # Design Library 上传记录（流水账）
 
+## 2026-12-25 · 和食ノート、烘焙甜点重做（随同日的提交推送到 main）
+
+- 重做：两套整套换新，各按自己的内容设计，模板 id 和公开网址不变，两份 `library/styles/<slug>/DESIGN.md` 和 `TEMPLATE.md` 一起重写。
+  - `washoku-note` → 和食ノート，10 页变 13 页：日本家常菜按比例记（八份出汁、一份味醂、一份酱油），每道菜是一面按比例分色的旗。
+  - `sugar-and-crumb` → Sugar & Crumb，10 页变 12 页：碗不离秤，大转盘秤告诉你下一样加到多少克；还有换烤模、杯换克、七个失败蛋糕的切面。
+- 新页面：washoku-note 的 ratios、dinner、contact；sugar-and-crumb 的 weigh、contact。旧页面一页都没有拿掉。
+- 照片存在库里：washoku-note 34 张（4.9 MB，最大 276 KB），来自 Pexels 和 Wikimedia Commons，其中 CC BY 的照片必须保留页脚署名；sugar-and-crumb 25 张（3.4 MB，最大 245 KB），全部来自 Pexels。没有一张和其他模板重复，逐张记在 `images.json`。
+- 其他：两套都不再自动加通用动效（`library/runtime/live-map.json`），也从 `library/photography/placements.json` 拿掉。
+- 备份：`CUSTOM SITE BUILDER/.workflow-backups/design-library/2026-12-25-{washoku-note,sugar-and-crumb}/`（改之前共 36 个文件）。
+- 验证：25 页在 390 和 1440px 逐页看过，主要页面加看 834 和 1920px；360 到 1920px 没有横向溢出和坏图；文字对比和按钮大小量过（压在照片上的白字用眼睛看，并把照片调暗）；两套的互动在 390 和 1440px 点过；库里的预览点过；HTML 和 PHP 版共 50 页实际跑过，没有错误和死链接；Elementor 包只检查了文件和照片齐全，没有真的导入 Elementor；全站 75 套首页的手机检查、收藏状态、模板升级、发布工具和全站操作测试通过；公开输出 1,984 个文件、225 个有效 ZIP，无 local_only 条目。未测：Safari、Firefox、真手机。食谱的分量和时间是为示范写的，没有真的做过。
+- 未运行 FTP、deploy.py 或 --mark-uploaded。
+
 ## 2026-12-25 · 家常餐桌、家常中餐重做（随同日的提交推送到 main）
 
 - 重做：两套整套换新，各按自己的内容设计，模板 id 和公开网址不变，两份 `library/styles/<slug>/DESIGN.md` 和 `TEMPLATE.md` 一起重写。

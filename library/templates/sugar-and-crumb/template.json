@@ -1,89 +1,106 @@
 {
- "format": "fragments",
- "slug": "sugar-and-crumb",
- "name": "Sugar & Crumb",
- "zh": "烘焙甜点",
- "tag": "Baking and dessert recipe site: sprinkle-dot background, pastel cupcake-label nav, CSS layer-cake hero, gram-first recipes and a pan-size converter.",
- "line": "蛋糕插画和糖粒底纹，适合甜点",
- "colors": {
-  "primary": "#8a3b55",
-  "secondary": "#f7c6c7",
-  "text": "#4a2c35",
-  "accent": "#f2b84b",
-  "surface": "#fff8f2",
-  "border": "#f1d6cf"
- },
- "fonts": {
-  "head": "Grandstander",
-  "body": "Mulish"
- },
- "tok": {
-  "hlh": "1.1",
-  "hw": "800",
-  "hcase": "none",
-  "hls": ".005em",
-  "h1": "88px",
-  "h2": "44px",
-  "h3": "24px",
-  "pad": "76px",
-  "ew": "800",
-  "stat": "var(--c-primary)",
-  "radius": "28px"
- },
- "types": ["blog"],
- "industries": ["culinary"],
- "styles": ["playful"],
- "license": "库内自有",
- "pages": [
-  {
-   "slug": "home",
-   "label": "Home",
-   "group": "Bake"
+  "format": "fragments",
+  "slug": "sugar-and-crumb",
+  "name": "Sugar & Crumb",
+  "zh": "烘焙甜点",
+  "tag": "Home baking by weight: the bowl stays on a big kitchen dial that turns to each running total, with twelve bakes, a tin changer, cups to grams and cakes cut open to show what went wrong.",
+  "line": "碗不离秤，转盘秤告诉你下一样加到多少克",
+  "colors": {
+    "primary": "#3a1420",
+    "secondary": "#f9b9cb",
+    "text": "#3a1420",
+    "accent": "#c4002b",
+    "surface": "#ffffff",
+    "border": "#ecd3da"
   },
-  {
-   "slug": "recipes",
-   "label": "All bakes",
-   "group": "Bake"
+  "fonts": {
+    "head": "Chango",
+    "body": "Onest"
   },
-  {
-   "slug": "recipe",
-   "label": "Recipe: Vanilla sponge",
-   "group": "Bake"
+  "tok": {
+    "radius": "14px",
+    "hlh": "1.06",
+    "hw": "400",
+    "hcase": "none",
+    "hls": "-.01em",
+    "h1": "100px",
+    "h2": "72px",
+    "h3": "30px",
+    "pad": "120px",
+    "ew": "700",
+    "stat": "var(--c-accent)",
+    "fsb": "19px"
   },
-  {
-   "slug": "pans",
-   "label": "Pan converter",
-   "group": "Tools"
-  },
-  {
-   "slug": "conversions",
-   "label": "Cups, grams & oven temps",
-   "group": "Tools"
-  },
-  {
-   "slug": "troubleshoot",
-   "label": "Why did it sink?",
-   "group": "Tools"
-  },
-  {
-   "slug": "about",
-   "label": "About",
-   "group": "Kitchen"
-  },
-  {
-   "slug": "faq",
-   "label": "FAQ",
-   "group": "Kitchen"
-  },
-  {
-   "slug": "privacy",
-   "label": "Privacy policy",
-   "group": "Utility"
-  },
-  {
-   "slug": "404",
-   "label": "404 error",
-   "group": "Utility"
-  }
- ]
+  "types": [
+    "blog"
+  ],
+  "industries": [
+    "culinary"
+  ],
+  "styles": [
+    "playful"
+  ],
+  "license": "库内自有",
+  "pages": [
+    {
+      "slug": "home",
+      "label": "Home",
+      "group": "Bake"
+    },
+    {
+      "slug": "recipes",
+      "label": "Twelve bakes",
+      "group": "Bake"
+    },
+    {
+      "slug": "recipe",
+      "label": "One bake",
+      "group": "Bake"
+    },
+    {
+      "slug": "weigh",
+      "label": "Using the scale",
+      "group": "Tools"
+    },
+    {
+      "slug": "pans",
+      "label": "Change the tin",
+      "group": "Tools"
+    },
+    {
+      "slug": "conversions",
+      "label": "Cups to grams",
+      "group": "Tools"
+    },
+    {
+      "slug": "troubleshoot",
+      "label": "What went wrong",
+      "group": "Tools"
+    },
+    {
+      "slug": "about",
+      "label": "About us",
+      "group": "Us"
+    },
+    {
+      "slug": "faq",
+      "label": "Questions",
+      "group": "Us"
+    },
+    {
+      "slug": "contact",
+      "label": "Write to us",
+      "group": "Us"
+    },
+    {
+      "slug": "privacy",
+      "label": "Privacy",
+      "group": "More"
+    },
+    {
+      "slug": "404",
+      "label": "Page not found",
+      "group": "More"
+    }
+  ]
 }

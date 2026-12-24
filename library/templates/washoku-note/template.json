@@ -1,89 +1,111 @@
 {
- "format": "fragments",
- "slug": "washoku-note",
- "name": "Washoku Note",
- "zh": "和食ノート",
- "tag": "Japanese home-cooking notebook: grid-paper background, taped recipe notes, side index tabs, a miso-soup builder and a month-by-month seasonal ingredient picker.",
- "line": "方格笔记本贴着食谱便条",
- "colors": {
-  "primary": "#3f5a3a",
-  "secondary": "#a3b18a",
-  "text": "#2e2a25",
-  "accent": "#e0763a",
-  "surface": "#fbf8ef",
-  "border": "#d9d3c0"
- },
- "fonts": {
-  "head": "Klee One",
-  "body": "Zen Maru Gothic"
- },
- "tok": {
-  "hlh": "1.25",
-  "hw": "600",
-  "hcase": "none",
-  "hls": ".03em",
-  "h1": "76px",
-  "h2": "40px",
-  "h3": "24px",
-  "pad": "72px",
-  "ew": "500",
-  "stat": "var(--c-accent)",
-  "radius": "4px"
- },
- "types": ["blog"],
- "industries": ["culinary"],
- "styles": ["japanese"],
- "license": "库内自有",
- "pages": [
-  {
-   "slug": "home",
-   "label": "Home",
-   "group": "Notes"
+  "format": "fragments",
+  "slug": "washoku-note",
+  "name": "Washoku Note",
+  "zh": "和食ノート",
+  "tag": "Japanese home cooking by ratio: every dish is a flag of flat colour bands as deep as its parts of dashi, mirin and soy, with numerals as tall as their band, a seasoning calculator and a dinner planner.",
+  "line": "按比例做日本家常菜：八份出汁、一份味醂、一份酱油",
+  "colors": {
+    "primary": "#2b130b",
+    "secondary": "#f2c95f",
+    "text": "#2b130b",
+    "accent": "#1d5539",
+    "surface": "#ffffff",
+    "border": "#d8cdbb"
   },
-  {
-   "slug": "recipes",
-   "label": "Recipes",
-   "group": "Notes"
+  "fonts": {
+    "head": "Shippori Antique B1",
+    "body": "Klee One"
   },
-  {
-   "slug": "recipe",
-   "label": "Recipe: Teriyaki chicken",
-   "group": "Notes"
+  "tok": {
+    "radius": "0px",
+    "hlh": "1.12",
+    "hw": "400",
+    "hcase": "none",
+    "hls": "-.01em",
+    "h1": "84px",
+    "h2": "64px",
+    "h3": "32px",
+    "pad": "124px",
+    "ew": "600",
+    "stat": "var(--c-accent)",
+    "fsb": "19px"
   },
-  {
-   "slug": "soup",
-   "label": "Miso soup builder",
-   "group": "Notes"
-  },
-  {
-   "slug": "basics",
-   "label": "Basics: dashi & rice",
-   "group": "Notes"
-  },
-  {
-   "slug": "seasonal",
-   "label": "Seasonal ingredients",
-   "group": "Notes"
-  },
-  {
-   "slug": "about",
-   "label": "About the notebook",
-   "group": "Kitchen"
-  },
-  {
-   "slug": "faq",
-   "label": "FAQ",
-   "group": "Kitchen"
-  },
-  {
-   "slug": "privacy",
-   "label": "Privacy policy",
-   "group": "Utility"
-  },
-  {
-   "slug": "404",
-   "label": "404 error",
-   "group": "Utility"
-  }
- ]
+  "types": [
+    "blog"
+  ],
+  "industries": [
+    "culinary"
+  ],
+  "styles": [
+    "japanese"
+  ],
+  "license": "库内自有",
+  "pages": [
+    {
+      "slug": "home",
+      "label": "Home",
+      "group": "Season"
+    },
+    {
+      "slug": "ratios",
+      "label": "Nine ratios",
+      "group": "Season"
+    },
+    {
+      "slug": "soup",
+      "label": "Miso soup",
+      "group": "Season"
+    },
+    {
+      "slug": "basics",
+      "label": "Dashi and rice",
+      "group": "Season"
+    },
+    {
+      "slug": "recipes",
+      "label": "Thirteen dishes",
+      "group": "Cook"
+    },
+    {
+      "slug": "recipe",
+      "label": "One dish",
+      "group": "Cook"
+    },
+    {
+      "slug": "dinner",
+      "label": "Dinner for tonight",
+      "group": "Cook"
+    },
+    {
+      "slug": "seasonal",
+      "label": "Seasons",
+      "group": "Cook"
+    },
+    {
+      "slug": "about",
+      "label": "About the notebook",
+      "group": "Us"
+    },
+    {
+      "slug": "faq",
+      "label": "Questions",
+      "group": "Us"
+    },
+    {
+      "slug": "contact",
+      "label": "Write to us",
+      "group": "Us"
+    },
+    {
+      "slug": "privacy",
+      "label": "Privacy",
+      "group": "More"
+    },
+    {
+      "slug": "404",
+      "label": "Page not found",
+      "group": "More"
+    }
+  ]
 }

@@ -956,14 +956,16 @@
   }
  },
  "sugar-and-crumb": {
-  "v": "163a2f97",
-  "h": 2808,
+  "v": "2834016c",
+  "h": 5200,
   "sec": {
-   "footer": 522,
-   "faq": 315
+   "footer": 443,
+   "faq": 1000,
+   "contact": 784
   },
   "pg": {
-   "faq": "faq"
+   "faq": "faq",
+   "contact": "contact"
   }
  },
  "swiftline": {
@@ -1059,14 +1061,16 @@
   }
  },
  "washoku-note": {
-  "v": "011beba0",
-  "h": 3294,
+  "v": "f28ae355",
+  "h": 4536,
   "sec": {
-   "footer": 524,
-   "faq": 368
+   "footer": 444,
+   "faq": 993,
+   "contact": 794
   },
   "pg": {
-   "faq": "faq"
+   "faq": "faq",
+   "contact": "contact"
   }
  },
  "wedding-photo": {

@@ -76,8 +76,8 @@
 | [Atelier Wall](./templates/atelier-wall/TEMPLATE.md)（`atelier-wall`） | 10 | Arts & Design Courses | Minimal & Clean | 完整可定制 |
 | [Pass Lab](./templates/pass-lab/TEMPLATE.md)（`pass-lab`） | 10 | Exams & Certification | Corporate & Professional | 完整可定制 |
 | [Wok & Steam](./templates/wok-and-steam/TEMPLATE.md)（`wok-and-steam`） | 13 | Recipes & Cooking | Warm & Natural | 完整可定制 |
-| [Washoku Note](./templates/washoku-note/TEMPLATE.md)（`washoku-note`） | 10 | Recipes & Cooking | Japanese | 完整可定制 |
-| [Sugar & Crumb](./templates/sugar-and-crumb/TEMPLATE.md)（`sugar-and-crumb`） | 10 | Recipes & Cooking | Playful & Colorful | 完整可定制 |
+| [Washoku Note](./templates/washoku-note/TEMPLATE.md)（`washoku-note`） | 13 | Recipes & Cooking | Japanese | 完整可定制 |
+| [Sugar & Crumb](./templates/sugar-and-crumb/TEMPLATE.md)（`sugar-and-crumb`） | 12 | Recipes & Cooking | Playful & Colorful | 完整可定制 |
 | [Daily Table](./templates/daily-table/TEMPLATE.md)（`daily-table`） | 13 | Recipes & Cooking | Warm & Natural | 完整可定制 |
 | [Knack Index](./templates/knack-index/TEMPLATE.md)（`knack-index`） | 9 | Life Skills & Know-how | Minimal & Clean | 完整可定制 |
 | [Mind Notes](./templates/mind-notes/TEMPLATE.md)（`mind-notes`） | 10 | Psychology & Mind | Warm & Natural | 完整可定制 |
