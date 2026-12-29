@@ -1767,8 +1767,8 @@
     "elementor"
    ],
    "local_only": false,
-   "summary": "Chinese restaurant seen from above: choose how many people and the round table fills with real dishes, a turntable you can spin, a menu that opens like a book.",
-   "summary_zh": "中餐厅：选几个人，圆桌就摆好菜，可以转、可以换",
+   "summary": "A Hong Kong restaurant told as a film: the scroll cuts from shot to shot with burnt-in subtitles, the menu runs as end credits, a waiter takes the order in conversation and the light boxes go dark when a dish runs out.",
+   "summary_zh": "香港电影风格的酒楼：滚动像看电影，菜单是片尾字幕，侍应和你对话点菜",
    "tags": [
     "booking",
     "restaurant",
@@ -1792,27 +1792,27 @@
     },
     {
      "slug": "menu",
-     "label": "Menu book",
+     "label": "Menu",
      "group": "Eat"
     },
     {
      "slug": "table",
-     "label": "Build your table",
+     "label": "Order at the table",
      "group": "Eat"
     },
     {
      "slug": "sets",
-     "label": "Set tables",
+     "label": "Set dinners",
      "group": "Eat"
     },
     {
      "slug": "roast",
-     "label": "Roast shop",
+     "label": "Roast",
      "group": "Eat"
     },
     {
      "slug": "rooms",
-     "label": "Private rooms",
+     "label": "Rooms",
      "group": "Come over"
     },
     {
@@ -1821,14 +1821,14 @@
      "group": "Come over"
     },
     {
-     "slug": "about",
-     "label": "About us",
-     "group": "The house"
-    },
-    {
      "slug": "visit",
      "label": "Find us",
      "group": "Come over"
+    },
+    {
+     "slug": "about",
+     "label": "Our story",
+     "group": "The house"
     },
     {
      "slug": "faq",
@@ -1842,7 +1842,7 @@
     },
     {
      "slug": "404",
-     "label": "404 error",
+     "label": "Page not found",
      "group": "Utility"
     }
    ],
@@ -1853,30 +1853,30 @@
    "format": "fragments",
    "tokens": {
     "colors": {
-     "primary": "#1f4a3f",
-     "secondary": "#efb9ae",
-     "text": "#2b211c",
-     "accent": "#b5301f",
-     "surface": "#fbf4ec",
-     "border": "#e4d4c5"
+     "primary": "#e2311d",
+     "secondary": "#cfe4d7",
+     "text": "#f4ecc2",
+     "accent": "#cf2a17",
+     "surface": "#070909",
+     "border": "#3a3f38"
     },
     "fonts": {
-     "head": "Chonburi",
-     "body": "Commissioner"
+     "head": "Yuji Boku",
+     "body": "Sofia Sans Semi Condensed"
     },
     "tok": {
+     "radius": "0px",
      "hlh": "1.1",
      "hw": "400",
      "hcase": "none",
-     "hls": "-.005em",
-     "h1": "76px",
-     "h2": "44px",
-     "h3": "25px",
-     "pad": "104px",
-     "ew": "600",
-     "stat": "var(--c-accent)",
-     "radius": "6px",
-     "fsb": "16.5px"
+     "hls": "0",
+     "h1": "140px",
+     "h2": "92px",
+     "h3": "30px",
+     "pad": "120px",
+     "ew": "400",
+     "stat": "var(--c-text)",
+     "fsb": "19px"
     }
    },
    "files": {

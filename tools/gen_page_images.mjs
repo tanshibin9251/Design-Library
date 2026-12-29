@@ -41,14 +41,16 @@ async function worker(t){let j;while(j=queue.shift()){
  if(spawnSync(tar,['-xf',zip,'-C',dir]).status){console.error('× 解压失败',j.slug);continue}
  const png=path.join(tmp,'png',j.slug);fs.mkdirSync(png,{recursive:true});const o={g:j.g,h:0,sec:{},pg:{}};let ok=true;
  const go=async p=>{await t.cmd('Page.navigate',{url:pathToFileURL(path.join(dir,p+'.html')).href});await sleep(500);await t.ev(READY)};
+ // 贴在画面底部的横条拍长图时会落在图中间，先藏起来（封面和手机画面不藏）
+ const bars=()=>t.ev(`[...document.querySelectorAll('body *')].forEach(e=>{if(getComputedStyle(e).position!=='fixed')return;const r=e.getBoundingClientRect();if(r.height&&r.height<160&&r.top>innerHeight/2)e.style.visibility='hidden'})`);
  const shot=async(name,y,h,w=1440,scale=SC)=>{const r=await t.cmd('Page.captureScreenshot',{format:'png',captureBeyondViewport:true,clip:{x:0,y,width:w,height:h,scale}});if(!r.data){ok=false;return 0}const b=Buffer.from(r.data,'base64');fs.writeFileSync(path.join(png,name+'.png'),b);return b.length};
  // 封面太小表示还没画出来（正常的封面 PNG 至少 40KB），等一下再拍
  for(let k=0;k<4;k++){await go('index');await sleep(k*900);const bad=await t.ev(`[...document.images].filter(i=>i.offsetParent&&!i.naturalWidth).length`);if(await shot('cover',0,900)>30000&&!bad)break;if(k===3){ok=false;console.warn('封面空白或有图片没载入',j.slug,bad)}}
- o.h=Math.min(await t.ev(`Math.ceil(document.documentElement.scrollHeight)`),5200);for(let y=0,k=0;y<o.h;y+=1200,k++)await shot('full-'+k,y,Math.min(1200,o.h-y));
+ await bars();o.h=Math.min(await t.ev(`Math.ceil(document.documentElement.scrollHeight)`),5200);for(let y=0,k=0;y<o.h;y+=1200,k++)await shot('full-'+k,y,Math.min(1200,o.h-y));
  const f=await t.ev(`(()=>{const f=[...document.querySelectorAll('footer')].filter(e=>e.offsetParent).pop();if(!f)return null;const r=f.getBoundingClientRect();return JSON.stringify([r.top+scrollY,r.height])})()`);
  if(f){const[y,h]=JSON.parse(f);if(h>80){o.sec.footer=Math.min(Math.round(h),1000);await shot('sec-footer',y,o.sec.footer)}}
- await t.cmd('Emulation.setDeviceMetricsOverride',PHONE);await sleep(400);await t.ev('scrollTo(0,0)');await sleep(150);await shot('phone',0,780,390,300/390);await t.cmd('Emulation.setDeviceMetricsOverride',DESK);
- for(const[k,L]of Object.entries(SECTIONS)){const p=L.find(s=>fs.existsSync(path.join(dir,s+'.html')));if(!p)continue;await go(p);const r=await t.ev(BODY);if(!r)continue;const[y,h]=JSON.parse(r);if(h>260){o.sec[k]=Math.min(Math.round(h),1000);o.pg[k]=p;await shot('sec-'+k,y,o.sec[k])}}
+ await t.cmd('Emulation.setDeviceMetricsOverride',PHONE);await sleep(400);await t.ev(`scrollTo(0,0);document.querySelectorAll('[style*="visibility: hidden"]').forEach(e=>{if(getComputedStyle(e).position==='fixed')e.style.visibility=''})`);await sleep(150);await shot('phone',0,780,390,300/390);await t.cmd('Emulation.setDeviceMetricsOverride',DESK);
+ for(const[k,L]of Object.entries(SECTIONS)){const p=L.find(s=>fs.existsSync(path.join(dir,s+'.html')));if(!p)continue;await go(p);await bars();const r=await t.ev(BODY);if(!r)continue;const[y,h]=JSON.parse(r);if(h>260){o.sec[k]=Math.min(Math.round(h),1000);o.pg[k]=p;await shot('sec-'+k,y,o.sec[k])}}
  if(ok){meta[j.slug]=o;console.log(++done+'/'+jobs.length,j.slug)}else console.error('× 没拍完整，保留旧图',j.slug)}}
 const N=Math.min(4,jobs.length),B=await Promise.all([...Array(N).keys()].map(launch));
 await Promise.all(B.map(async b=>worker(await b.tab())));

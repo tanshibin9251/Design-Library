@@ -1,100 +1,114 @@
-/* Hap Lok Lau: one table shared by every page. Preview and exported files use the same code. Nothing is sent. */
+/* Hap Lok Lau: the film on the first page, the waiter, the slip, the light boxes and the call sheet.
+   D = dishes (Chinese, English, HK$), SETS = the four posters, TEAS = teas, TEA = tea per person.
+   The slip and the chosen room stay in this browser. The booking form is a demonstration: nothing is sent. */
 (function(){
  'use strict';
- var U='https://images.unsplash.com/photo-',D=[{"id":"cucumber","en":"Smashed cucumber","zh":"拍黄瓜","c":"cold","rm":14,"p":"1788537330018-5bdc6ae1ff4c","r":"76,1068,1539,1552","k":0.86},{"id":"soup","en":"Sweetcorn and prawn soup","zh":"玉米虾仁羹","c":"soup","rm":32,"p":"1707013533606-62919aa3aa29","r":"1724,270,978,953"},{"id":"greens","en":"Garlic pea shoots","zh":"蒜蓉豆苗","c":"greens","rm":22,"p":"1780375578105-e4c938ce2c38","r":"580,1766,890,728","k":0.97},{"id":"celery","en":"Celery with roast pork","zh":"芹菜炒烧肉","c":"greens","rm":24,"p":"1780375578105-e4c938ce2c38","r":"2406,1989,822,728","k":0.95},{"id":"mapo","en":"Mapo tofu","zh":"麻婆豆腐","c":"fish","rm":22,"p":"1788537330018-5bdc6ae1ff4c","r":"1603,210,2302,2277","hot":1},{"id":"fish","en":"Sweet and sour fish","zh":"糖醋鱼片","c":"fish","rm":38,"p":"1537516803400-bf9d09ae3d2f","r":"6,1603,3841,3409"},{"id":"fishhead","en":"Chopped chilli fish head","zh":"剁椒鱼头","c":"fish","rm":58,"p":"1561282664-b780e60a3e7f","r":"1454,480,4728,4374","k":1.06,"hot":1},{"id":"pepperpork","en":"Twice-cooked pork","zh":"回锅肉","c":"wok","rm":28,"p":"1780375578105-e4c938ce2c38","r":"40,1267,876,674","k":0.96,"hot":1},{"id":"braised","en":"Black bean pork belly","zh":"豆豉红烧肉","c":"wok","rm":34,"p":"1780375578105-e4c938ce2c38","r":"1422,1908,998,836","k":0.97},{"id":"saltpork","en":"Sweet and sour pork","zh":"糖醋里脊","c":"wok","rm":28,"p":"1780375578105-e4c938ce2c38","r":"195,654,795,566","k":0.96},{"id":"chilli","en":"Chilli chicken","zh":"辣子鸡","c":"wok","rm":30,"p":"1704409043347-fb32f0b6bdcb","r":"2846,0,1559,1315","k":0.95,"hot":1,"cool":1},{"id":"duck","en":"Roast duck and char siu rice","zh":"烧鸭叉烧饭","c":"roast","rm":24,"p":"1785899578127-f3883106c735","r":"293,0,2833,2711","k":0.98,"one":1},{"id":"chicken","en":"Two-chicken rice","zh":"双拼鸡饭","c":"roast","rm":22,"p":"1785899578127-f3883106c735","r":"1451,2738,2820,2929","k":0.98,"one":1},{"id":"jade","en":"Jade dumplings","zh":"翡翠饺","c":"basket","rm":18,"p":"1707013533606-62919aa3aa29","r":"545,721,1191,1153","k":0.94,"one":1},{"id":"crystal","en":"Four-colour dumplings","zh":"四喜蒸饺","c":"basket","rm":18,"p":"1707013533606-62919aa3aa29","r":"1680,1329,990,1041","k":0.9,"one":1},{"id":"buns","en":"Soup dumplings","zh":"小笼包","c":"basket","rm":20,"p":"1704409043347-fb32f0b6bdcb","r":"1982,1446,1784,1784","k":0.95,"one":1,"cool":1},{"id":"noodles","en":"Wok-fried flat noodles","zh":"干炒河粉","c":"noodles","rm":20,"p":"1704409043347-fb32f0b6bdcb","r":"3888,2320,1690,1615","k":0.96,"cool":1},{"id":"tarts","en":"Egg tarts","zh":"葡式蛋挞","c":"sweet","rm":15,"p":"1637273483570-10e72651892e","r":"202,1418,3021,3021","k":0.86,"one":1}],SETS={"2":["greens","fish","mapo"],"4":["greens","fish","buns","braised","cucumber"],"6":["greens","fish","jade","saltpork","soup","cucumber","fishhead"],"8":["greens","fish","buns","braised","cucumber","mapo","jade","soup"],"10":["greens","fish","jade","braised","cucumber","mapo","buns","celery","saltpork","fishhead"]},KEY='hl-table-v1',S={n:6,ids:SETS[6].slice()},MAX=10;
- var by={};D.forEach(function(d){by[d.id]=d});
- var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
- function load(){try{var v=JSON.parse(localStorage.getItem(KEY));if(v&&v.n>=1&&v.n<=12&&Array.isArray(v.ids)){S.n=v.n|0;S.ids=v.ids.filter(function(x,i,a){return by[x]&&a.indexOf(x)===i}).slice(0,MAX)}}catch(e){}}
- function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
- function size(){return S.n<=4?['small',1]:S.n<=7?['medium',1.5]:['large',2]}
- function cost(d){return Math.round(d.rm*(d.one?1:size()[1]))}
- function sum(){return S.ids.reduce(function(a,x){return a+cost(by[x])},0)}
- function pic(d,w){return '<img'+(d.cool?' class="cool"':'')+' src="'+U+d.p+'?rect='+d.r+'&w='+w+'&h='+w+'&fit=scale&auto=format&q=75" alt="" draggable="false">'}
- /* plates keep clear of each other: the ring shrinks its plates as it fills up */
- function place(n){var c=n>6?1:0,m=n-c,s=Math.sin(Math.PI/Math.max(m,2)),d=Math.min(24,58*s/(1+s)),R=n===1?0:29.2-d/2,o=[];for(var i=0;i<m;i++)o.push([360/m*i,R,d*.97]);if(c)o.push([0,0,Math.min(22,2*(R-d/2)*.95)]);return o}
- function draw(el,fresh){
-  var seats=el.querySelector('.tb-s'),box=el.querySelector('.tb-d'),h='';
-  if(seats.childElementCount!==S.n){for(var i=0;i<S.n;i++)h+='<i style="--t:'+(360/S.n*i).toFixed(1)+'deg;animation-delay:'+i*25+'ms"></i>';seats.innerHTML=h}
-  var P=place(S.ids.length),old={};[].forEach.call(box.children,function(c){old[c.dataset.id]=c});
-  S.ids.forEach(function(id,i){var d=by[id],p=old[id];delete old[id];if(!p){p=document.createElement('span');p.className='pl'+(fresh?'':' new');p.dataset.id=id;p.innerHTML='<span>'+d.zh+pic(d,320)+'</span>';box.appendChild(p)}
-   p.style.setProperty('--t',P[i][0].toFixed(1)+'deg');p.style.setProperty('--r',P[i][1].toFixed(2));p.style.setProperty('--s',(P[i][2]*(d.k||1)).toFixed(2))});
-  for(var k in old)old[k].remove();
-  el.setAttribute('aria-label','Round table for '+S.n+', seen from above, with '+S.ids.map(function(x){return by[x].en}).join(', ')+'. Left and right arrow keys turn it.');
- }
- function advice(){
-  var n=S.n,c=S.ids.length,D2=S.ids.map(function(x){return by[x]}),hot=D2.filter(function(d){return d.hot}).length,has=function(k){return D2.some(function(d){return d.c===k})},a=[];
-  if(!c)return ['The table is empty. Start with something green and something to share.'];
-  if(c>=MAX)a.push('Ten plates is all the turntable holds.');
-  if(c<Math.min(n,8)){var m=Math.min(n,8)-c;a.push('For '+n+(n===1?' person':' people')+' we would add '+(m===1?'one more dish.':m+' more dishes.'))}
-  else if(c>n+3)a.push('That is a lot of food for '+n+'. We can pack what is left.');
-  if(!has('greens'))a.push('Nothing green yet.');
-  if(hot>2)a.push(hot+' of these are spicy.');
-  if(n>=8&&!has('soup'))a.push('Big tables usually start with soup.');
-  if(!a.length)a.push('Good table. Enough to share, not too much to carry home.');return a}
- function render(fresh){
-  var q=function(s){return [].slice.call(document.querySelectorAll(s))},t=sum(),sz=size()[0];
-  q('[data-hl-table]').forEach(function(e){draw(e,fresh)});
-  q('[data-hl-list]').forEach(function(e){var edit=e.dataset.hlList==='edit';e.innerHTML=S.ids.length?S.ids.map(function(x){var d=by[x];return '<li><span class="hl-pt">'+pic(d,100)+'</span><b>'+d.en+'<span class="hl-zh" lang="zh">'+d.zh+'</span></b><em>RM '+cost(d)+'</em>'+(edit?'<button type="button" data-hl-off="'+x+'" aria-label="Take off '+d.en+'">Take off</button>':'')+'</li>'}).join(''):'<li>No dishes yet.</li>'});
-  q('[data-hl-total]').forEach(function(e){e.textContent='RM '+t});
-  q('[data-hl-each]').forEach(function(e){e.textContent=S.ids.length?'About RM '+Math.round(t/S.n)+' each, '+sz+' plates':''});
-  q('[data-hl-n]').forEach(function(e){e.textContent=S.n});q('[data-hl-count]').forEach(function(e){e.textContent=S.ids.length+(S.ids.length===1?' dish':' dishes')});
-  q('[data-hl-people]').forEach(function(e){if(document.activeElement!==e)e.value=S.n});
-  q('[data-hl-size]').forEach(function(e){e.checked=+e.value===S.n});
-  q('[data-hl-say]').forEach(function(e){var h=advice().map(function(x){return '<li>'+x+'</li>'}).join('');if(e.innerHTML!==h)e.innerHTML=h});
-  q('[data-hl-add]').forEach(function(e){var on=S.ids.indexOf(e.dataset.hlAdd)>=0;e.setAttribute('aria-pressed',on);e.querySelector('span').textContent=on?'On the table':'Add'});
-  q('[data-hl-step]').forEach(function(e){e.disabled=e.dataset.hlStep<0?S.n<=1:S.n>=12});
- }
- function set(f){f();save();render()}
- function toggle(id){var i=S.ids.indexOf(id);if(i>=0)S.ids.splice(i,1);else if(S.ids.length<MAX)S.ids.push(id)}
- /* turn the table by hand */
- function spin(el){
-  var a=0,v=0,last=null,raf=0,at=0;
-  function put(){el.style.setProperty('--a',a.toFixed(2)+'deg')}
-  function ang(e){var r=el.getBoundingClientRect();return Math.atan2(e.clientY-r.top-r.height/2,e.clientX-r.left-r.width/2)*180/Math.PI}
-  function run(){raf=0;if(last!==null)return;a+=v;v*=.955;put();if(Math.abs(v)>.03)raf=requestAnimationFrame(run)}
-  function kick(x){v=x;if(calm){a+=x*18;v=0;put();return}if(!raf)raf=requestAnimationFrame(run)}
-  el.addEventListener('pointerdown',function(e){if(e.button)return;last=ang(e);at=e.timeStamp;v=0;el.setPointerCapture(e.pointerId);el.classList.add('drag')});
-  el.addEventListener('pointermove',function(e){if(last===null)return;var n=ang(e),d=n-last;if(d>180)d-=360;if(d<-180)d+=360;a+=d;v=v*.5+d/Math.max(6,e.timeStamp-at)*16*.5;last=n;at=e.timeStamp;put()});
-  function up(){if(last===null)return;last=null;el.classList.remove('drag');v=Math.max(-14,Math.min(14,v));if(calm)v=0;else kick(v)}
-  el.addEventListener('pointerup',up);el.addEventListener('pointercancel',up);
-  el.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();kick(e.key==='ArrowRight'?2.2:-2.2)}});
-  /* one small turn when it first comes into view, so people see that it moves */
-  if(!calm&&window.IntersectionObserver){var o=new IntersectionObserver(function(x){if(x[0].isIntersecting){o.disconnect();kick(2.6)}},{threshold:.4});o.observe(el)}
- }
- /* the menu opens like a book; "Show as a list" gives the plain pages */
- function book(B){
-  var W=B.closest('[data-hl-book]'),nav=W.querySelector('.bk-n'),P=[].slice.call(B.children),one=null,at=0,leaf=[],tabs=[],flat=false,lt=W.querySelector('[data-hl-flat]');
-  P.forEach(function(p,i){if(!p.dataset.tab)return;var b=document.createElement('button');b.type='button';b.textContent=p.dataset.tab;b.onclick=function(){go(one?i:Math.ceil(i/2))};nav.insertBefore(b,lt);tabs.push([b,i])});
-  function clear(){leaf.forEach(function(l){while(l.firstChild)B.appendChild(l.firstChild)});leaf.forEach(function(l){l.remove()});leaf=[];P.forEach(function(p){B.appendChild(p);p.classList.remove('bk');p.inert=false;p.removeAttribute('aria-hidden')})}
-  function build(){if(flat||!W.clientWidth)return;var o=W.clientWidth<980;if(o===one&&leaf.length)return;var pg=one===null?0:one?at:Math.max(0,at*2-1);one=o;clear();W.classList.add('bk-on');W.classList.toggle('bk-one',o);
-   for(var i=0;i<P.length;i+=o?1:2){var f=document.createElement('div');f.className='bk-f';f.appendChild(P[i]);if(!o){P[i+1].classList.add('bk');f.appendChild(P[i+1])}B.appendChild(f);leaf.push(f);(function(n){f.addEventListener('click',function(e){if(e.target.closest('button,a'))return;go(at>n?n:n+1)})})(leaf.length-1)}
-   at=o?pg:Math.ceil(pg/2);paint(at)}
-  function paint(prev){var n=leaf.length;leaf.forEach(function(l,i){var t=i<at,mv=i>=Math.min(prev,at)&&i<Math.max(prev,at);l.classList.toggle('t',t);l.style.zIndex=mv?n*2-Math.abs(i-(at>prev?prev:prev-1)):t?i+1:n-i;clearTimeout(l.z);if(mv)l.z=setTimeout(function(){l.style.zIndex=t?i+1:n-i},1000)});
-   B.classList.toggle('shut',!one&&at===0);B.classList.toggle('end',!one&&at===n);
-   P.forEach(function(p,i){var see=one?i===at:i===at*2||i===at*2-1;p.inert=!see;p.setAttribute('aria-hidden',!see)});
-   var c=0;tabs.forEach(function(t,k){if(t[1]<=(one?at:at*2))c=k});tabs.forEach(function(t,k){if(k===c)t[0].setAttribute('aria-current','true');else t[0].removeAttribute('aria-current')})}
-  function go(n){n=Math.max(0,Math.min(one?P.length-1:P.length/2,n));if(n===at)return;var p=at;at=n;paint(p)}
-  lt.addEventListener('click',function(){flat=!flat;lt.textContent=flat?'Show as a book':'Show as a list';if(flat){clear();W.classList.remove('bk-on','bk-one');B.classList.remove('shut','end')}else{at=0;one=null;build()}tabs.forEach(function(t){t[0].hidden=flat})});
-  W.addEventListener('keydown',function(e){if(flat||e.target.closest('input,select'))return;if(e.key==='ArrowRight'){go(at+1);e.preventDefault()}if(e.key==='ArrowLeft'){go(at-1);e.preventDefault()}});
-  if(window.ResizeObserver)new ResizeObserver(build).observe(W);else addEventListener('resize',build);build();
- }
- function open(){var d=new Date(),h=d.getHours()+d.getMinutes()/60,tue=d.getDay()===2,o=!tue&&(h>=11&&h<15||h>=17.5&&h<22.5);[].forEach.call(document.querySelectorAll('[data-hl-open]'),function(e){e.textContent=tue?'Closed on Tuesdays':o?(h<15?'Open until 3:00 pm':'Open until 10:30 pm'):h<11?'Opens at 11:00 am':h<17.5?'Opens again at 5:30 pm':'Closed for tonight'})}
- function start(){
-  /* a plate without its photo shows the Chinese name instead of a broken picture */
-  function gone(i){if(i.closest&&i.closest('.pl,.hl-pt'))i.remove()}
-  document.addEventListener('error',function(e){if(e.target.tagName==='IMG')gone(e.target)},true);[].forEach.call(document.images,function(i){if(i.complete&&i.src&&!i.naturalWidth&&i.loading!=='lazy')gone(i)});
-  load();render(true);open();
-  [].forEach.call(document.querySelectorAll('[data-hl-table]'),spin);[].forEach.call(document.querySelectorAll('.bk-b'),book);
-  document.addEventListener('click',function(e){var t;
-   if(t=e.target.closest('[data-hl-add]'))set(function(){toggle(t.dataset.hlAdd)});
-   else if(t=e.target.closest('[data-hl-off]')){var L=t.closest('[data-hl-list]');set(function(){toggle(t.dataset.hlOff)});var b=L.querySelector('button');if(b)b.focus()}
-   else if(t=e.target.closest('[data-hl-step]'))set(function(){S.n=Math.max(1,Math.min(12,S.n+ +t.dataset.hlStep))});
-   else if(t=e.target.closest('[data-hl-set]'))set(function(){S.n=+t.dataset.hlSet;S.ids=SETS[S.n].slice()});
-   else if(t=e.target.closest('[data-hl-clear]'))set(function(){S.ids=[]});
-   else if(t=e.target.closest('[data-hl-cat]')){var k=t.dataset.hlCat,W=t.closest('[data-hl-shelf]');[].forEach.call(W.querySelectorAll('[data-hl-cat]'),function(b){b.setAttribute('aria-pressed',b===t)});[].forEach.call(W.querySelectorAll('[data-c]'),function(c){c.hidden=k!=='all'&&c.dataset.c!==k})}
-   var m=document.querySelector('.hl-m[open]');if(m&&(!e.target.closest('.hl-m')||e.target.closest('.hl-m a')))m.open=false});
-  document.addEventListener('change',function(e){if(e.target.matches('[data-hl-size]'))set(function(){S.n=+e.target.value;S.ids=SETS[S.n].slice()});else if(e.target.matches('[data-hl-people]'))set(function(){S.n=Math.max(1,Math.min(12,Math.round(+e.target.value)||1));e.target.value=S.n})});
-  document.addEventListener('keydown',function(e){var m=document.querySelector('.hl-m[open]');if(e.key==='Escape'&&m){m.open=false;m.querySelector('summary').focus()}});
- }
- if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+ var D={"hargow":["蝦餃","Prawn dumplings",42],"siumai":["燒賣","Siu mai",38],"bao":["叉燒包","Char siu buns",36],"cheung":["腸粉","Rice noodle rolls",40],"turnip":["蘿蔔糕","Turnip cake, fried",34],"feet":["豉汁鳳爪","Chicken feet, black bean",38],"ribs":["排骨","Spare ribs",38],"lotus":["糯米雞","Sticky rice in lotus leaf",46],"custard":["流沙包","Salted egg custard buns",38],"goose":["燒鵝","Roast goose, half",260],"charsiu":["叉燒","Char siu",118],"siuyuk":["燒腩仔","Crispy pork belly",128],"poached":["白切雞","Poached chicken, half",148],"legrice":["油雞髀飯","Soy chicken leg on rice",72],"double":["雙拼飯","Two roasts on rice",78],"hofun":["乾炒牛河","Beef and flat noodles",98],"squid":["椒鹽魷魚","Salt and pepper squid",108],"gulo":["咕嚕肉","Sweet and sour pork",108],"peas":["蒜蓉炒豆苗","Pea shoots, garlic",98],"clams":["豉椒炒蜆","Clams, black bean and chilli",118],"sausage":["臘味煲仔飯","Cured sausage and duck",128],"chickpot":["滑雞冬菇煲仔飯","Chicken and mushroom",118],"seapot":["海鮮煲仔飯","Squid, prawn and spring onion",138],"redbean":["紅豆沙","Red bean soup",32],"sesame":["芝麻糊","Black sesame soup",34],"mango":["楊枝甘露","Mango, pomelo and sago",42]},SETS={"two":[2,{"charsiu":1,"peas":1,"chickpot":1,"redbean":2}],"four":[4,{"goose":1,"hofun":1,"gulo":1,"peas":1,"mango":4}],"six":[6,{"goose":2,"squid":1,"clams":1,"peas":2,"seapot":2,"redbean":6}],"ten":[10,{"goose":2,"siuyuk":2,"poached":2,"squid":2,"clams":2,"peas":2,"hofun":2,"sausage":2,"mango":10}]},TEAS={"puer":["普洱","Pu’er"],"tik":["鐵觀音","Iron Goddess oolong"],"jas":["香片","Jasmine"],"guk":["菊花","Chrysanthemum"]},TEA=18;
+ var d=document,calm=matchMedia('(prefers-reduced-motion:reduce)').matches,mem={};
+ function one(s,h){return (h||d).querySelector(s)}function all(s,h){return [].slice.call((h||d).querySelectorAll(s))}
+ function get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return mem[k]||null}}
+ function put(k,v){mem[k]=v;try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+ function seen(e){return e&&e.offsetParent!==null||e&&e.getClientRects().length>0}
+ function pair(z,e){return '<b lang="zh-Hant">'+z.split('，').map(function(x,i,a){return '<span class="hl-cl">'+x+(i<a.length-1?'，':'')+'</span>'}).join('')+'</b><i>'+e+'</i>'}
+ function money(n){return n.toLocaleString('en-US')}
+ function onsize(el,f){if(window.ResizeObserver)new ResizeObserver(f).observe(el);else addEventListener('resize',f)}
+ function onscroll(el,f){var t=0;addEventListener('scroll',function(){if(!t&&seen(el)){t=1;requestAnimationFrame(function(){t=0;f()})}},{passive:true});onsize(el,f);f()}
+ /* ---- the slip: n = people, d = dishes, tea, from = the line the waiter opens with */
+ var S=get('hl-slip')||{n:2,d:{},tea:'puer'};
+ function has(){return Object.keys(S.d).length>0}
+ function sum(){return Object.keys(S.d).reduce(function(a,k){return a+D[k][2]*S.d[k]},0)}
+ function save(){put('hl-slip',S);draw()}
+ function qty(k,v){if(v>0)S.d[k]=Math.min(20,v);else delete S.d[k];save()}
+ function draw(){
+  var c=Object.keys(S.d).reduce(function(a,k){return a+S.d[k]},0);
+  all('[data-hl-count]').forEach(function(e){e.hidden=!c;one('[data-n]',e).textContent=c});
+  all('[data-hl-add]').forEach(function(b){var q=S.d[b.getAttribute('data-hl-add')]||0;b.classList.toggle('on',q>0);one('[data-q]',b).textContent=q?'×'+q:''});
+  all('[data-hl-slip]').forEach(function(h){var ed=h.getAttribute('data-hl-slip')==='edit',f=d.activeElement&&h.contains(d.activeElement)?d.activeElement.getAttribute('data-f'):'';
+   if(!ed)h.hidden=!has();
+   var t='<div class="h"><b lang="zh-Hant">合樂樓</b><span lang="zh-Hant">落單紙</span></div>';
+   if(ed)t+='<ul><li><div><b lang="zh-Hant">人數</b><small>People</small></div>'+step('n',S.n,'person')+'<span></span></li></ul>';
+   t+=has()?'<ul>'+Object.keys(S.d).map(function(k){var x=D[k];return '<li><div><b lang="zh-Hant">'+x[0]+'</b><small>'+x[1]+'</small></div>'+(ed?step(k,S.d[k],x[1]):'<span class="q"><span>×'+S.d[k]+'</span></span>')+'<span>'+money(x[2]*S.d[k])+'</span></li>'}).join('')+'</ul>':'<p class="m">Nothing on the slip yet. Add a dish below, or start the order again.</p>';
+   t+='<div class="t"><span style="text-align:left"><span lang="zh-Hant">'+TEAS[S.tea][0]+'</span> '+TEAS[S.tea][1]+' tea for '+S.n+'</span><span>'+money(TEA*S.n)+'</span></div><div class="t s"><span lang="zh-Hant" style="text-align:left">埋單</span><span>HK$ '+money(sum()+TEA*S.n)+'</span></div><div class="t"><span style="text-align:left">Each, more or less</span><span>'+money(Math.round((sum()+TEA*S.n)/S.n))+'</span></div>';
+   h.innerHTML=t;if(f){var b=one('[data-f="'+f+'"]',h);if(b)b.focus()}});
+  if(room)room()}
+ function step(k,v,n){return '<span class="q"><button type="button" data-f="-'+k+'" data-d="-1" data-k="'+k+'" aria-label="One less, '+n+'">−</button><span>'+v+'</span><button type="button" data-f="+'+k+'" data-d="1" data-k="'+k+'" aria-label="One more, '+n+'">+</button></span>'}
+ var room=null,open=null;
+ d.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-hl-add],[data-hl-slip] button,[data-hl-set],[data-hl-room],[data-hl-copy]');if(!b)return;
+  if(b.hasAttribute('data-hl-add')){var k=b.getAttribute('data-hl-add');S.from='';qty(k,(S.d[k]||0)+1)}
+  else if(b.hasAttribute('data-k')){var j=b.getAttribute('data-k'),v=+b.getAttribute('data-d');if(j==='n'){S.n=Math.max(1,Math.min(14,S.n+v));save()}else qty(j,(S.d[j]||0)+v)}
+  else if(b.hasAttribute('data-hl-set')){var s=SETS[b.getAttribute('data-hl-set')];S={n:s[0],d:JSON.parse(JSON.stringify(s[1])),tea:'puer',from:'set'};save();if(open)open()}
+  else if(b.hasAttribute('data-hl-room'))put('hl-room',b.getAttribute('data-hl-room')),draw();
+  else{var t=b.getAttribute('data-hl-copy'),ok=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy the address'},2500)},no=function(){var x=d.createElement('textarea');x.value=t;d.body.appendChild(x);x.select();try{d.execCommand('copy');ok()}catch(z){}x.remove()};if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok,no);else no()}});
+ /* ---- contents: Escape closes it */
+ function toc(){var t=one('.hl-toc');if(t)d.addEventListener('keydown',function(e){if(e.key==='Escape'&&t.open){t.open=false;one('summary',t).focus()}})}
+ /* ---- the film: one screen, the scroll cuts from shot to shot */
+ function film(){var f=one('[data-hl-film]');if(!f)return;
+  var g=one('.hl-grain',f),c=d.createElement('canvas'),x,q,i;c.width=c.height=220;x=c.getContext('2d');q=x.createImageData(220,220);for(i=0;i<q.data.length;i+=4){q.data[i]=q.data[i+1]=q.data[i+2]=Math.random()*255;q.data[i+3]=255}x.putImageData(q,0,0);g.style.backgroundImage='url('+c.toDataURL()+')';
+  var H=all('.hl-shot',f),W=H.map(function(s){return +(s.getAttribute('data-w')||1)}),T=W.reduce(function(a,b){return a+b},0),now=-1;if(calm)return;f.classList.add('live');f.style.height='calc('+T*92+'vh + 100vh)';
+  function cut(){var r=f.getBoundingClientRect(),h=innerHeight;if(!r.height)return;var k=Math.max(0,Math.min(.9999,-r.top/(r.height-h)))*T,i=0;while(k>=W[i]){k-=W[i];i++}var p=k/W[i],s=H[i];
+   if(i!==now){H.forEach(function(e,j){e.classList.toggle('on',j===i)});now=i}
+   if(i===0)s.style.setProperty('--p',Math.max(0,Math.min(1,(p-.25)/.6)));
+   var L=all('.hl-sub',s),n=Math.min(L.length-1,Math.floor(p*L.length));L.forEach(function(e,j){e.classList.toggle('on',j===n)});
+   if(!calm)s.style.setProperty('--z',(1.015+p*(+s.getAttribute('data-z')||.07)).toFixed(4))}
+  onscroll(f,cut);addEventListener('resize',cut);
+  /* step printing: the taxi moves in held, smeared frames */
+  var cv=one('canvas',f),im=one('.hl-open img',f);if(!cv||calm)return;var y=cv.getContext('2d'),n=0;
+  function run(){if(now!==0||d.hidden||!cv.clientWidth||!im.complete||!im.naturalWidth)return;var w=cv.width=Math.min(1600,cv.clientWidth),h=cv.height=Math.round(w*cv.clientHeight/cv.clientWidth)||1,z=Math.max(w/im.naturalWidth,h/im.naturalHeight)*1.22,iw=im.naturalWidth*z,ih=im.naturalHeight*z,fx=innerWidth<701?.5:.86;n++;
+   var base=(w-iw)*fx+w*.045*((n%26)/26-.5)*1.2;y.globalAlpha=1;y.drawImage(im,base,(h-ih)*.5,iw,ih);for(var e=1;e<5;e++){y.globalAlpha=.34/e;y.drawImage(im,base+w*.014*e*(1+.4*Math.sin(n*1.7)),(h-ih)*.5+Math.sin(n*2.3+e)*1.5,iw,ih)}}
+  if(im.complete)run();else im.addEventListener('load',run);setInterval(run,125)}
+ /* ---- menu: the still follows the section */
+ function menu(){var P=one('[data-hl-pic]');if(!P)return;P.classList.add('js');var R=all('[data-hl-s]');function show(n){all('img',P).forEach(function(m){m.classList.toggle('on',m.getAttribute('data-n')===n)})}
+  function mid(){var y=innerHeight*(innerWidth<701?.62:.5),b=R[0];R.forEach(function(e){var r=e.firstElementChild.getBoundingClientRect();if(r.height&&r.top<y)b=e});show(b.getAttribute('data-hl-s'))}onscroll(R[0].parentNode,mid)}
+ /* ---- the waiter */
+ var Q={
+  n:function(){return ['hand','幾位？','How many of you?',[1,2,3,4,5,6,8,10].map(function(n){return [n,'',function(s){s.n=n;return 'when'},'num']})]},
+  when:function(s){return ['tables',s.n===1?'一個人，坐窗邊吧。':'喝茶，還是吃飯？',s.n===1?'Just you? Take the window. Dim sum, or dinner?':'Dim sum, or dinner?',[['喝茶','Dim sum, until four',function(){return 'dim'}],['吃飯','Dinner, from half past five',function(){return 'roast'}]]]},
+  dim:function(s){return ['steamers','蒸籠到了，要什麼？','The baskets are here. Take as many as you like.',['hargow','siumai','feet','cheung','lotus','custard'],'green',Math.ceil(s.n/3)]},
+  roast:function(s){return ['geese','燒鵝還剩三隻，先留半隻？','Three geese left. Shall I put some aside?',[['燒鵝','Goose, '+(s.n>3?'a whole one':'half'),function(s){s.d.goose=s.n>3?2:1;return 'wok'}],['叉燒','Char siu',function(s){s.d.charsiu=Math.ceil(s.n/4);return 'wok'}],['白切雞','Poached chicken, half',function(s){s.d.poached=Math.ceil(s.n/5);return 'wok'}],['不要燒味','No roast tonight',function(){return 'wok'}]]]},
+  wok:function(s){return ['wok','熱的呢？','And from the wok? Take as many as you like.',['hofun','gulo','squid','clams'],'green',Math.ceil(s.n/5)]},
+  green:function(s){return ['profile','沒有青菜，你媽會知道的。','No greens? Your mother will hear about it.',[['好，炒豆苗','Fine. Pea shoots, garlic',function(s){s.d.peas=Math.ceil(s.n/5);return s.w}],['真的不要','Let her',function(s){s.g=1;return s.w}]]]},
+  rice:function(s){return ['claypot',s.g?'好，我不說。飯呢？':'煲仔飯要等，現在落單？',s.g?'Then I will say nothing. What about rice?':'Claypot rice takes 25 minutes. Shall I send it in now?',[['臘味','Cured sausage and duck',pot('sausage')],['滑雞冬菇','Chicken and mushroom',pot('chickpot')],['海鮮','Squid and prawn',pot('seapot')],['不要飯','No rice',function(){return 'tea'}]]]},
+  tea:function(){return ['teapot','喝什麼茶？','Which tea?',Object.keys(TEAS).map(function(k){return [TEAS[k][0],TEAS[k][1],function(s){s.tea=k;return 'end'}]})]}};
+ function pot(k){return function(s){s.d[k]=Math.ceil(s.n/4);return 'tea'}}
+ function waiter(){var h=one('[data-hl-talk]'),end=one('[data-hl-end]');if(!h)return;var A=one('[data-as]',h),line=one('[data-line]',h),back=one('[data-back]',h),B=[],s,cur;
+  function ask(k,quiet){cur=k;var q=Q[k](s),multi=typeof q[3][0]==='string';h.classList.toggle('first',k==='n');one('h1',h).hidden=k!=='n';
+   all('[data-k]',h).forEach(function(e){e.classList.toggle('on',e.getAttribute('data-k')===q[0])});line.innerHTML=pair(q[1],q[2]);back.hidden=!B.length;A.innerHTML='';
+   function btn(z,e,f,c){var b=d.createElement('button');b.type='button';if(c)b.className=c;b.innerHTML='<b lang="zh-Hant">'+z+'</b>'+(e?'<span>'+e+'</span>':'');b.onclick=function(){f(b)};A.appendChild(b);return b}
+   function next(f){return function(){var o=JSON.stringify(s);var to=f(s);B.push([cur,o]);if(to==='end')done();else ask(to)}}
+   if(multi){q[3].forEach(function(id){var b=btn(D[id][0].replace('豉汁',''),D[id][1]+', '+D[id][2],function(b){if(s.d[id])delete s.d[id];else s.d[id]=q[5];b.setAttribute('aria-pressed',!!s.d[id])});b.setAttribute('aria-pressed',!!s.d[id])});btn('就這些','That will do',next(function(s){s.w=k==='dim'?'tea':'rice';return q[4]}),'done')}
+   else q[3].forEach(function(o){btn(o[0],o[1],next(o[2]),o[3])});
+   if(!quiet)line.focus({preventScroll:true})}
+  function start(quiet){s={n:2,d:{},tea:'puer'};B=[];h.hidden=false;end.hidden=true;ask('n',quiet)}
+  function done(){S={n:s.n,d:s.d,tea:s.tea,from:'talk'};save();open();scrollTo(0,0)}
+  open=function(){var L={talk:['我重複一次。','Let me read that back.'],set:['這桌，廚房很熟。','The kitchen knows this one by heart.']}[S.from]||['剛才點的，還在。','What you ordered is still here.'];h.hidden=true;end.hidden=false;one('[data-l1]',end).textContent=L[0];one('[data-l2]',end).textContent=L[1]};
+  back.onclick=function(){var b=B.pop();if(b){s=JSON.parse(b[1]);ask(b[0])}};
+  one('[data-hl-again]').onclick=function(){S={n:2,d:{},tea:'puer'};save();start();scrollTo(0,0)};
+  one('[data-hl-more]').onchange=function(){if(this.value){qty(this.value,(S.d[this.value]||0)+1);this.value=''}};
+  var was=has();if(was)open();else start(1);
+  /* a dish added on the menu page brings the slip back */
+  var old=draw;draw=function(){old();if(has()&&!seen(h)&&!seen(end)&&end.hidden)open()}}
+ /* ---- light boxes */
+ function boxes(){var h=one('[data-hl-boxes]');if(!h)return;var r=one('input',h),o=one('output',h);function tm(v){v=v%24;return Math.floor(v)+':'+(v%1?'30':'00')}
+  function lit(){var v=+r.value;o.textContent=tm(v);r.setAttribute('aria-valuetext',tm(v));all('article',h).forEach(function(b){var a=+b.getAttribute('data-a'),z=+b.getAttribute('data-z'),on=v>=a&&v<z;b.classList.toggle('off',!on);one('[data-st]',b).textContent=on?'Ready now, gone by '+tm(z):v<a?'Not ready until '+tm(a):'Gone since about '+tm(z)})}
+  try{var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Hong_Kong',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date()).split(':'),t=+p[0]%24+(+p[1]>=30?.5:0);if(t<1)t+=24;if(t>=11)r.value=t}catch(e){}
+  r.addEventListener('input',lit);lit()}
+ /* ---- the call sheet */
+ function sheet(){var f=one('[data-hl-form]');if(!f)return;var w=one('[data-w]',f),E=f.elements,t=new Date();function iso(x){return x.getFullYear()+'-'+('0'+(x.getMonth()+1)).slice(-2)+'-'+('0'+x.getDate()).slice(-2)}
+  E.date.min=iso(t);t.setDate(t.getDate()+1);if(t.getDay()===2)t.setDate(t.getDate()+1);E.date.value=iso(t);
+  function check(){var n=+E.people.value,r=E.room.value,x=E.date.value?new Date(E.date.value+'T12:00'):null,h=E.time.value.split(':'),v=(+h[0]||24)+h[1]/60,m=[],b=0;
+   if(x&&x.getDay()===2){m.push('We are closed on Tuesdays. Any other day.');b=1}
+   if(r==='red'&&(n<8||n>14)){m.push('The Red room is for 8 to 14.');b=2}if(r==='moon'&&(n<4||n>8)){m.push('The Moon room is for 4 to 8.');b=2}if(r==='hall'&&n>10){m.push('For more than ten, take the Red room.');b=2}
+   if(v>=16&&v<17.5)m.push('Between four and half past five there is only tea and roast on rice.');
+   if(S.d.goose&&v<17)m.push('There is goose on your slip, and the goose is not ready before five.');
+   if(v>=16&&['hargow','siumai','bao','cheung','turnip','feet','ribs','lotus','custard'].some(function(k){return S.d[k]}))m.push('There is dim sum on your slip, and it stops at four.');
+   E.date.setCustomValidity(b===1?m[0]:'');E.people.setCustomValidity(b===2?m[m.length-1]:'');w.hidden=!m.length;w.textContent=m.join(' ')}
+  var last='';room=function(){var r=get('hl-room'),k=r+'|'+S.n+'|'+has();if(k!==last){last=k;if(r)E.room.value=r;if(has())E.people.value=Math.min(14,S.n)}check()};
+  f.addEventListener('input',check);f.addEventListener('change',check);room()}
+ /* ---- 1968 opens out into now */
+ function wide(){var h=one('[data-hl-wide]');if(!h)return;var b=h.firstElementChild;if(calm){b.style.setProperty('--k',1);return}onscroll(h,function(){var r=h.getBoundingClientRect();if(!r.height)return;var k=Math.max(0,Math.min(1,(-r.top/(r.height-innerHeight)-.08)/.62));b.style.setProperty('--k',(k*k*(3-2*k)).toFixed(4))})}
+ /* ---- four minutes on foot */
+ function walk(){var h=one('[data-hl-walk]');if(!h)return;var o=one('[data-tc]',h),L=all('li',h);function z(n){return ('0'+Math.floor(n)).slice(-2)}
+  onscroll(h,function(){var y=innerHeight*.5,P=L.map(function(e){var r=one('figure',e).getBoundingClientRect();return [r.top+r.height/2,+e.getAttribute('data-t')]}),t=0;y=Math.min(y,P[0][0]+pageYOffset);if(P[0][0]<y){t=P[P.length-1][1];for(var i=0;i<P.length-1;i++)if(P[i][0]<y&&P[i+1][0]>=y){t=P[i][1]+(P[i+1][1]-P[i][1])*(y-P[i][0])/(P[i+1][0]-P[i][0]);break}}o.textContent='00:'+z(t/60)+':'+z(t%60)+':'+z(t%1*25)})}
+ function start(){toc();film();menu();waiter();boxes();sheet();wide();walk();draw()}
+ if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',start);else start();
 })();

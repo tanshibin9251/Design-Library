@@ -496,12 +496,12 @@
   }
  },
  "hap-lok": {
-  "v": "e3eff1d6",
-  "h": 4331,
+  "v": "104dd5fe",
+  "h": 5200,
   "sec": {
-   "footer": 483,
-   "price": 748,
-   "faq": 794,
+   "footer": 962,
+   "price": 1000,
+   "faq": 1000,
    "contact": 1000
   },
   "pg": {
