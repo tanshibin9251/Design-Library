@@ -106,6 +106,21 @@
    "team": "team"
   }
  },
+ "bibik-lian": {
+  "v": "18f686c4",
+  "h": 2536,
+  "sec": {
+   "footer": 312,
+   "price": 1000,
+   "faq": 408,
+   "contact": 567
+  },
+  "pg": {
+   "price": "menu",
+   "faq": "faq",
+   "contact": "book"
+  }
+ },
  "blue-hour": {
   "v": "b75dc424",
   "h": 5200,
@@ -209,6 +224,21 @@
    "price": "packages",
    "faq": "faq",
    "contact": "contact"
+  }
+ },
+ "chez-odile": {
+  "v": "1cd032e5",
+  "h": 1732,
+  "sec": {
+   "footer": 285,
+   "price": 1000,
+   "faq": 626,
+   "contact": 426
+  },
+  "pg": {
+   "price": "menu",
+   "faq": "faq",
+   "contact": "book"
   }
  },
  "civic-hall": {
@@ -405,6 +435,19 @@
    "faq": "faq",
    "contact": "contact",
    "team": "speakers"
+  }
+ },
+ "fei-chang": {
+  "v": "1a21668b",
+  "h": 3568,
+  "sec": {
+   "footer": 331,
+   "price": 798,
+   "faq": 688
+  },
+  "pg": {
+   "price": "tickets",
+   "faq": "faq"
   }
  },
  "fermata-piano": {
@@ -709,6 +752,19 @@
    "team": "team"
   }
  },
+ "nana-omakase": {
+  "v": "b9342a2f",
+  "h": 2310,
+  "sec": {
+   "footer": 301,
+   "faq": 648,
+   "contact": 1000
+  },
+  "pg": {
+   "faq": "faq",
+   "contact": "visit"
+  }
+ },
  "neon-nexus": {
   "v": "f6c9cb3d",
   "h": 3056,
@@ -957,6 +1013,19 @@
    "faq": "faq",
    "contact": "contact",
    "team": "stylists"
+  }
+ },
+ "sejuk": {
+  "v": "0462520c",
+  "h": 5200,
+  "sec": {
+   "footer": 275,
+   "faq": 480,
+   "contact": 680
+  },
+  "pg": {
+   "faq": "faq",
+   "contact": "visit"
   }
  },
  "sprint-gear": {

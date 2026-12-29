@@ -1,5 +1,19 @@
 # Design Library 上传记录（流水账）
 
+## 2026-12-29 · 五套新餐厅模板（随同日的提交推送到 main）
+
+- 新增五套，各有自己的设计，`order.json` 排在 air-pasang 后面，模板 76 → 81：
+  - `nana-omakase` 七席寿司吧台（14 页）：全白、一条横线、一次只上一道；换掉不能吃的、选座位。
+  - `bibik-lian` 娘惹花砖（14 页）：排屋门面，每道菜的照片折成一块花砖，点菜就铺成地板；糕点盒、长桌、自己折砖。
+  - `fei-chang` 沸场火锅（15 页，简体中文）：演唱会海报大字；点名字下锅、鸳鸯锅、倒数、调酱、拆账、入场券。
+  - `chez-odile` 欧洲小酒馆（14 页）：纸桌布上手写，用 1868 年食谱的版画；点菜配酒、账单、周日长桌。
+  - `sejuk` 冰淇淋（14 页）：一支七球大甜筒，整站颜色跟着口味变；叠甜筒、漂浮、蛋糕、外带桶。
+- 每套有 `TEMPLATE.md`（换成客户资料的步骤）和 `library/styles/<slug>/DESIGN.md`。
+- 照片存在库里，逐张记在 `images.json`：nana 12 张（0.9 MB）、bibik 30 张（2.3 MB，含 CC BY 2.0，必须保留页脚署名）、fei-chang 24 张（3.0 MB，最大 289 KB）、chez-odile 32 张（2.7 MB，公共领域版画，Wellcome Collection）、sejuk 30 张（2.1 MB）。Pexels 的 17628614、20036099、20036100、6426068 查不到摄影师名字，页脚写照片编号和链接。
+- 其他：`tools/test_template_upgrades.py` 的来源清单加上 Wellcome Collection（只收公共领域）；`library/runtime/live-map.json` 加了五行空的，不加通用动效。
+- 验证：每套在 390、834 和 1440px 看过；320 到 1920px 量过没有横向溢出；文字对比和按钮大小量过；操作测试在 390 和 1440px 全部通过（17、31、42、40、44 项），同一批测试也在库的预览里跑过；没有脚本和减少动画的版本看过；HTML 和 PHP 版共 142 页实际跑过，没有错误和死链接；Elementor 包没有真的导入 Elementor；全站 81 套首页的手机检查、收藏状态、模板升级、发布工具和全站操作测试通过；公开输出 2,280 个文件、243 个有效 ZIP，无 local_only 条目。未测：Safari、Firefox、真手机。店名、价钱、故事和地址都是编的。
+- 未运行 FTP、deploy.py 或 --mark-uploaded。
+
 ## 2026-12-29 · 新模板 air-pasang 潮水海鮮（随同日的提交推送到 main）
 
 - 新增：`library/templates/air-pasang/`（14 页）、`library/styles/air-pasang/DESIGN.md`、7 张 AVIF 和 1 张 JPG 缩略图。`order.json` 排在 hap-lok 后面。模板 75 → 76。用法和换成客户资料的步骤见该模板的 `TEMPLATE.md`。

@@ -4,7 +4,7 @@
 
 ## 🌐 Website 网站（模板 · 效果 · 页面转场 · Elementor）
 
-### 模板（76）
+### 模板（81）
 
 | 模板 | 页数 | 行业 | 风格 | 格式 |
 |---|---|---|---|---|
@@ -13,6 +13,11 @@
 | [Auberge Noir](./templates/fine-dining/TEMPLATE.md)（`fine-dining`） | 21 | Restaurant & Cafe | Dark & Moody | 完整可定制 |
 | [Hap Lok Lau](./templates/hap-lok/TEMPLATE.md)（`hap-lok`） | 12 | Restaurant & Cafe | Retro & Vintage | 完整可定制 |
 | [Air Pasang](./templates/air-pasang/TEMPLATE.md)（`air-pasang`） | 14 | Restaurant & Cafe | Bold & Loud | 完整可定制 |
+| [Nana](./templates/nana-omakase/TEMPLATE.md)（`nana-omakase`） | 14 | Restaurant & Cafe | Minimal & Clean | 完整可定制 |
+| [Bibik Lian](./templates/bibik-lian/TEMPLATE.md)（`bibik-lian`） | 14 | Restaurant & Cafe | Playful & Colorful | 完整可定制 |
+| [沸场](./templates/fei-chang/TEMPLATE.md)（`fei-chang`） | 15 | Restaurant & Cafe | Bold & Loud | 完整可定制 |
+| [Chez Odile](./templates/chez-odile/TEMPLATE.md)（`chez-odile`） | 14 | Restaurant & Cafe | Retro & Vintage | 完整可定制 |
+| [Sejuk](./templates/sejuk/TEMPLATE.md)（`sejuk`） | 14 | Restaurant & Cafe | Playful & Colorful | 完整可定制 |
 | [Boutique Rose](./templates/boutique-rose/TEMPLATE.md)（`boutique-rose`） | 24 | Fashion & Beauty | Elegant & Luxury | 完整可定制 |
 | [Bold Studio](./templates/bold-studio/TEMPLATE.md)（`bold-studio`） | 24 | Agency & Studio | Bold & Loud | 完整可定制 |
 | [Magazine Classic](./templates/magazine-classic/TEMPLATE.md)（`magazine-classic`） | 25 | News & Magazine | Editorial & Magazine | 完整可定制 |
