@@ -51,12 +51,12 @@ class TemplateUpgrades(unittest.TestCase):
                     f=p.parent/photo['file']
                     self.assertLessEqual(f.stat().st_size,300*1024,f)
                     self.assertTrue(photo['source'].startswith('https://commons.wikimedia.org/wiki/'))
-                    self.assertIn(photo['license'],('CC BY 2.0','CC BY 4.0','CC0','Public domain'))
+                    self.assertIn(photo['license'],('CC BY 2.0','CC BY 3.0','CC BY 4.0','CC0','Public domain'))
                     self.assertTrue(photo['author'])
                     continue
-                if 'file' in photo:   # 存在模板 img/ 里的 Unsplash / Pexels 照片
+                if 'file' in photo:   # 存在模板 img/ 里的 Unsplash / Pexels / rawpixel（只收 CC0）照片
                     self.assertLessEqual((p.parent/photo['file']).stat().st_size,300*1024,photo['file'])
-                    home,lic={'unsplash':('https://unsplash.com/photos/','Unsplash License'),'pexels':('https://www.pexels.com/photo/','Pexels License')}[photo['provider']]
+                    home,lic={'unsplash':('https://unsplash.com/photos/','Unsplash License'),'pexels':('https://www.pexels.com/photo/','Pexels License'),'rawpixel':('https://www.rawpixel.com/image/','CC0')}[photo['provider']]
                     self.assertTrue(photo['source'].startswith(home),photo['file'])
                     self.assertEqual(lic,photo['license'],photo['file'])
                     self.assertTrue(photo['author'],photo['file'])

@@ -1,5 +1,14 @@
 # Design Library 上传记录（流水账）
 
+## 2026-12-29 · 新模板 air-pasang 潮水海鮮（随同日的提交推送到 main）
+
+- 新增：`library/templates/air-pasang/`（14 页）、`library/styles/air-pasang/DESIGN.md`、7 张 AVIF 和 1 张 JPG 缩略图。`order.json` 排在 hap-lok 后面。模板 75 → 76。用法和换成客户资料的步骤见该模板的 `TEMPLATE.md`。
+  - 一面荧光价钱纸：点一条鱼就过秤、选煮法、算钱、写上单；另有潮水船期、认鱼的尺、拆蟹、头家按预算配一席、码头平面图选桌。
+- 照片存在库里：35 张（5.9 MB，最大 267 KB），出自 29 张照片，来自 Wikimedia Commons、rawpixel 和 Pexels，逐张记在 `images.json`；CC BY 的照片必须保留页脚署名。九样海鲜去了背景，市场那张的两块价钱牌重新写过字。
+- 其他：`tools/test_template_upgrades.py` 的授权清单加上 CC BY 3.0 和 rawpixel（只收 CC0）；`library/runtime/live-map.json` 加了空的一行，不加通用动效。
+- 验证：14 页在 390、834 和 1440px 逐页看过；320 到 2560px 没有横向溢出；文字对比和按钮大小量过；过秤、写单、配席、选桌、拆蟹、潮水在 390、834 和 1440px 点过；配席的 2 到 30 人、每人 30 到 200 都没有超出预算；没有脚本和减少动画的版本看过；库里的预览点过；HTML 和 PHP 版共 28 页实际跑过，没有错误和死链接；Elementor 包没有真的导入 Elementor；全站 76 套首页的手机检查、收藏状态、模板升级、发布工具和全站操作测试通过；公开输出 2,090 个文件、228 个有效 ZIP，无 local_only 条目。未测：Safari、Firefox、真手机。价钱、船期、潮水时间和店名都是编的。
+- 未运行 FTP、deploy.py 或 --mark-uploaded。
+
 ## 2026-12-29 · 合乐楼重做成香港电影（随同日的提交推送到 main）
 
 - 重做：`hap-lok` 整套换新，仍是 12 页，页面网址、模板 id 和公开网址都不变，`library/styles/hap-lok/DESIGN.md` 和 `TEMPLATE.md` 一起重写。背景从吉隆坡改到香港油麻地，价钱用港币，文字是繁体中文加英文。

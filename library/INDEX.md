@@ -4,7 +4,7 @@
 
 ## 🌐 Website 网站（模板 · 效果 · 页面转场 · Elementor）
 
-### 模板（75）
+### 模板（76）
 
 | 模板 | 页数 | 行业 | 风格 | 格式 |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@
 | [Enterprise Blue](./templates/enterprise-blue/TEMPLATE.md)（`enterprise-blue`） | 21 | Business & Consulting | Corporate & Professional | 完整可定制 |
 | [Auberge Noir](./templates/fine-dining/TEMPLATE.md)（`fine-dining`） | 21 | Restaurant & Cafe | Dark & Moody | 完整可定制 |
 | [Hap Lok Lau](./templates/hap-lok/TEMPLATE.md)（`hap-lok`） | 12 | Restaurant & Cafe | Retro & Vintage | 完整可定制 |
+| [Air Pasang](./templates/air-pasang/TEMPLATE.md)（`air-pasang`） | 14 | Restaurant & Cafe | Bold & Loud | 完整可定制 |
 | [Boutique Rose](./templates/boutique-rose/TEMPLATE.md)（`boutique-rose`） | 24 | Fashion & Beauty | Elegant & Luxury | 完整可定制 |
 | [Bold Studio](./templates/bold-studio/TEMPLATE.md)（`bold-studio`） | 24 | Agency & Studio | Bold & Loud | 完整可定制 |
 | [Magazine Classic](./templates/magazine-classic/TEMPLATE.md)（`magazine-classic`） | 25 | News & Magazine | Editorial & Magazine | 完整可定制 |
