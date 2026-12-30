@@ -76,7 +76,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--only", default="")
+    ap.add_argument("--local", action="store_true", help="用本地版网站（build.py --local）来拍，给 local_only 的模板用")
     a = ap.parse_args()
+    if a.local:
+        global PUB
+        sys.path.insert(0, str(ROOT / "build"))
+        import paths
+        PUB = paths.LOCAL_SITE
     chrome = browser()
     if not chrome:
         sys.exit("× 找不到 Chrome / Edge")

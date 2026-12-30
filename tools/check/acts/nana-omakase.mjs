@@ -1,0 +1,8 @@
+export default async({ok,e,go,ck,tx,set,eq,sl,W})=>{
+ await ck('.eat',0,600);await eq('second','.nt h2',/scallop/i);for(let i=0;i<5;i++)await ck('.eat',0,560);await eq('last','.nt h2',/urchin|egg|custard/i);await ck('.eat',0,600);await eq('over','.nt h2','That was the last one');await ck('.eat',0,600);await eq('again','.nt h2','Winter roots');
+ await go('fish');await ck('[data-nn-mon] button',6);await eq('july','[data-nn-ms] h3','July');
+ await go('rice');await set('#nn-min','10');await eq('cool','[data-d]','26°');await eq('words','[data-s]',/cold ball/);
+ await go('drinks');await ck('.nn-pk button',1);await eq('tea','[data-c]',/^Included/);await ck('.nn-pk button',2);await eq('water','[data-c]','Nothing.');
+ await go('cannot-eat');await ck('input[value=raw]',0);ok('changes',/course/.test(await tx('[data-n]')),await tx('[data-n]'));
+ await go('seats');ok('prefill',(await e("document.querySelector('[data-nn-cant]').value")).length>2);await eq('seat 4','[data-y]',/^Seat 4, Wednesday/);await ck('.nn-co button',4);await eq('two','[data-y]',/^Seats 4 and 5.*840/);await ck('[data-d] button',4);ok('sat',/Saturday/.test(await tx('[data-y]')),await tx('[data-y]'));await ck('[data-d] button',1);await ck('.nn-co button',2);await set('[name=name]','Aina');await e("[...document.querySelectorAll('.nn-fm [required]')].forEach(x=>{if(!x.value)x.value=x.type==='email'?'a@b.co':'0123456789'})");await ck('[data-b]');ok('form',!await e("document.querySelector('[data-said]').hidden"));
+ await go('faq');ok('nav',await e("document.querySelectorAll('.nn-nav ol a').length")===7);await go('chef');ok('current',await e("document.querySelectorAll('.nn-nav [aria-current]').length")>=1);}

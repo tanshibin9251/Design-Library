@@ -2,6 +2,7 @@
 """Design Library 构建器：library/ → public_html/（可直接上传 Hostinger）。
 
 用法：  python build/build.py            生成 public_html/ 与 library/catalog.json
+        python build/build.py --local    本地版：连 local_only 的模板也显示，输出到项目外面（paths.LOCAL_SITE），不碰 public_html
         python build/build.py --serve    生成后本地预览 http://localhost:8080（有 php 用 php，没有就用 Python 静态预览）
 内容全部来自 library/（templates / effects / transitions / palettes / taxonomy.json），新增内容后重跑即可。
 """
@@ -12,7 +13,8 @@ import dlib, catalog, paths as PT, site_export as SE, ui_icons
 from template_review import inspect_template
 from dlib import ROOT, LIB, read
 
-OUT = ROOT / "public_html"
+LOCAL = "--local" in sys.argv and "--mark-uploaded" not in sys.argv
+OUT = PT.LOCAL_SITE if LOCAL else ROOT / "public_html"
 SRC = Path(__file__).resolve().parent / "src"
 SITE_DESC = "Design Library — website templates, effects and page transitions, plus graphic designs (posters, thumbnails, banners, product images), to preview, recolour and export."
 
@@ -85,7 +87,7 @@ def build_manifest(cat):
     for s in dlib.template_slugs():
         x = dlib.load_template(s, full=False)
         x["review"] = inspect_template(x.pop("dir"))
-        if x["license"] == "local_only": continue          # 授权不允许公开分发：只留在本地库，不进 public_html
+        if x["license"] == "local_only" and not LOCAL: continue          # 授权不允许公开分发：只留在本地库，不进 public_html
         x["live"] = live_for(x)
         x["pg"] = PT.template_group(x["ind"], s)           # template group: api/templates/<pg>/<slug>, previews/templates/<pg>/<slug>.jpg
         if PV_HASH.get("t-" + s) and (LIB / "previews" / "templates" / x["pg"] / f"{s}.jpg").exists():
@@ -237,18 +239,22 @@ def build(quiet=False):
             rmtree(ch) if ch.is_dir() else _unlink(ch)
     full_cat = catalog.write_catalog()                       # library/catalog.json（含 Elementor kit/part，仅本地）
     write_index(full_cat)
-    cat = catalog.make_catalog(public=True)                  # 对外 /api/ 用，不含 local_only
+    cat = catalog.make_catalog(public=True, local=LOCAL)                  # 对外 /api/ 用，不含 local_only
     man = build_manifest(cat)
     w(OUT / "data/manifest.json", js_safe(json.dumps(man, ensure_ascii=False, separators=(",", ":"))))
     for slug, dd in FX_DETAIL.items():
         w(OUT / f"api/website/fx/{FX_PATH[slug]}", json.dumps(dd, ensure_ascii=False, separators=(",", ":")))
     pvdir = LIB / "previews"
+    private = () if LOCAL else tuple(s for s in dlib.template_slugs() if dlib.load_template(s, full=False)["license"] == "local_only")
+    hidden = lambda f: any(f.stem in (s, s + "-m", s + "-full") or f.stem.startswith(s + "--") for s in private)   # local_only 模板的图也不可以公开
     for kind in ("templates", "effects"):                     # same folder structure as api/
         for f in sorted((pvdir / kind).rglob("*.jpg")):
+            if kind == "templates" and hidden(f): continue
             dst = OUT / "previews" / "website" / f.relative_to(pvdir)
             dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy(f, dst)
     for f in sorted((pvdir / "pages").rglob("*.avif")):       # 封面、手机、整页和区块图（都有 ?v= 版本号，可以长期缓存）
+        if hidden(f): continue
         dst = OUT / "previews" / "website" / f.relative_to(pvdir)
         dst.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy(f, dst)
@@ -267,7 +273,7 @@ def build(quiet=False):
     w(OUT / "api/taxonomy.json", json.dumps(tax, ensure_ascii=False, indent=1)); w(OUT / "api/palettes.json", json.dumps(pal, ensure_ascii=False))
     for s in dlib.template_slugs():
         x = dlib.load_template(s, full=True); d = x.pop("dir")
-        if x["license"] == "local_only": continue
+        if x["license"] == "local_only" and not LOCAL: continue
         tr = PT.tpl_rel(s, x.get("ind") or x.get("industries"))
         TPL_GROUP[s] = tr.split("/")[0]
         w(OUT / f"api/website/templates/{tr}/{s}.json", json.dumps(x, ensure_ascii=False, separators=(",", ":")))
@@ -301,7 +307,7 @@ def build(quiet=False):
     w(OUT / "api/index.json", json.dumps(dict(name="Design Library API", counts=cat["counts"], endpoints=["catalog.json", "taxonomy.json", "palettes.json", "website/templates/<group>/<slug>/<slug>.json", "website/templates/<group>/<slug>/<slug>.site.json", "website/templates/<group>/<slug>/<slug>-html-site.zip", "website/templates/<group>/<slug>/<slug>-php-site.zip", "website/templates/<group>/<slug>/<slug>-elementor-kit.zip", "website/effects/<effect-group>/<category>/<slug>.html", "website/transitions/<group>/<slug>.css", "graphic/designs/<type>/<slug>.json", "graphic/designs/<type>/<slug>.html", "graphic/assets/<category>/<file>"]), indent=1))
     n = sum(1 for _ in OUT.rglob("*") if _.is_file())
     size = sum(f.stat().st_size for f in OUT.rglob("*") if f.is_file()) / 1e6
-    if not quiet: print(f"public_html 已生成：{n} 个文件 · {size:.1f} MB · 模板 {cat['counts']['template']} · 效果 {cat['counts']['effect']} · 转场 {cat['counts']['transition']} · 色板 {cat['counts']['palette']} · 图 {cat['counts'].get('graphic', 0)} · 素材 {cat['counts'].get('asset', 0)}")
+    if not quiet: print(f"{OUT.name} 已生成：{n} 个文件 · {size:.1f} MB · 模板 {cat['counts']['template']} · 效果 {cat['counts']['effect']} · 转场 {cat['counts']['transition']} · 色板 {cat['counts']['palette']} · 图 {cat['counts'].get('graphic', 0)} · 素材 {cat['counts'].get('asset', 0)}")
     return cat
 
 
@@ -438,6 +444,8 @@ if __name__ == "__main__":
         mark_uploaded()
     else:
         build()
+        if LOCAL:
+            print("本地版在", OUT, "，打开：node tools/check/serve.mjs --local"); sys.exit()
         n, m, d, first = make_delta()
         print(f"upload list: new {n} · changed {m} · delete-on-server {d}" + (" (first run: every file)" if first else "") + " -> _work/upload/UPLOAD.md")
         if "--serve" in sys.argv: serve()

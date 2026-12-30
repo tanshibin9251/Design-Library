@@ -4,7 +4,7 @@
 
 ## 🌐 Website 网站（模板 · 效果 · 页面转场 · Elementor）
 
-### 模板（79）
+### 模板（80）
 
 | 模板 | 页数 | 行业 | 风格 | 格式 |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@
 | [Air Pasang](./templates/air-pasang/TEMPLATE.md)（`air-pasang`） | 14 | Restaurant & Cafe | Bold & Loud | 完整可定制 |
 | [Nana](./templates/nana-omakase/TEMPLATE.md)（`nana-omakase`） | 14 | Restaurant & Cafe | Minimal & Clean | 完整可定制 |
 | [Chez Odile](./templates/chez-odile/TEMPLATE.md)（`chez-odile`） | 14 | Restaurant & Cafe | Retro & Vintage | 完整可定制 |
+| [Café Debout](./templates/cafe-debout/TEMPLATE.md)（`cafe-debout`） | 6 | Restaurant & Cafe | Minimal & Clean | 完整可定制 |
 | [Sejuk](./templates/sejuk/TEMPLATE.md)（`sejuk`） | 14 | Restaurant & Cafe | Playful & Colorful | 完整可定制 |
 | [Boutique Rose](./templates/boutique-rose/TEMPLATE.md)（`boutique-rose`） | 24 | Fashion & Beauty | Elegant & Luxury | 完整可定制 |
 | [Bold Studio](./templates/bold-studio/TEMPLATE.md)（`bold-studio`） | 24 | Agency & Studio | Bold & Loud | 完整可定制 |

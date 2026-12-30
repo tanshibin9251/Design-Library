@@ -46,7 +46,13 @@ class TemplateUpgrades(unittest.TestCase):
     def test_remote_sources_and_delivered_resolution(self):
         for p in (ROOT/'library/templates').glob('*/images.json'):
             m=json.loads(p.read_text(encoding='utf-8'))
+            local=json.loads((p.parent/'template.json').read_text(encoding='utf-8')).get('license')=='local_only'
             for photo in m['images']:
+                if local:   # 只留本地、不公开的模板：授权可以不是公开许可，但来源和授权状况要写明
+                    f=p.parent/photo['file']   # 这类图不进 Git，GitHub 上没有这些文件
+                    if f.exists(): self.assertLessEqual(f.stat().st_size,300*1024,photo['file'])
+                    self.assertTrue(photo['source'] and photo['license'],photo['file'])
+                    continue
                 if photo.get('provider')=='wikimedia-commons':   # 存在模板自己的 img/ 里
                     f=p.parent/photo['file']
                     self.assertLessEqual(f.stat().st_size,300*1024,f)
@@ -79,7 +85,7 @@ class TemplateUpgrades(unittest.TestCase):
                 self.assertTrue(g['what'],g['file'])
                 self.assertLessEqual(set(g.get('from',[])),{photo['file'] for photo in stored},g['file'])
             if stored:
-                self.assertEqual(sorted('img/'+f for f in x['imgs']),sorted(photo['file'] for photo in stored+made),p)
+                if x['imgs'] or not local: self.assertEqual(sorted('img/'+f for f in x['imgs']),sorted(photo['file'] for photo in stored+made),p)
                 text=x['nav']+x['foot']+''.join(x['pages'].values())
                 for photo in stored+made: self.assertIn('{{img:'+photo['file'][4:]+'}}',text)
             for photo in m['images']:

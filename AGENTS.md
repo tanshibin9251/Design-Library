@@ -1,5 +1,7 @@
 # Design Library — 共用 Agent 指引
 
+> **上传方式（取代本文里的 SFTP / 手动上传说明）**：以 commit & push 到 GitHub 为主，不用 SFTP 上传（用户 2026-12-03）。`.vscode/sftp.json` 保留备用，`uploadOnSave` 保持 false。push 是否更新线上看本站有没有接 Git 部署，没接的 push 只是备份；接之前先在 `.htaccess` 加 protect 段（照 `4-life/health`）。commit / push 仍在用户要求时做。
+
 适用于 Codex 与 Claude Code。Claude Code 入口为 `CLAUDE.md`，本文件是项目规则的唯一维护位置。使用标准文件名 `AGENTS.md`（复数）。
 
 ## 目标与阅读顺序
@@ -14,6 +16,7 @@
 | 构建、导出、排错 | `HOW_IT_WORKS.md` |
 | 入库、生成或复用设计 | `docs/CONTENT_WORKFLOWS.md`、`library/FORMAT.md`、目标条目的说明 |
 | 继续模板升级 / 查验收范围 | `docs/TEMPLATE_UPGRADE_STATUS.md`、目标模板 `TEMPLATE.md`；共用层在 `build/template_enhance.py` |
+| **新做或重做模板** | `docs/TASTE.md`（先做首页给使用者看，点头才做内页）、`library/templates/air-pasang/TEMPLATE.md` 当格式样本 |
 | 改网站导航 / 收集体验 | `docs/WEBSITE_REVIEW.md`、`build/src/app.js`、`build/src/app.css` |
 
 数量、分类和公共路径以源码与实际生成结果为准：`library/taxonomy.json`、各条目元数据、`build/paths.py`。`library/catalog.json` 和 `library/INDEX.md` 是生成目录，可能尚未刷新。不要在规则里维护资源总数。
@@ -56,6 +59,7 @@ py -X utf8 tools/mobile_audit.py
 py -X utf8 tools/mobile_audit.py --templates --all-pages --width 768
 ```
 
+- 一套模板：`node tools/check/template.mjs <slug>`；网站界面或模板数量有变：`node tools/check/site.mjs`。说明在 `tools/check/README.md`。不要另写一次性检查脚本，缺什么就补进这里。
 - 纯文档修改：查文件路径、链接、命令与源码一致性，不为验证文档重建网站。
 - 内容 / 构建 / 前端修改：构建，按改动范围验证预览、复制、下载、筛选及深链接。UI 本身还要单独检查桌面、390px、768px；mobile_audit 主要检查资源 demo，不覆盖整个网站 UI。
 - 收藏或模板共用层变更，分别运行 `node tools/test_library_state.cjs`、`py -X utf8 tools/test_template_upgrades.py`。几何检查和编译检查不等于完整业务或无障碍验收。

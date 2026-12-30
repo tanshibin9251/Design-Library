@@ -2,7 +2,7 @@
  "version": 2,
  "generated_by": "build/catalog.py",
  "counts": {
-  "template": 79,
+  "template": 80,
   "effect": 133,
   "transition": 22,
   "asset": 74,
@@ -11,12 +11,12 @@
   "palette": 97
  },
  "by_track": {
-  "web": 234,
-  "elementor": 263,
+  "web": 235,
+  "elementor": 264,
   "graphic": 74
  },
  "by_domain": {
-  "website": 263,
+  "website": 264,
   "graphic": 74
  },
  "taxonomy": {
@@ -2340,6 +2340,115 @@
     "php_zip": "/api/website/templates/food/chez-odile/chez-odile-php-site.zip"
    },
    "preview": "/#/template/chez-odile",
+   "domain": "website"
+  },
+  {
+   "id": "template:cafe-debout",
+   "kind": "template",
+   "slug": "cafe-debout",
+   "name": "Café Debout",
+   "name_zh": "现代巴黎咖啡馆",
+   "tracks": [
+    "web",
+    "elementor"
+   ],
+   "local_only": true,
+   "summary": "A modern Paris café where the same espresso has three prices: choose the counter, the room or the terrace, and the photos, the card and the booking all follow.",
+   "summary_zh": "同一杯咖啡有三个价钱：选吧台、店内或露台，照片、菜单和订位都跟着换",
+   "tags": [
+    "booking",
+    "restaurant",
+    "minimal"
+   ],
+   "types": [
+    "booking"
+   ],
+   "industries": [
+    "restaurant"
+   ],
+   "styles": [
+    "minimal"
+   ],
+   "page_count": 6,
+   "pages": [
+    {
+     "slug": "home",
+     "label": "Home",
+     "group": "The café"
+    },
+    {
+     "slug": "menu",
+     "label": "The card",
+     "group": "The café"
+    },
+    {
+     "slug": "breakfast",
+     "label": "Breakfast",
+     "group": "The café"
+    },
+    {
+     "slug": "house",
+     "label": "The house",
+     "group": "The café"
+    },
+    {
+     "slug": "find",
+     "label": "Find us",
+     "group": "Visit"
+    },
+    {
+     "slug": "book",
+     "label": "Book a table",
+     "group": "Visit"
+    }
+   ],
+   "needs": [
+    "免费"
+   ],
+   "license": "local_only",
+   "format": "fragments",
+   "tokens": {
+    "colors": {
+     "primary": "#1f6b5c",
+     "secondary": "#e6dccb",
+     "text": "#171918",
+     "accent": "#1f6b5c",
+     "surface": "#f1f2f0",
+     "border": "#c8ccca"
+    },
+    "fonts": {
+     "head": "Jost",
+     "body": "Jost"
+    },
+    "tok": {
+     "radius": "0px",
+     "hlh": "1.12",
+     "hw": "400",
+     "hcase": "none",
+     "hls": "-.02em",
+     "h1": "60px",
+     "h2": "42px",
+     "h3": "26px",
+     "pad": "100px",
+     "ew": "500",
+     "stat": "var(--c-primary)",
+     "fsb": "18px"
+    }
+   },
+   "files": {
+    "dir": "library/templates/cafe-debout",
+    "meta": "library/templates/cafe-debout/template.json",
+    "doc": "library/templates/cafe-debout/TEMPLATE.md",
+    "pages": "library/templates/cafe-debout/pages",
+    "design_doc": "library/styles/cafe-debout/DESIGN.md"
+   },
+   "api": {
+    "full": "/api/website/templates/food/cafe-debout/cafe-debout.json",
+    "site_json": "/api/website/templates/food/cafe-debout/cafe-debout.site.json",
+    "html_zip": "/api/website/templates/food/cafe-debout/cafe-debout-html-site.zip",
+    "php_zip": "/api/website/templates/food/cafe-debout/cafe-debout-php-site.zip"
+   },
+   "preview": "/#/template/cafe-debout",
    "domain": "website"
   },
   {

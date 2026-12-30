@@ -1,0 +1,54 @@
+// 一套模板的完整检查。先跑 py -X utf8 build/build.py，再跑：
+//   node tools/check/template.mjs <slug>          全部检查
+//   node tools/check/template.mjs <slug> --look   只拍两张总图（电脑、手机），给人看
+//   加 --local   给 local_only 的模板用：导出到临时文件夹来查，库的预览用本地版（先跑 build.py --local），不经过 public_html
+// 查的是真的下载包（HTML 和 PHP）和库里的预览，不是源文件。最多同时开 4 个 Chrome。
+import fs from 'fs';import os from 'os';import path from 'path';import {spawn,spawnSync} from 'child_process';import {pathToFileURL} from 'url';
+import {launch,sl} from './chrome.mjs';import {serve,servePhp,ROOT,PUB} from './serve.mjs';import {LAYOUT,CONTRAST} from './probes.mjs';
+const slug=process.argv[2],look=process.argv.includes('--look'),local=process.argv.includes('--local');if(!slug){console.log('用法：node tools/check/template.mjs <slug> [--look]');process.exit(2)}
+const g=local?'local':fs.readdirSync(PUB+'/api/website/templates').find(x=>fs.existsSync(`${PUB}/api/website/templates/${x}/${slug}`));if(!g){console.log('找不到这套模板，先跑 build：',slug);process.exit(2)}
+const T=fs.mkdtempSync(path.join(os.tmpdir(),'dl-check-')),Z=local?path.join(T,slug):`${PUB}/api/website/templates/${g}/${slug}/${slug}`,win=process.platform==='win32',tar=win?path.join(process.env.SystemRoot||'C:/Windows','System32/tar.exe'):'unzip';
+if(local){const r=spawnSync(win?'py':'python3',['-X','utf8',path.join(ROOT,'tools/check/export_local.py'),slug,T],{encoding:'utf8'});if(r.status){console.log('导出失败',r.stderr);process.exit(1)}}
+for(const k of ['html','php']){const d=path.join(T,k);fs.mkdirSync(d);const r=win?spawnSync(tar,['-xf',`${Z}-${k}-site.zip`,'-C',d]):spawnSync(tar,['-q',`${Z}-${k}-site.zip`,'-d',d]);if(r.status){console.log('解压失败',k,String(r.stderr));process.exit(1)}}
+const web=await serve(path.join(T,'html')),lib=look?{close(){}}:await servePhp(PUB),P=fs.readdirSync(path.join(T,'html')).filter(f=>f.endsWith('.html')).map(f=>f.slice(0,-5));
+const acts=path.join(ROOT,'tools/check/acts',slug+'.mjs'),seedf=path.join(ROOT,'tools/check/acts',slug+'.seed.js'),act=fs.existsSync(acts)?(await import(pathToFileURL(acts))).default:null,seed=fs.existsSync(seedf)?fs.readFileSync(seedf,'utf8'):'';
+let port=9300+Math.floor(Math.random()*300),bad=0,notes=0;const BAD=(...x)=>{bad++;console.log('错  ',...x)},NOTE=(...x)=>{notes++;console.log('看看',...x)};
+const chrome=async(w,h)=>{const n=port++,b=await launch(n,path.join(T,'c'+n)),t=await b.tab();await size(t,w,h);return{b,t}};
+const size=(t,w,h=w<900?844:900,s=1)=>t.c('Emulation.setDeviceMetricsOverride',{width:w,height:h,deviceScaleFactor:s,mobile:w<900});
+const open=async(t,u,ms=500)=>{await t.c('Page.navigate',{url:u});for(let i=0;i<60;i++){await sl(60);if(await t.ev(`document.readyState==='complete'&&location.href===${JSON.stringify(u)}`))break}await sl(ms)};
+const seeded=async t=>{await open(t,web.url+'index.html');if(seed)await t.ev(seed)};
+const errs=(t,at)=>{const e=t.logs.splice(0);if(e.length)BAD('脚本错误',at,String(e[0]).slice(0,200))};
+const IMGS="(async()=>{const I=[...document.images].filter(i=>i.getAttribute('src'));I.forEach(i=>i.loading='eager');for(let k=0;k<30&&I.some(i=>!i.complete);k++)await new Promise(r=>setTimeout(r,100));return I.filter(i=>!i.naturalWidth).map(i=>i.src).join(' ')})()";
+
+async function layout(ws,half){const {b,t}=await chrome(ws[0]),G={};await seeded(t);for(const p of P.filter((x,i)=>i%2===half)){await open(t,web.url+p+'.html',300);for(const w of ws){await size(t,w);await sl(220);const r=await t.ev(LAYOUT);if(r)for(const x of r.split(' | '))(G[p+' '+x.replace(/[\d.]+>[\d.]+|[\d.]+px|\d+-\d+/g,'')]??=[]).push(w)}errs(t,p)}
+ for(const k in G)(/SCROLLS-X/.test(k)?BAD:NOTE)('版面',k,'@',G[k].join(','));b.kill()}
+async function contrast(){const {b,t}=await chrome(390),A={};await seeded(t);for(const p of P){await open(t,web.url+p+'.html',500);const o=JSON.parse(await t.ev(CONTRAST));for(const k of ['low','small','tap'])for(const x of o[k])(A[({low:'对比太低',small:'字太小',tap:'按钮太小'})[k]+' '+x]??=[]).push(p);if(o.h1!==1)BAD(p,'h1 有',o.h1,'个');if(o.noalt)BAD(p,'没有 alt 的图',o.noalt)}for(const k in A)NOTE(k,'@',A[k].join(','));b.kill()}
+const kit=(W,e,go)=>{let n=0;const ok=(m,v,x)=>{n++;if(!v)BAD('操作',W,m,JSON.stringify(x)??'')};
+ const ck=async(q,i=0,m=250)=>{if(!await e(`(()=>{const x=document.querySelectorAll(${JSON.stringify(q)})[${i}];if(!x)return 0;x.click();return 1})()`))ok('按不到 '+q,false);await sl(m)};
+ const tx=(q,i=0)=>e(`((document.querySelectorAll(${JSON.stringify(q)})[${i}]||{}).textContent||'').trim()`);
+ const set=async(q,v)=>{await e(`(()=>{const x=document.querySelector(${JSON.stringify(q)});x.value=${JSON.stringify(v)};x.dispatchEvent(new Event('input',{bubbles:true}));x.dispatchEvent(new Event('change',{bubbles:true}))})()`);await sl(60)};
+ const eq=async(m,q,v,i=0)=>{const g=await tx(q,i);ok(m,v instanceof RegExp?v.test(g):g===v,g)};return{ok,e,go,ck,tx,set,eq,sl,W,n:()=>n}};
+async function press(W){if(!act)return;const {b,t}=await chrome(W),k=kit(W,x=>t.ev(x),async p=>open(t,web.url+(p==='home'?'index':p)+'.html',700));k.fresh=async p=>{await t.ev('localStorage.clear()');await k.go(p)};await k.go('index');await t.ev('localStorage.clear()');await k.go('index');try{await act(k)}catch(x){BAD('操作测试中断',W,String(x).slice(0,200))}errs(t,'操作 '+W);console.log('     操作',W,k.n(),'项');b.kill()}
+async function calm(){const {b,t}=await chrome(1440);for(const m of ['减少动画','没有脚本']){if(m==='减少动画')await t.c('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});else await t.c('Emulation.setScriptExecutionDisabled',{value:true});for(const p of P){await open(t,web.url+p+'.html',250);const r=await t.ev("[document.documentElement.scrollWidth-innerWidth,document.documentElement.scrollHeight,(document.querySelector('main,[data-dl-content]')||document.body).innerText.trim().length]");if(!Array.isArray(r))NOTE(m,p,r);else{if(r[0]>0)BAD(m,p,'左右溢出',r[0]);if(r[2]<20)BAD(m,p,'几乎没有字')}errs(t,m+' '+p)}}b.kill()}
+async function crawl(){const {b,t}=await chrome(1440),seen={};let php=null,n=0;const U={html:web.url};php=await servePhp(path.join(T,'php'));U.php=php.url;
+ for(const k in U)for(const f of fs.readdirSync(path.join(T,k)).filter(f=>f.endsWith('.'+k))){n++;await open(t,U[k]+f,60);const im=await t.ev(IMGS),r=await t.ev("[(document.body.innerText.match(/Warning:|Fatal error|Notice:|Parse error|\\{\\{|undefined|NaN/)||[''])[0],[...new Set([...document.querySelectorAll('a[href]')].map(a=>a.href).filter(h=>h.startsWith(location.origin)).map(h=>h.split('#')[0].split('?')[0]))]]");if(im)BAD(k,f,'坏图',im);if(r[0])BAD(k,f,'页面上有',r[0]);for(const h of r[1]){seen[h]??=(await fetch(h)).status;if(seen[h]!==200)BAD(k,f,'死链接',h)}errs(t,k+' '+f)}
+ console.log('     下载包',n,'页，链接',Object.keys(seen).length,'条');php.close();b.kill()}
+async function preview(){const {b,t}=await chrome(1440),F="const f=document.querySelector('#pv')||document.querySelector('iframe'),w=f.contentWindow,D=f.contentDocument;";
+ // 库的预览把所有页面放在同一个文件里，所以查询先限在现在打开的那一页
+ const load=async()=>{await open(t,'about:blank',0);await t.c('Page.navigate',{url:lib.url+'?q='+Date.now()+'#/template/'+slug});for(let i=0;i<60;i++){await sl(150);if(await t.ev("!!(document.querySelector('#pv')||{}).contentDocument?.querySelector('main.on')"))break}if(!await t.ev("!!(document.querySelector('#pv')||{}).contentDocument"))throw new Error('库的预览打不开');await sl(700);await t.ev(`(()=>{${F}w.__D=new Proxy({},{get:(o,k)=>{const m=()=>D.querySelector('main.on')||D;if(k==='querySelector')return q=>m().querySelector(q)||D.querySelector(q);if(k==='querySelectorAll')return q=>{const r=m().querySelectorAll(q);return r.length?r:D.querySelectorAll(q)};const v=D[k];return typeof v==='function'?v.bind(D):v},set:(o,k,v)=>{D[k]=v;return true}});w.__E=w.eval('(function(document){return function(c){return eval(c)}})')(w.__D)})()`)};
+ const e=c=>t.ev(`(async()=>{${F}return await w.__E(${JSON.stringify(c)})})()`),raw=c=>t.ev(`(()=>{${F}return ${c}})()`);
+ const go=async p=>{if(p==='index')p='home';if(!await t.ev(`(()=>{const x=document.querySelector('button[data-page="${p}"]');if(!x)return 0;x.click();return 1})()`))BAD('预览没有这一页',p);await sl(600)};
+ await load();const dup=await raw("(()=>{const c={};D.querySelectorAll('[id]').forEach(e=>c[e.id]=(c[e.id]||0)+1);return Object.keys(c).filter(k=>c[k]>1).join()})()");if(dup)BAD('预览里重复的 id',dup);
+ const PP=await raw("[...D.querySelectorAll('main[data-page]')].map(m=>m.dataset.page)");for(const p of PP){await go(p);const im=await e(IMGS.replace('...document.images','...document.querySelectorAll("img")')),r=await raw("[D.querySelector('main.on').dataset.page,D.documentElement.scrollWidth-w.innerWidth]");if(r[0]!==p||r[1]>0||im)BAD('预览',p,JSON.stringify(r),im)}
+ if(act){await e('localStorage.clear()');await load();const k=kit('预览',e,go);k.W=await e('innerWidth');k.fresh=async p=>{await e('localStorage.clear()');await load();await go(p)};try{await act(k)}catch(x){BAD('预览操作中断',String(x).slice(0,200))}console.log('     预览',PP.length,'页，操作',k.n(),'项')}errs(t,'预览');b.kill()}
+async function sheet(){const out=path.join(ROOT,'_work/check');fs.mkdirSync(out,{recursive:true});fs.mkdirSync(path.join(T,'s'));const {b,t}=await chrome(1440);await seeded(t);for(const [n,W,cols,mh] of [['desktop',1440,4,2700],['phone',390,8,2600]]){for(const p of P){await size(t,W);await open(t,web.url+p+'.html',600);await t.ev(IMGS);const H=Math.min(mh,await t.ev('document.documentElement.scrollHeight'));const s=await t.c('Page.captureScreenshot',{format:'jpeg',quality:80,captureBeyondViewport:true,clip:{x:0,y:0,width:W,height:H,scale:W>900?.45:.72}});fs.writeFileSync(path.join(T,'s',n+p+'.jpg'),Buffer.from(s.data,'base64'))}
+ const L=[...P].sort((a,c)=>(c==='index')-(a==='index'));fs.writeFileSync(path.join(T,'s',n+'.html'),`<body style="margin:0;background:#888;font:20px sans-serif;display:grid;grid-template-columns:repeat(${cols},1fr);gap:8px;align-items:start">`+L.map(p=>`<div>${p}<img src="${n+p}.jpg" style="width:100%;display:block"></div>`).join(''));
+ await size(t,2400,900);await open(t,pathToFileURL(path.join(T,'s',n+'.html')).href,400);const h=await t.ev('document.documentElement.scrollHeight'),q=await t.c('Page.captureScreenshot',{format:'jpeg',quality:82,captureBeyondViewport:true,clip:{x:0,y:0,width:2400,height:h,scale:1}}),f=path.join(out,slug+'-'+n+'.jpg');fs.writeFileSync(f,Buffer.from(q.data,'base64'));console.log(f)}b.kill()}
+
+const t0=Date.now();
+if(look)await sheet();else{
+ const A=[320,390,480],B=[768,1024,1440,1920];
+ await Promise.all([layout(A,0).then(()=>layout(B,0)),layout(A,1).then(()=>layout(B,1)),contrast().then(()=>press(390)).then(()=>press(1440)),crawl().then(preview).then(calm)]);
+ if(!act)NOTE('没有这套的操作测试，写一份放在 tools/check/acts/'+slug+'.mjs');
+ console.log(`${slug}：${P.length} 页，错误 ${bad}，要看一眼 ${notes}，用了 ${Math.round((Date.now()-t0)/1000)} 秒`)}
+web.close();lib.close();try{fs.rmSync(T,{recursive:true,force:true,maxRetries:12,retryDelay:300})}catch{}process.exit(bad?1:0);

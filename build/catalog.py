@@ -33,12 +33,12 @@ def rel(p):
     return Path(p).relative_to(ROOT).as_posix()
 
 
-def make_catalog(public=False):
+def make_catalog(public=False, local=False):
     tax = dlib.taxonomy()
     items = []
     for slug in dlib.template_slugs():
         x = dlib.load_template(slug, full=False)
-        if public and x["license"] == "local_only":
+        if public and not local and x["license"] == "local_only":
             continue
         d = x["dir"]
         sd = LIB / "styles" / slug / "DESIGN.md"

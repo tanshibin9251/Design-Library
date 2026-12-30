@@ -2,13 +2,14 @@
 // 用法（先 py -X utf8 build/build.py 生成 public_html/）：
 //   node tools/gen_page_images.mjs                 只补还没有图的模板
 //   node tools/gen_page_images.mjs --only a,b      重拍指定模板
+//   加 --local                                     用本地版网站（build.py --local）来拍，给 local_only 的模板用
 //   node tools/gen_page_images.mjs --force         全部重拍（约几分钟）
 // 输出（都是 AVIF，每张不超过 300KB）：library/previews/pages/<大组>/<slug>.avif（1200×750 封面）、<slug>-m.avif（手机）、
 //   <slug>-full.avif（整页）、<slug>--<区块>.avif，以及索引 library/previews/pages.json。之后再 build 一次。
 // 需要：Node 22+、本机 Chrome 或 Edge、Python 和 Pillow 11.3+（压 AVIF 用，见 tools/encode_page_images.py）。
 import fs from 'node:fs';import os from 'node:os';import path from 'node:path';import {createHash} from 'node:crypto';
 import {spawn,spawnSync} from 'node:child_process';import {fileURLToPath,pathToFileURL} from 'node:url';
-const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),PUB=path.join(ROOT,'public_html/api/website/templates'),OUT=path.join(ROOT,'library/previews/pages'),IDX=path.join(ROOT,'library/previews/pages.json');
+const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),PUB=path.join(process.argv.includes('--local')?path.join(process.env.LOCALAPPDATA||os.tmpdir(),'design-library-local'):path.join(ROOT,'public_html'),'api/website/templates'),OUT=path.join(ROOT,'library/previews/pages'),IDX=path.join(ROOT,'library/previews/pages.json');
 const args=process.argv.slice(2),force=args.includes('--force'),only=(args[args.indexOf('--only')+1]||'').split(',').filter(Boolean),useOnly=args.includes('--only');
 const chrome=['C:/Program Files/Google/Chrome/Application/chrome.exe','C:/Program Files (x86)/Google/Chrome/Application/chrome.exe','C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe','/usr/bin/google-chrome','/usr/bin/chromium','/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'].find(p=>fs.existsSync(p));
 if(!chrome){console.error('× 找不到 Chrome / Edge');process.exit(1)}

@@ -9,8 +9,14 @@ Layout (2026-10-14):
   previews/effects/<effect-group>/<category>/<slug>.jpg
 Groups come from library/taxonomy.json (template_groups, effect_cats[].group, transition group) so a new item lands in a known folder by itself.
 """
+import os
 import re
+import tempfile
+from pathlib import Path
 import dlib
+
+# 本地版网站（build.py --local）：多了 local_only 的模板，只给自己看。放在项目外面，不会进 Git、Google Drive 或上传清单
+LOCAL_SITE = Path(os.environ.get("LOCALAPPDATA") or tempfile.gettempdir()) / "design-library-local"
 
 _T = None
 

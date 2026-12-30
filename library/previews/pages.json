@@ -196,6 +196,19 @@
    "contact": "contact"
   }
  },
+ "cafe-debout": {
+  "v": "3a1700e5",
+  "h": 5200,
+  "sec": {
+   "footer": 851,
+   "price": 1000,
+   "contact": 1000
+  },
+  "pg": {
+   "price": "menu",
+   "contact": "book"
+  }
+ },
  "casa-makeover": {
   "v": "50df3853",
   "h": 4083,

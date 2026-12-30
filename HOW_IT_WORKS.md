@@ -65,6 +65,8 @@ py -X utf8 build/build.py --serve
 
 `--serve` 会先构建，并使用 8080；有 PHP 时启动 PHP 服务，否则复制输出到临时目录并拼出静态首页。当前 fallback 仍可能遇到 Windows 长路径问题；旧笔记描述的「不复制、内存拼首页」不是目前代码实现。不要为了预览复制整棵目录到很深的路径。
 
+`py -X utf8 build/build.py --local` 构建本地版：连 `local_only` 的模板也显示，输出到 `%LOCALAPPDATA%\design-library-local`（不在项目里，不进 Git、Google Drive 和上传清单），用 `node tools/check/serve.mjs --local` 打开。公开版构建会跳过 `local_only` 模板的网页、下载包和缩略图。
+
 预览前确认端口未被其它站占用，并核对页面标题。不要停止用户其它 PHP 进程。浏览器不能直接访问受 `.htaccess` 保护的 data / includes；前端公开请求使用 API。
 
 ## 构建副作用与上传
