@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 public_html/
 .DS_Store
+# 手动上传用的副本，build.py 会重新生成
+_work/upload/
