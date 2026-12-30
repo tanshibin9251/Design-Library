@@ -40,7 +40,7 @@
   "styles": [
     "minimal"
   ],
-  "license": "local_only",
+  "license": "版面和程式是自己做的；照片和插画来自外面，部分没有查到授权，来源写在 images.json。",
   "pages": [
     {
       "slug": "home",

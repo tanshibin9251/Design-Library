@@ -2352,7 +2352,7 @@
     "web",
     "elementor"
    ],
-   "local_only": true,
+   "local_only": false,
    "summary": "A modern Paris café where the same espresso has three prices: choose the counter, the room or the terrace, and the photos, the card and the booking all follow.",
    "summary_zh": "同一杯咖啡有三个价钱：选吧台、店内或露台，照片、菜单和订位都跟着换",
    "tags": [
@@ -2405,7 +2405,7 @@
    "needs": [
     "免费"
    ],
-   "license": "local_only",
+   "license": "版面和程式是自己做的；照片和插画来自外面，部分没有查到授权，来源写在 images.json。",
    "format": "fragments",
    "tokens": {
     "colors": {

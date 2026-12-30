@@ -53,6 +53,10 @@ class TemplateUpgrades(unittest.TestCase):
                     if f.exists(): self.assertLessEqual(f.stat().st_size,300*1024,photo['file'])
                     self.assertTrue(photo['source'] and photo['license'],photo['file'])
                     continue
+                if photo.get('provider') in ('web','magnific','vecteezy'):   # 使用者 2026-12-30：没查到授权的图也可以用和推送，来源和授权状况照实写
+                    self.assertLessEqual((p.parent/photo['file']).stat().st_size,300*1024,photo['file'])
+                    self.assertTrue(photo['source'] and photo['license'],photo['file'])
+                    continue
                 if photo.get('provider')=='wikimedia-commons':   # 存在模板自己的 img/ 里
                     f=p.parent/photo['file']
                     self.assertLessEqual(f.stat().st_size,300*1024,f)

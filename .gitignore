@@ -5,6 +5,3 @@ public_html/
 .DS_Store
 # 手动上传用的副本，build.py 会重新生成
 _work/upload/
-# cafe-debout 的照片和插画没有再分发授权：只留在本机，不进 GitHub
-library/templates/cafe-debout/img/
-library/previews/**/cafe-debout*
