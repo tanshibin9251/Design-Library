@@ -1896,22 +1896,22 @@
    "domain": "website"
   },
   {
-   "id": "template:air-pasang",
+   "id": "template:whole-fish",
    "kind": "template",
-   "slug": "air-pasang",
-   "name": "Air Pasang",
-   "name_zh": "潮水海鲜",
+   "slug": "whole-fish",
+   "name": "Whole Fish",
+   "name_zh": "潮水海鲜：一条鱼的吃法",
    "tracks": [
     "web",
     "elementor"
    ],
    "local_only": false,
-   "summary": "A seafood stall in Kuala Sepetang run from day-glo price strips: open a strip to weigh the fish, watch the tide bring the boats in, take a crab apart and let the boss compose the table.",
-   "summary_zh": "海边海鲜档：一面荧光价钱纸，点一条鱼就能自己过秤、选煮法、马上算钱",
+   "summary": "A fishing-village seafood restaurant built around one whole fish: tap a part to see how it is cooked, pick today’s catch by weight, and the order slip adds up as you go.",
+   "summary_zh": "点鱼身上的部位看怎么煮，挑今天到的鱼和重量，留鱼单当场算好价钱",
    "tags": [
     "booking",
     "restaurant",
-    "bold"
+    "warm"
    ],
    "types": [
     "booking"
@@ -1920,128 +1920,88 @@
     "restaurant"
    ],
    "styles": [
-    "bold"
+    "warm"
    ],
-   "page_count": 14,
+   "page_count": 6,
    "pages": [
     {
      "slug": "home",
-     "label": "今日魚價",
-     "group": "今日"
-    },
-    {
-     "slug": "menu",
-     "label": "海鮮價",
-     "group": "今日"
-    },
-    {
-     "slug": "boats",
-     "label": "船和水",
-     "group": "今日"
+     "label": "首頁",
+     "group": "吃魚"
     },
     {
      "slug": "fish",
-     "label": "認魚",
-     "group": "學一下"
+     "label": "今天的魚",
+     "group": "吃魚"
     },
     {
      "slug": "cook",
      "label": "煮法",
-     "group": "學一下"
+     "group": "吃魚"
     },
     {
-     "slug": "crab",
-     "label": "拆蟹",
-     "group": "學一下"
+     "slug": "shell",
+     "label": "蝦蟹貝",
+     "group": "吃魚"
     },
     {
-     "slug": "order",
-     "label": "你的單",
-     "group": "吃"
-    },
-    {
-     "slug": "feast",
-     "label": "頭家配一席",
-     "group": "吃"
-    },
-    {
-     "slug": "reservations",
-     "label": "留位",
-     "group": "吃"
+     "slug": "book",
+     "label": "訂位",
+     "group": "來店裡"
     },
     {
      "slug": "visit",
-     "label": "來十八丁",
-     "group": "吃"
-    },
-    {
-     "slug": "about",
-     "label": "碼頭的一天",
-     "group": "檔口"
-    },
-    {
-     "slug": "faq",
-     "label": "貼在牆上",
-     "group": "檔口"
-    },
-    {
-     "slug": "privacy",
-     "label": "個人資料",
-     "group": "其他"
-    },
-    {
-     "slug": "404",
-     "label": "找不到",
-     "group": "其他"
+     "label": "怎麼來",
+     "group": "來店裡"
     }
    ],
    "needs": [
     "免费"
    ],
-   "license": "库内自有",
+   "license": "版面和程式是自己做的；照片和图版来自外面，部分没有查到授权，来源写在 images.json。",
    "format": "fragments",
    "tokens": {
     "colors": {
-     "primary": "#d5122b",
-     "secondary": "#f8ee3c",
-     "text": "#14110f",
-     "accent": "#ff5a9d",
-     "surface": "#fbf9f2",
-     "border": "#14110f"
+     "primary": "#12343b",
+     "secondary": "#d2e2dd",
+     "text": "#12343b",
+     "accent": "#a53a0a",
+     "surface": "#f7faf8",
+     "border": "#a9bbb9"
     },
     "fonts": {
-     "head": "Dela Gothic One",
-     "body": "LXGW Marker Gothic"
+     "head": "Chiron Sung HK",
+     "body": "Chiron GoRound TC"
     },
     "tok": {
      "radius": "0px",
-     "hlh": "1.02",
-     "hw": "400",
+     "hlh": "1.36",
+     "hw": "700",
      "hcase": "none",
-     "hls": "-.04em",
-     "h1": "200px",
-     "h2": "136px",
-     "h3": "60px",
-     "pad": "120px",
-     "ew": "400",
-     "stat": "var(--c-text)",
-     "fsb": "20px"
+     "hls": "0",
+     "h1": "50px",
+     "h2": "44px",
+     "h3": "24px",
+     "pad": "88px",
+     "ew": "500",
+     "stat": "var(--c-accent)",
+     "fsb": "17px"
     }
    },
    "files": {
-    "dir": "library/templates/air-pasang",
-    "meta": "library/templates/air-pasang/template.json",
-    "doc": "library/templates/air-pasang/TEMPLATE.md",
-    "pages": "library/templates/air-pasang/pages",
-    "design_doc": "library/styles/air-pasang/DESIGN.md"
+    "dir": "library/templates/whole-fish",
+    "meta": "library/templates/whole-fish/template.json",
+    "doc": "library/templates/whole-fish/TEMPLATE.md",
+    "pages": "library/templates/whole-fish/pages",
+    "design_doc": "library/styles/whole-fish/DESIGN.md"
    },
    "api": {
-    "full": "/api/website/templates/food/air-pasang/air-pasang.json",
-    "site_json": "/api/website/templates/food/air-pasang/air-pasang.site.json",
-    "html_zip": "/api/website/templates/food/air-pasang/air-pasang-html-site.zip",
-    "php_zip": "/api/website/templates/food/air-pasang/air-pasang-php-site.zip"
+    "full": "/api/website/templates/food/whole-fish/whole-fish.json",
+    "site_json": "/api/website/templates/food/whole-fish/whole-fish.site.json",
+    "html_zip": "/api/website/templates/food/whole-fish/whole-fish-html-site.zip",
+    "php_zip": "/api/website/templates/food/whole-fish/whole-fish-php-site.zip"
    },
-   "preview": "/#/template/air-pasang",
+   "preview": "/#/template/whole-fish",
    "domain": "website"
   },
   {

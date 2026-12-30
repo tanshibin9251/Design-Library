@@ -1,0 +1,76 @@
+{
+  "format": "fragments",
+  "slug": "whole-fish",
+  "name": "Whole Fish",
+  "zh": "潮水海鲜：一条鱼的吃法",
+  "tag": "A fishing-village seafood restaurant built around one whole fish: tap a part to see how it is cooked, pick today’s catch by weight, and the order slip adds up as you go.",
+  "line": "点鱼身上的部位看怎么煮，挑今天到的鱼和重量，留鱼单当场算好价钱",
+  "colors": {
+    "primary": "#12343b",
+    "secondary": "#d2e2dd",
+    "text": "#12343b",
+    "accent": "#a53a0a",
+    "surface": "#f7faf8",
+    "border": "#a9bbb9"
+  },
+  "fonts": {
+    "head": "Chiron Sung HK",
+    "body": "Chiron GoRound TC"
+  },
+  "tok": {
+    "radius": "0px",
+    "hlh": "1.36",
+    "hw": "700",
+    "hcase": "none",
+    "hls": "0",
+    "h1": "50px",
+    "h2": "44px",
+    "h3": "24px",
+    "pad": "88px",
+    "ew": "500",
+    "stat": "var(--c-accent)",
+    "fsb": "17px"
+  },
+  "types": [
+    "booking"
+  ],
+  "industries": [
+    "restaurant"
+  ],
+  "styles": [
+    "warm"
+  ],
+  "license": "版面和程式是自己做的；照片和图版来自外面，部分没有查到授权，来源写在 images.json。",
+  "pages": [
+    {
+      "slug": "home",
+      "label": "首頁",
+      "group": "吃魚"
+    },
+    {
+      "slug": "fish",
+      "label": "今天的魚",
+      "group": "吃魚"
+    },
+    {
+      "slug": "cook",
+      "label": "煮法",
+      "group": "吃魚"
+    },
+    {
+      "slug": "shell",
+      "label": "蝦蟹貝",
+      "group": "吃魚"
+    },
+    {
+      "slug": "book",
+      "label": "訂位",
+      "group": "來店裡"
+    },
+    {
+      "slug": "visit",
+      "label": "怎麼來",
+      "group": "來店裡"
+    }
+  ]
+}

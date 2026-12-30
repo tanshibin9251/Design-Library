@@ -12,7 +12,7 @@
 | [Enterprise Blue](./templates/enterprise-blue/TEMPLATE.md)（`enterprise-blue`） | 21 | Business & Consulting | Corporate & Professional | 完整可定制 |
 | [Auberge Noir](./templates/fine-dining/TEMPLATE.md)（`fine-dining`） | 21 | Restaurant & Cafe | Dark & Moody | 完整可定制 |
 | [Hap Lok Lau](./templates/hap-lok/TEMPLATE.md)（`hap-lok`） | 12 | Restaurant & Cafe | Retro & Vintage | 完整可定制 |
-| [Air Pasang](./templates/air-pasang/TEMPLATE.md)（`air-pasang`） | 14 | Restaurant & Cafe | Bold & Loud | 完整可定制 |
+| [Whole Fish](./templates/whole-fish/TEMPLATE.md)（`whole-fish`） | 6 | Restaurant & Cafe | Warm & Natural | 完整可定制 |
 | [Nana](./templates/nana-omakase/TEMPLATE.md)（`nana-omakase`） | 14 | Restaurant & Cafe | Minimal & Clean | 完整可定制 |
 | [Chez Odile](./templates/chez-odile/TEMPLATE.md)（`chez-odile`） | 14 | Restaurant & Cafe | Retro & Vintage | 完整可定制 |
 | [Café Debout](./templates/cafe-debout/TEMPLATE.md)（`cafe-debout`） | 6 | Restaurant & Cafe | Minimal & Clean | 完整可定制 |

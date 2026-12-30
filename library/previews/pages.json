@@ -16,21 +16,6 @@
    "team": "team"
   }
  },
- "air-pasang": {
-  "v": "3b2634b6",
-  "h": 5200,
-  "sec": {
-   "footer": 556,
-   "price": 1000,
-   "faq": 1000,
-   "contact": 1000
-  },
-  "pg": {
-   "price": "menu",
-   "faq": "faq",
-   "contact": "visit"
-  }
- },
  "aizome-goods": {
   "v": "9a40a08a",
   "h": 5200,
@@ -1155,6 +1140,17 @@
    "price": "packages",
    "faq": "faq",
    "contact": "enquire"
+  }
+ },
+ "whole-fish": {
+  "v": "af552334",
+  "h": 5200,
+  "sec": {
+   "footer": 263,
+   "contact": 1000
+  },
+  "pg": {
+   "contact": "book"
   }
  },
  "wok-and-steam": {

@@ -16,7 +16,7 @@
 | 构建、导出、排错 | `HOW_IT_WORKS.md` |
 | 入库、生成或复用设计 | `docs/CONTENT_WORKFLOWS.md`、`library/FORMAT.md`、目标条目的说明 |
 | 继续模板升级 / 查验收范围 | `docs/TEMPLATE_UPGRADE_STATUS.md`、目标模板 `TEMPLATE.md`；共用层在 `build/template_enhance.py` |
-| **新做或重做模板** | `docs/TASTE.md`（先做首页给使用者看，点头才做内页）、`library/templates/air-pasang/TEMPLATE.md` 当格式样本 |
+| **新做或重做模板** | `docs/TASTE.md`（先做首页给使用者看，点头才做内页）、`library/templates/whole-fish/TEMPLATE.md` 当格式样本 |
 | 改网站导航 / 收集体验 | `docs/WEBSITE_REVIEW.md`、`build/src/app.js`、`build/src/app.css` |
 
 数量、分类和公共路径以源码与实际生成结果为准：`library/taxonomy.json`、各条目元数据、`build/paths.py`。`library/catalog.json` 和 `library/INDEX.md` 是生成目录，可能尚未刷新。不要在规则里维护资源总数。
