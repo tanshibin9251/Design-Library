@@ -106,21 +106,6 @@
    "team": "team"
   }
  },
- "bibik-lian": {
-  "v": "18f686c4",
-  "h": 2536,
-  "sec": {
-   "footer": 312,
-   "price": 1000,
-   "faq": 408,
-   "contact": 567
-  },
-  "pg": {
-   "price": "menu",
-   "faq": "faq",
-   "contact": "book"
-  }
- },
  "blue-hour": {
   "v": "b75dc424",
   "h": 5200,
@@ -435,19 +420,6 @@
    "faq": "faq",
    "contact": "contact",
    "team": "speakers"
-  }
- },
- "fei-chang": {
-  "v": "1a21668b",
-  "h": 3568,
-  "sec": {
-   "footer": 331,
-   "price": 798,
-   "faq": 688
-  },
-  "pg": {
-   "price": "tickets",
-   "faq": "faq"
   }
  },
  "fermata-piano": {
