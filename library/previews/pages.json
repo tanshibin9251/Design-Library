@@ -722,19 +722,6 @@
    "team": "team"
   }
  },
- "nana-omakase": {
-  "v": "b9342a2f",
-  "h": 2310,
-  "sec": {
-   "footer": 301,
-   "faq": 648,
-   "contact": 1000
-  },
-  "pg": {
-   "faq": "faq",
-   "contact": "visit"
-  }
- },
  "neon-nexus": {
   "v": "f6c9cb3d",
   "h": 3056,
@@ -996,6 +983,17 @@
   "pg": {
    "faq": "faq",
    "contact": "visit"
+  }
+ },
+ "seven-seats": {
+  "v": "8044e534",
+  "h": 5031,
+  "sec": {
+   "footer": 155,
+   "contact": 1000
+  },
+  "pg": {
+   "contact": "book"
   }
  },
  "sprint-gear": {

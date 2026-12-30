@@ -13,7 +13,7 @@
 | [Auberge Noir](./templates/fine-dining/TEMPLATE.md)（`fine-dining`） | 21 | Restaurant & Cafe | Dark & Moody | 完整可定制 |
 | [Hap Lok Lau](./templates/hap-lok/TEMPLATE.md)（`hap-lok`） | 12 | Restaurant & Cafe | Retro & Vintage | 完整可定制 |
 | [Whole Fish](./templates/whole-fish/TEMPLATE.md)（`whole-fish`） | 6 | Restaurant & Cafe | Warm & Natural | 完整可定制 |
-| [Nana](./templates/nana-omakase/TEMPLATE.md)（`nana-omakase`） | 14 | Restaurant & Cafe | Minimal & Clean | 完整可定制 |
+| [Seven Seats](./templates/seven-seats/TEMPLATE.md)（`seven-seats`） | 6 | Restaurant & Cafe | Japanese | 完整可定制 |
 | [Chez Odile](./templates/chez-odile/TEMPLATE.md)（`chez-odile`） | 14 | Restaurant & Cafe | Retro & Vintage | 完整可定制 |
 | [Café Debout](./templates/cafe-debout/TEMPLATE.md)（`cafe-debout`） | 6 | Restaurant & Cafe | Minimal & Clean | 完整可定制 |
 | [Sejuk](./templates/sejuk/TEMPLATE.md)（`sejuk`） | 14 | Restaurant & Cafe | Playful & Colorful | 完整可定制 |

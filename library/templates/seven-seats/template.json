@@ -1,0 +1,76 @@
+{
+  "format": "fragments",
+  "slug": "seven-seats",
+  "name": "Seven Seats",
+  "zh": "七席：七种颜色的寿司吧台",
+  "tag": "A seven-seat sushi counter told through the colours of its seven pieces: open one, cross out what you cannot eat, pick a night and a seat, and the slip fills itself in.",
+  "line": "七条鱼的颜色从淡排到浓，点掉不能吃的就换一贯，选日子和座位，留位单当场写好",
+  "colors": {
+    "primary": "#1b1614",
+    "secondary": "#e9e3d7",
+    "text": "#1b1614",
+    "accent": "#a01c33",
+    "surface": "#f5f3ee",
+    "border": "#c9c0b2"
+  },
+  "fonts": {
+    "head": "Cactus Classical Serif",
+    "body": "Chocolate Classical Sans"
+  },
+  "tok": {
+    "radius": "0px",
+    "hlh": "1.38",
+    "hw": "400",
+    "hcase": "none",
+    "hls": "0.01em",
+    "h1": "48px",
+    "h2": "40px",
+    "h3": "24px",
+    "pad": "76px",
+    "ew": "400",
+    "stat": "var(--c-accent)",
+    "fsb": "17px"
+  },
+  "types": [
+    "booking"
+  ],
+  "industries": [
+    "restaurant"
+  ],
+  "styles": [
+    "japanese"
+  ],
+  "license": "版面和程式是自己做的；照片来自外面，没有查到授权，来源写在 images.json。",
+  "pages": [
+    {
+      "slug": "home",
+      "label": "首頁",
+      "group": "吃什麼"
+    },
+    {
+      "slug": "tonight",
+      "label": "今晚七貫",
+      "group": "吃什麼"
+    },
+    {
+      "slug": "cannot-eat",
+      "label": "不能吃的",
+      "group": "吃什麼"
+    },
+    {
+      "slug": "chef",
+      "label": "師傅",
+      "group": "吃什麼"
+    },
+    {
+      "slug": "book",
+      "label": "訂位",
+      "group": "來店裡"
+    },
+    {
+      "slug": "visit",
+      "label": "怎麼來",
+      "group": "來店裡"
+    }
+  ]
+}

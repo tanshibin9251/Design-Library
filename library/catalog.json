@@ -1995,22 +1995,22 @@
    "domain": "website"
   },
   {
-   "id": "template:nana-omakase",
+   "id": "template:seven-seats",
    "kind": "template",
-   "slug": "nana-omakase",
-   "name": "Nana",
-   "name_zh": "七席寿司吧台",
+   "slug": "seven-seats",
+   "name": "Seven Seats",
+   "name_zh": "七席：七种颜色的寿司吧台",
    "tracks": [
     "web",
     "elementor"
    ],
    "local_only": false,
-   "summary": "A seven-seat omakase counter in white: one course at a time, an evening drawn to scale, seats picked along a single line, and a menu that changes with what you can’t eat.",
-   "summary_zh": "很安静的白色寿司吧台：一次只上一道，七个座位就是导航，可以换掉不能吃的再选座位",
+   "summary": "A seven-seat sushi counter told through the colours of its seven pieces: open one, cross out what you cannot eat, pick a night and a seat, and the slip fills itself in.",
+   "summary_zh": "七条鱼的颜色从淡排到浓，点掉不能吃的就换一贯，选日子和座位，留位单当场写好",
    "tags": [
     "booking",
     "restaurant",
-    "minimal"
+    "japanese"
    ],
    "types": [
     "booking"
@@ -2019,126 +2019,86 @@
     "restaurant"
    ],
    "styles": [
-    "minimal"
+    "japanese"
    ],
-   "page_count": 14,
+   "page_count": 6,
    "pages": [
     {
      "slug": "home",
-     "label": "Home",
-     "group": "Counter"
+     "label": "首頁",
+     "group": "吃什麼"
     },
     {
-     "slug": "evening",
-     "label": "The evening",
-     "group": "Counter"
-    },
-    {
-     "slug": "seats",
-     "label": "Seats",
-     "group": "Counter"
-    },
-    {
-     "slug": "fish",
-     "label": "Fish",
-     "group": "What is served"
-    },
-    {
-     "slug": "rice",
-     "label": "Rice",
-     "group": "What is served"
-    },
-    {
-     "slug": "drinks",
-     "label": "Drinks",
-     "group": "What is served"
+     "slug": "tonight",
+     "label": "今晚七貫",
+     "group": "吃什麼"
     },
     {
      "slug": "cannot-eat",
-     "label": "What you can’t eat",
-     "group": "What is served"
+     "label": "不能吃的",
+     "group": "吃什麼"
     },
     {
      "slug": "chef",
-     "label": "The chef",
-     "group": "The house"
+     "label": "師傅",
+     "group": "吃什麼"
     },
     {
-     "slug": "rules",
-     "label": "Seven rules",
-     "group": "The house"
-    },
-    {
-     "slug": "whole-counter",
-     "label": "The whole counter",
-     "group": "The house"
+     "slug": "book",
+     "label": "訂位",
+     "group": "來店裡"
     },
     {
      "slug": "visit",
-     "label": "Getting here",
-     "group": "The house"
-    },
-    {
-     "slug": "faq",
-     "label": "Questions",
-     "group": "The house"
-    },
-    {
-     "slug": "privacy",
-     "label": "Privacy",
-     "group": "Other"
-    },
-    {
-     "slug": "404",
-     "label": "Not found",
-     "group": "Other"
+     "label": "怎麼來",
+     "group": "來店裡"
     }
    ],
    "needs": [
     "免费"
    ],
-   "license": "库内自有",
+   "license": "版面和程式是自己做的；照片来自外面，没有查到授权，来源写在 images.json。",
    "format": "fragments",
    "tokens": {
     "colors": {
-     "primary": "#7c1f16",
-     "secondary": "#e9e7e4",
-     "text": "#1b1918",
-     "accent": "#7c1f16",
-     "surface": "#f7f7f6",
-     "border": "#cfccc7"
+     "primary": "#1b1614",
+     "secondary": "#e9e3d7",
+     "text": "#1b1614",
+     "accent": "#a01c33",
+     "surface": "#f5f3ee",
+     "border": "#c9c0b2"
     },
     "fonts": {
-     "head": "Zen Old Mincho",
-     "body": "Hanken Grotesk"
+     "head": "Cactus Classical Serif",
+     "body": "Chocolate Classical Sans"
     },
     "tok": {
      "radius": "0px",
-     "hlh": "1.35",
+     "hlh": "1.38",
      "hw": "400",
      "hcase": "none",
-     "hls": ".005em",
-     "h1": "28px",
-     "h2": "28px",
-     "h3": "21px",
-     "pad": "120px",
+     "hls": "0.01em",
+     "h1": "48px",
+     "h2": "40px",
+     "h3": "24px",
+     "pad": "76px",
      "ew": "400",
-     "stat": "var(--c-text)",
-     "fsb": "16px"
+     "stat": "var(--c-accent)",
+     "fsb": "17px"
     }
    },
    "files": {
-    "dir": "library/templates/nana-omakase",
-    "meta": "library/templates/nana-omakase/template.json",
-    "doc": "library/templates/nana-omakase/TEMPLATE.md",
-    "pages": "library/templates/nana-omakase/pages",
-    "design_doc": "library/styles/nana-omakase/DESIGN.md"
+    "dir": "library/templates/seven-seats",
+    "meta": "library/templates/seven-seats/template.json",
+    "doc": "library/templates/seven-seats/TEMPLATE.md",
+    "pages": "library/templates/seven-seats/pages",
+    "design_doc": "library/styles/seven-seats/DESIGN.md"
    },
    "api": {
-    "full": "/api/website/templates/food/nana-omakase/nana-omakase.json",
-    "site_json": "/api/website/templates/food/nana-omakase/nana-omakase.site.json"
+    "full": "/api/website/templates/food/seven-seats/seven-seats.json",
+    "site_json": "/api/website/templates/food/seven-seats/seven-seats.site.json"
    },
-   "preview": "/#/template/nana-omakase",
+   "preview": "/#/template/seven-seats",
    "domain": "website"
   },
   {
