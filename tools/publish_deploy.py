@@ -1,7 +1,9 @@
 """Publish a checked public_html tree without changing the main checkout.
 
-Run by GitHub Actions. An isolated Git index builds the deploy commit; existing
-deploy history is preserved and pushes are fast-forward only (never forced).
+Run by GitHub Actions. An isolated Git index builds the deploy commit. The
+deploy branch holds one parentless commit, replaced on every publish: Hostinger
+clones the whole branch and times out when old builds pile up. Only deploy is
+force-pushed, with a lease; main and its history are never touched.
 """
 import os
 from pathlib import Path
@@ -34,10 +36,9 @@ def publish():
         print('main has advanced; the newer workflow run will publish instead.')
         return
     remote = git('ls-remote', '--heads', 'origin', 'refs/heads/deploy')
-    parent = None
-    if remote:
-        git('fetch', '--no-tags', 'origin', 'refs/heads/deploy')
-        parent = git('rev-parse', 'FETCH_HEAD')
+    previous = remote.split()[0] if remote else ''
+    if previous:
+        git('fetch', '--no-tags', '--depth=1', 'origin', 'refs/heads/deploy')
     with tempfile.TemporaryDirectory(prefix='design-library-index-') as temporary:
         env = dict(os.environ)
         env.update(GIT_INDEX_FILE=str(Path(temporary) / 'index'),
@@ -50,14 +51,14 @@ def publish():
         git('--git-dir', git_dir, '--work-tree', str(output), '-C', str(output),
             'add', '--all', '--force', '--', '.', env=env)
         tree = git('write-tree', env=env)
-        if parent and tree == git('rev-parse', f'{parent}^{{tree}}'):
-            print('Website is unchanged; deploy branch already matches.')
-            return
-        args = ['commit-tree', tree]
-        if parent:
-            args.extend(['-p', parent])
-        commit = git(*args, env=env, input=f'Build website from main {source}\n')
-    git('push', 'origin', f'{commit}:refs/heads/deploy')
+        if previous:
+            # The raw commit shows its parents even in a shallow clone.
+            header = git('cat-file', 'commit', previous).split('\n\n')[0].splitlines()
+            if header[0] == f'tree {tree}' and not any(x.startswith('parent ') for x in header):
+                print('Website is unchanged; deploy branch already matches.')
+                return
+        commit = git('commit-tree', tree, env=env, input=f'Build website from main {source}\n')
+    git('push', f'--force-with-lease=refs/heads/deploy:{previous}', 'origin', f'{commit}:refs/heads/deploy')
     print(f'Published deploy commit {commit} from main {source}')
     summary = os.environ.get('GITHUB_STEP_SUMMARY')
     if summary:

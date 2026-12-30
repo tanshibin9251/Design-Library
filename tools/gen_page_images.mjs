@@ -38,7 +38,9 @@ const READY=`(async()=>{await Promise.race([Promise.all([document.fonts.ready,..
 const BODY=`(()=>{const M=document.querySelector('main');if(!M)return null;const a=M.getBoundingClientRect(),h1=M.querySelector('h1');let top=a.top+scrollY;if(h1){let e=h1;while(e.parentElement!==M&&e.parentElement.getBoundingClientRect().height<520&&e.parentElement.getBoundingClientRect().height<a.height*.6)e=e.parentElement;top=e.getBoundingClientRect().bottom+scrollY;const nx=e.nextElementSibling;if(nx)top=Math.min(top,Math.max(e.getBoundingClientRect().top+h1.getBoundingClientRect().height,nx.getBoundingClientRect().top-24)+scrollY)}return JSON.stringify([top,a.bottom+scrollY-top])})()`;
 const queue=[...jobs],meta={};let done=0;
 async function worker(t){let j;while(j=queue.shift()){
- const dir=path.join(tmp,j.slug),src=path.join(PUB,j.g,j.slug,j.slug),zip=[src+'-html-site.zip',src+'-site.zip'].find(f=>fs.existsSync(f));fs.mkdirSync(dir,{recursive:true});
+ const dir=path.join(tmp,j.slug),zdir=path.join(tmp,'zip',j.slug);fs.mkdirSync(dir,{recursive:true});fs.mkdirSync(zdir,{recursive:true});
+ const ex=spawnSync(process.platform==='win32'?'py':'python3',['-X','utf8',path.join(ROOT,'tools/check/export_local.py'),j.slug,zdir],{encoding:'utf8'});if(ex.status){console.error('× 导出失败',j.slug,ex.stderr);continue}
+ const zip=['-html-site.zip','-site.zip'].map(e=>path.join(zdir,j.slug+e)).find(f=>fs.existsSync(f));
  if(spawnSync(tar,['-xf',zip,'-C',dir]).status){console.error('× 解压失败',j.slug);continue}
  const png=path.join(tmp,'png',j.slug);fs.mkdirSync(png,{recursive:true});const o={g:j.g,h:0,sec:{},pg:{}};let ok=true;
  const go=async p=>{await t.cmd('Page.navigate',{url:pathToFileURL(path.join(dir,p+'.html')).href});await sleep(500);await t.ev(READY)};

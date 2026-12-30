@@ -10,7 +10,7 @@
 然后再跑一次 python build/build.py，网站会自动使用这些图片。
 需要：本机 Chrome 或 Edge；JPEG 转换用 Pillow，没有就用 Windows 自带的 System.Drawing；都没有则保留 PNG。
 """
-import argparse, hashlib, json, os, shutil, subprocess, sys, tempfile, zipfile
+import argparse, hashlib, io, json, os, shutil, subprocess, sys, tempfile, zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -18,6 +18,17 @@ ROOT = Path(__file__).resolve().parent.parent
 PUB = ROOT / "public_html"
 LIB = ROOT / "library"
 OUT = LIB / "previews"
+sys.path.insert(0, str(ROOT / "build"))
+import dlib, site_export as SE
+
+
+def export_html(slug, dest):
+    """把模板的 HTML 下载包解开到 dest。公开网站里不放压缩包，所以从源文件现做；documents 模板返回 False。"""
+    x = dlib.load_template(slug, full=True)
+    if x["format"] != "fragments":
+        return False
+    zipfile.ZipFile(io.BytesIO(SE.make_zip(SE.zip_html(x, SE.settings(x))))).extractall(dest)
+    return True
 
 
 def browser():
@@ -80,7 +91,6 @@ def main():
     a = ap.parse_args()
     if a.local:
         global PUB
-        sys.path.insert(0, str(ROOT / "build"))
         import paths
         PUB = paths.LOCAL_SITE
     chrome = browser()
@@ -101,8 +111,7 @@ def main():
     for d in sorted((PUB / "api/website/templates").glob("*/*")):
         if not d.is_dir() or (only and d.name not in only):
             continue
-        z = d / f"{d.name}-html-site.zip"
-        if not z.exists():
+        if dlib.load_template(d.name, full=False)["format"] != "fragments":
             continue
         src = LIB / "templates" / d.name
         key = "t-" + d.name
@@ -113,7 +122,7 @@ def main():
         dest = OUT / "templates" / d.parent.name / f"{d.name}.jpg"
         if not a.force and hashes.get(key) == h and dest.exists():
             continue
-        jobs.append(("t", d.name, key, h, z, dest))
+        jobs.append(("t", d.name, key, h, None, dest))
     # effects
     for p in sorted((PUB / "api/website/effects").glob("*/*/*.html")):
         if only and p.stem not in only:
@@ -131,7 +140,7 @@ def main():
         png = tmp / f"{key}.png"
         if kind == "t":
             d = tmp / ("x_" + slug)
-            zipfile.ZipFile(src).extractall(d)
+            export_html(slug, d)
             ok = shoot(chrome, (d / "index.html").as_uri(), png, 1280, 800, 0.5)
         else:
             w = tmp / f"{key}.html"

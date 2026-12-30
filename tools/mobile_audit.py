@@ -12,12 +12,23 @@
 检查项：横向溢出（页面比视口宽）、触摸目标 < 40px（仅效果）、字号 < 12px（仅模板）。
 退出码 0 = 全部通过；1 = 有问题。需要本机安装 Chrome 或 Edge。
 """
-import argparse, html as H, json, re, shutil, subprocess, sys, tempfile, zipfile
+import argparse, html as H, io, json, re, shutil, subprocess, sys, tempfile, zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PUB = ROOT / "public_html"
+sys.path.insert(0, str(ROOT / "build"))
+import dlib, site_export as SE
+
+
+def export_html(slug, dest):
+    """把模板的 HTML 下载包解开到 dest。公开网站里不放压缩包，所以从源文件现做；documents 模板返回 False。"""
+    x = dlib.load_template(slug, full=True)
+    if x["format"] != "fragments":
+        return False
+    zipfile.ZipFile(io.BytesIO(SE.make_zip(SE.zip_html(x, SE.settings(x))))).extractall(dest)
+    return True
 TOUCH = "--blink-settings=primaryPointerType=2,availablePointerTypes=2,primaryHoverType=1,availableHoverTypes=1"
 
 
@@ -73,12 +84,9 @@ def audit_templates(browser, width, only, all_pages, tmp):
     for d in sorted((PUB / "api/website/templates").glob("*/*")):
         if not d.is_dir() or (only and d.name not in only):
             continue
-        z = d / f"{d.name}-html-site.zip"
-        if not z.exists():
-            continue
         out = tmp / ("t_" + d.name)
-        if not out.exists():
-            zipfile.ZipFile(z).extractall(out)
+        if not out.exists() and not export_html(d.name, out):
+            continue
         pages = sorted(p.name for p in out.glob("*.html")) if all_pages else ["index.html"]
         jobs += [(d.name, out, pg) for pg in pages]
 

@@ -5,7 +5,7 @@
 1. 资源文件先放 `_work/inbox/`，检查来源、许可、依赖和重复情况。
 2. 导入工具或人工把规范化内容写入 `library/`，更新必要的 order / taxonomy。
 3. `build/dlib.py` 读取原始数据，`catalog.py` 组织目录；同一批读取与导出模块供 MCP 使用。
-4. `build/build.py` 写本地 catalog / INDEX，再生成不含受限条目的公共目录、manifest、API、缩略图副本及下载包。
+4. `build/build.py` 写本地 catalog / INDEX，再生成不含受限条目的公共目录、manifest、API 和缩略图副本。下载包不放进公开输出，由网站在浏览器里现打包。
 5. Hostinger 的 `index.php` 输出外壳并嵌入 manifest。前端由 hash 路由切换列表和预览，较重的详情在打开时加载。
 6. 用户在浏览器预览、定制、复制、下载，或由本地 MCP 搜索及导出。
 

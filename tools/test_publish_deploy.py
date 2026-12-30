@@ -61,7 +61,7 @@ class PublishTest(unittest.TestCase):
         with contextlib.redirect_stdout(io.StringIO()):
             publish_deploy.publish()
 
-    def test_bootstrap_update_and_noop_preserve_main_and_history(self):
+    def test_bootstrap_update_and_noop_keep_one_commit_and_preserve_main(self):
         self.publish()
         first = self.run_git('rev-parse', 'deploy', remote=True)
         tree = self.run_git('ls-tree', '--name-only', 'deploy', remote=True)
@@ -73,9 +73,22 @@ class PublishTest(unittest.TestCase):
         self.assertEqual(self.run_git('rev-parse', 'deploy', remote=True), first)
         (self.output / 'index.php').write_text('Website v2')
         self.publish()
-        self.assertEqual(self.run_git('rev-parse', 'deploy^', remote=True), first)
+        self.assertNotEqual(self.run_git('rev-parse', 'deploy', remote=True), first)
+        self.assertEqual(self.run_git('rev-list', '--count', 'deploy', remote=True), '1')
+        self.assertEqual(self.run_git('rev-parse', 'main', remote=True), self.sha)
         self.assertEqual(self.run_git('show', 'deploy:index.php', remote=True), 'Website v2')
         self.assertEqual(self.run_git('rev-parse', 'HEAD'), self.sha)
+
+    def test_replaces_existing_history_even_when_website_is_unchanged(self):
+        self.publish()
+        tree = self.run_git('rev-parse', 'deploy^{tree}', remote=True)
+        parent = self.run_git('rev-parse', 'deploy', remote=True)
+        old = self.run_git('-c', 'user.name=T', '-c', 'user.email=t@example.invalid',
+                           'commit-tree', tree, '-p', parent, '-m', 'Old', remote=True)
+        self.run_git('update-ref', 'refs/heads/deploy', old, remote=True)
+        self.publish()
+        self.assertEqual(self.run_git('rev-list', '--count', 'deploy', remote=True), '1')
+        self.assertEqual(self.run_git('rev-parse', 'deploy^{tree}', remote=True), tree)
 
     def test_refuses_other_branches(self):
         with patch.dict(os.environ, {'GITHUB_REF': 'refs/heads/feature'}):

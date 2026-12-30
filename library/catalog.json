@@ -1382,9 +1382,7 @@
    },
    "api": {
     "full": "/api/website/templates/business/modern-saas/modern-saas.json",
-    "site_json": "/api/website/templates/business/modern-saas/modern-saas.site.json",
-    "html_zip": "/api/website/templates/business/modern-saas/modern-saas-html-site.zip",
-    "php_zip": "/api/website/templates/business/modern-saas/modern-saas-php-site.zip"
+    "site_json": "/api/website/templates/business/modern-saas/modern-saas.site.json"
    },
    "preview": "/#/template/modern-saas",
    "domain": "website"
@@ -1565,9 +1563,7 @@
    },
    "api": {
     "full": "/api/website/templates/business/enterprise-blue/enterprise-blue.json",
-    "site_json": "/api/website/templates/business/enterprise-blue/enterprise-blue.site.json",
-    "html_zip": "/api/website/templates/business/enterprise-blue/enterprise-blue-html-site.zip",
-    "php_zip": "/api/website/templates/business/enterprise-blue/enterprise-blue-php-site.zip"
+    "site_json": "/api/website/templates/business/enterprise-blue/enterprise-blue.site.json"
    },
    "preview": "/#/template/enterprise-blue",
    "domain": "website"
@@ -1749,9 +1745,7 @@
    },
    "api": {
     "full": "/api/website/templates/food/fine-dining/fine-dining.json",
-    "site_json": "/api/website/templates/food/fine-dining/fine-dining.site.json",
-    "html_zip": "/api/website/templates/food/fine-dining/fine-dining-html-site.zip",
-    "php_zip": "/api/website/templates/food/fine-dining/fine-dining-php-site.zip"
+    "site_json": "/api/website/templates/food/fine-dining/fine-dining.site.json"
    },
    "preview": "/#/template/fine-dining",
    "domain": "website"
@@ -1888,9 +1882,7 @@
    },
    "api": {
     "full": "/api/website/templates/food/hap-lok/hap-lok.json",
-    "site_json": "/api/website/templates/food/hap-lok/hap-lok.site.json",
-    "html_zip": "/api/website/templates/food/hap-lok/hap-lok-html-site.zip",
-    "php_zip": "/api/website/templates/food/hap-lok/hap-lok-php-site.zip"
+    "site_json": "/api/website/templates/food/hap-lok/hap-lok.site.json"
    },
    "preview": "/#/template/hap-lok",
    "domain": "website"
@@ -1997,9 +1989,7 @@
    },
    "api": {
     "full": "/api/website/templates/food/whole-fish/whole-fish.json",
-    "site_json": "/api/website/templates/food/whole-fish/whole-fish.site.json",
-    "html_zip": "/api/website/templates/food/whole-fish/whole-fish-html-site.zip",
-    "php_zip": "/api/website/templates/food/whole-fish/whole-fish-php-site.zip"
+    "site_json": "/api/website/templates/food/whole-fish/whole-fish.site.json"
    },
    "preview": "/#/template/whole-fish",
    "domain": "website"
@@ -2146,9 +2136,7 @@
    },
    "api": {
     "full": "/api/website/templates/food/nana-omakase/nana-omakase.json",
-    "site_json": "/api/website/templates/food/nana-omakase/nana-omakase.site.json",
-    "html_zip": "/api/website/templates/food/nana-omakase/nana-omakase-html-site.zip",
-    "php_zip": "/api/website/templates/food/nana-omakase/nana-omakase-php-site.zip"
+    "site_json": "/api/website/templates/food/nana-omakase/nana-omakase.site.json"
    },
    "preview": "/#/template/nana-omakase",
    "domain": "website"
@@ -2295,9 +2283,7 @@
    },
    "api": {
     "full": "/api/website/templates/food/chez-odile/chez-odile.json",
-    "site_json": "/api/website/templates/food/chez-odile/chez-odile.site.json",
-    "html_zip": "/api/website/templates/food/chez-odile/chez-odile-html-site.zip",
-    "php_zip": "/api/website/templates/food/chez-odile/chez-odile-php-site.zip"
+    "site_json": "/api/website/templates/food/chez-odile/chez-odile.site.json"
    },
    "preview": "/#/template/chez-odile",
    "domain": "website"
@@ -2404,9 +2390,7 @@
    },
    "api": {
     "full": "/api/website/templates/food/cafe-debout/cafe-debout.json",
-    "site_json": "/api/website/templates/food/cafe-debout/cafe-debout.site.json",
-    "html_zip": "/api/website/templates/food/cafe-debout/cafe-debout-html-site.zip",
-    "php_zip": "/api/website/templates/food/cafe-debout/cafe-debout-php-site.zip"
+    "site_json": "/api/website/templates/food/cafe-debout/cafe-debout.site.json"
    },
    "preview": "/#/template/cafe-debout",
    "domain": "website"
@@ -2553,9 +2537,7 @@
    },
    "api": {
     "full": "/api/website/templates/food/sejuk/sejuk.json",
-    "site_json": "/api/website/templates/food/sejuk/sejuk.site.json",
-    "html_zip": "/api/website/templates/food/sejuk/sejuk-html-site.zip",
-    "php_zip": "/api/website/templates/food/sejuk/sejuk-php-site.zip"
+    "site_json": "/api/website/templates/food/sejuk/sejuk.site.json"
    },
    "preview": "/#/template/sejuk",
    "domain": "website"
@@ -2751,9 +2733,7 @@
    },
    "api": {
     "full": "/api/website/templates/shop-fashion/boutique-rose/boutique-rose.json",
-    "site_json": "/api/website/templates/shop-fashion/boutique-rose/boutique-rose.site.json",
-    "html_zip": "/api/website/templates/shop-fashion/boutique-rose/boutique-rose-html-site.zip",
-    "php_zip": "/api/website/templates/shop-fashion/boutique-rose/boutique-rose-php-site.zip"
+    "site_json": "/api/website/templates/shop-fashion/boutique-rose/boutique-rose.site.json"
    },
    "preview": "/#/template/boutique-rose",
    "domain": "website"
@@ -2950,9 +2930,7 @@
    },
    "api": {
     "full": "/api/website/templates/business/bold-studio/bold-studio.json",
-    "site_json": "/api/website/templates/business/bold-studio/bold-studio.site.json",
-    "html_zip": "/api/website/templates/business/bold-studio/bold-studio-html-site.zip",
-    "php_zip": "/api/website/templates/business/bold-studio/bold-studio-php-site.zip"
+    "site_json": "/api/website/templates/business/bold-studio/bold-studio.site.json"
    },
    "preview": "/#/template/bold-studio",
    "domain": "website"
@@ -3154,9 +3132,7 @@
    },
    "api": {
     "full": "/api/website/templates/creative-media/magazine-classic/magazine-classic.json",
-    "site_json": "/api/website/templates/creative-media/magazine-classic/magazine-classic.site.json",
-    "html_zip": "/api/website/templates/creative-media/magazine-classic/magazine-classic-html-site.zip",
-    "php_zip": "/api/website/templates/creative-media/magazine-classic/magazine-classic-php-site.zip"
+    "site_json": "/api/website/templates/creative-media/magazine-classic/magazine-classic.site.json"
    },
    "preview": "/#/template/magazine-classic",
    "domain": "website"
@@ -3333,9 +3309,7 @@
    },
    "api": {
     "full": "/api/website/templates/food/restaurant-warm/restaurant-warm.json",
-    "site_json": "/api/website/templates/food/restaurant-warm/restaurant-warm.site.json",
-    "html_zip": "/api/website/templates/food/restaurant-warm/restaurant-warm-html-site.zip",
-    "php_zip": "/api/website/templates/food/restaurant-warm/restaurant-warm-php-site.zip"
+    "site_json": "/api/website/templates/food/restaurant-warm/restaurant-warm.site.json"
    },
    "preview": "/#/template/restaurant-warm",
    "domain": "website"
@@ -3516,9 +3490,7 @@
    },
    "api": {
     "full": "/api/website/templates/trades-industry/construction-pro/construction-pro.json",
-    "site_json": "/api/website/templates/trades-industry/construction-pro/construction-pro.site.json",
-    "html_zip": "/api/website/templates/trades-industry/construction-pro/construction-pro-html-site.zip",
-    "php_zip": "/api/website/templates/trades-industry/construction-pro/construction-pro-php-site.zip"
+    "site_json": "/api/website/templates/trades-industry/construction-pro/construction-pro.site.json"
    },
    "preview": "/#/template/construction-pro",
    "domain": "website"
@@ -3714,9 +3686,7 @@
    },
    "api": {
     "full": "/api/website/templates/health-wellness/fitness-energy/fitness-energy.json",
-    "site_json": "/api/website/templates/health-wellness/fitness-energy/fitness-energy.site.json",
-    "html_zip": "/api/website/templates/health-wellness/fitness-energy/fitness-energy-html-site.zip",
-    "php_zip": "/api/website/templates/health-wellness/fitness-energy/fitness-energy-php-site.zip"
+    "site_json": "/api/website/templates/health-wellness/fitness-energy/fitness-energy.site.json"
    },
    "preview": "/#/template/fitness-energy",
    "domain": "website"
@@ -3902,9 +3872,7 @@
    },
    "api": {
     "full": "/api/website/templates/business/neon-nexus/neon-nexus.json",
-    "site_json": "/api/website/templates/business/neon-nexus/neon-nexus.site.json",
-    "html_zip": "/api/website/templates/business/neon-nexus/neon-nexus-html-site.zip",
-    "php_zip": "/api/website/templates/business/neon-nexus/neon-nexus-php-site.zip"
+    "site_json": "/api/website/templates/business/neon-nexus/neon-nexus.site.json"
    },
    "preview": "/#/template/neon-nexus",
    "domain": "website"
@@ -4100,9 +4068,7 @@
    },
    "api": {
     "full": "/api/website/templates/travel-events-property/estate-prime/estate-prime.json",
-    "site_json": "/api/website/templates/travel-events-property/estate-prime/estate-prime.site.json",
-    "html_zip": "/api/website/templates/travel-events-property/estate-prime/estate-prime-html-site.zip",
-    "php_zip": "/api/website/templates/travel-events-property/estate-prime/estate-prime-php-site.zip"
+    "site_json": "/api/website/templates/travel-events-property/estate-prime/estate-prime.site.json"
    },
    "preview": "/#/template/estate-prime",
    "domain": "website"
@@ -4273,9 +4239,7 @@
    },
    "api": {
     "full": "/api/website/templates/health-wellness/dental-care/dental-care.json",
-    "site_json": "/api/website/templates/health-wellness/dental-care/dental-care.site.json",
-    "html_zip": "/api/website/templates/health-wellness/dental-care/dental-care-html-site.zip",
-    "php_zip": "/api/website/templates/health-wellness/dental-care/dental-care-php-site.zip"
+    "site_json": "/api/website/templates/health-wellness/dental-care/dental-care.site.json"
    },
    "preview": "/#/template/dental-care",
    "domain": "website"
@@ -4432,9 +4396,7 @@
    },
    "api": {
     "full": "/api/website/templates/food/retro-diner/retro-diner.json",
-    "site_json": "/api/website/templates/food/retro-diner/retro-diner.site.json",
-    "html_zip": "/api/website/templates/food/retro-diner/retro-diner-html-site.zip",
-    "php_zip": "/api/website/templates/food/retro-diner/retro-diner-php-site.zip"
+    "site_json": "/api/website/templates/food/retro-diner/retro-diner.site.json"
    },
    "preview": "/#/template/retro-diner",
    "domain": "website"
@@ -4610,9 +4572,7 @@
    },
    "api": {
     "full": "/api/website/templates/learning/bright-academy/bright-academy.json",
-    "site_json": "/api/website/templates/learning/bright-academy/bright-academy.site.json",
-    "html_zip": "/api/website/templates/learning/bright-academy/bright-academy-html-site.zip",
-    "php_zip": "/api/website/templates/learning/bright-academy/bright-academy-php-site.zip"
+    "site_json": "/api/website/templates/learning/bright-academy/bright-academy.site.json"
    },
    "preview": "/#/template/bright-academy",
    "domain": "website"
@@ -4813,9 +4773,7 @@
    },
    "api": {
     "full": "/api/website/templates/shop-fashion/clay-beauty/clay-beauty.json",
-    "site_json": "/api/website/templates/shop-fashion/clay-beauty/clay-beauty.site.json",
-    "html_zip": "/api/website/templates/shop-fashion/clay-beauty/clay-beauty-html-site.zip",
-    "php_zip": "/api/website/templates/shop-fashion/clay-beauty/clay-beauty-php-site.zip"
+    "site_json": "/api/website/templates/shop-fashion/clay-beauty/clay-beauty.site.json"
    },
    "preview": "/#/template/clay-beauty",
    "domain": "website"
@@ -4996,9 +4954,7 @@
    },
    "api": {
     "full": "/api/website/templates/shop-fashion/nordic-interiors/nordic-interiors.json",
-    "site_json": "/api/website/templates/shop-fashion/nordic-interiors/nordic-interiors.site.json",
-    "html_zip": "/api/website/templates/shop-fashion/nordic-interiors/nordic-interiors-html-site.zip",
-    "php_zip": "/api/website/templates/shop-fashion/nordic-interiors/nordic-interiors-php-site.zip"
+    "site_json": "/api/website/templates/shop-fashion/nordic-interiors/nordic-interiors.site.json"
    },
    "preview": "/#/template/nordic-interiors",
    "domain": "website"
@@ -5199,9 +5155,7 @@
    },
    "api": {
     "full": "/api/website/templates/creative-media/pixel-arena/pixel-arena.json",
-    "site_json": "/api/website/templates/creative-media/pixel-arena/pixel-arena.site.json",
-    "html_zip": "/api/website/templates/creative-media/pixel-arena/pixel-arena-html-site.zip",
-    "php_zip": "/api/website/templates/creative-media/pixel-arena/pixel-arena-php-site.zip"
+    "site_json": "/api/website/templates/creative-media/pixel-arena/pixel-arena.site.json"
    },
    "preview": "/#/template/pixel-arena",
    "domain": "website"
@@ -5387,9 +5341,7 @@
    },
    "api": {
     "full": "/api/website/templates/business/aurora-cowork/aurora-cowork.json",
-    "site_json": "/api/website/templates/business/aurora-cowork/aurora-cowork.site.json",
-    "html_zip": "/api/website/templates/business/aurora-cowork/aurora-cowork-html-site.zip",
-    "php_zip": "/api/website/templates/business/aurora-cowork/aurora-cowork-php-site.zip"
+    "site_json": "/api/website/templates/business/aurora-cowork/aurora-cowork.site.json"
    },
    "preview": "/#/template/aurora-cowork",
    "domain": "website"
@@ -5565,9 +5517,7 @@
    },
    "api": {
     "full": "/api/website/templates/community/quiet-grace/quiet-grace.json",
-    "site_json": "/api/website/templates/community/quiet-grace/quiet-grace.site.json",
-    "html_zip": "/api/website/templates/community/quiet-grace/quiet-grace-html-site.zip",
-    "php_zip": "/api/website/templates/community/quiet-grace/quiet-grace-php-site.zip"
+    "site_json": "/api/website/templates/community/quiet-grace/quiet-grace.site.json"
    },
    "preview": "/#/template/quiet-grace",
    "domain": "website"
@@ -5739,9 +5689,7 @@
    },
    "api": {
     "full": "/api/website/templates/trades-industry/green-acre/green-acre.json",
-    "site_json": "/api/website/templates/trades-industry/green-acre/green-acre.site.json",
-    "html_zip": "/api/website/templates/trades-industry/green-acre/green-acre-html-site.zip",
-    "php_zip": "/api/website/templates/trades-industry/green-acre/green-acre-php-site.zip"
+    "site_json": "/api/website/templates/trades-industry/green-acre/green-acre.site.json"
    },
    "preview": "/#/template/green-acre",
    "domain": "website"
@@ -5932,9 +5880,7 @@
    },
    "api": {
     "full": "/api/website/templates/trades-industry/swiftline/swiftline.json",
-    "site_json": "/api/website/templates/trades-industry/swiftline/swiftline.site.json",
-    "html_zip": "/api/website/templates/trades-industry/swiftline/swiftline-html-site.zip",
-    "php_zip": "/api/website/templates/trades-industry/swiftline/swiftline-php-site.zip"
+    "site_json": "/api/website/templates/trades-industry/swiftline/swiftline.site.json"
    },
    "preview": "/#/template/swiftline",
    "domain": "website"
@@ -6135,9 +6081,7 @@
    },
    "api": {
     "full": "/api/website/templates/shop-fashion/happy-paws/happy-paws.json",
-    "site_json": "/api/website/templates/shop-fashion/happy-paws/happy-paws.site.json",
-    "html_zip": "/api/website/templates/shop-fashion/happy-paws/happy-paws-html-site.zip",
-    "php_zip": "/api/website/templates/shop-fashion/happy-paws/happy-paws-php-site.zip"
+    "site_json": "/api/website/templates/shop-fashion/happy-paws/happy-paws.site.json"
    },
    "preview": "/#/template/happy-paws",
    "domain": "website"
@@ -6338,9 +6282,7 @@
    },
    "api": {
     "full": "/api/website/templates/trades-industry/fixit-home/fixit-home.json",
-    "site_json": "/api/website/templates/trades-industry/fixit-home/fixit-home.site.json",
-    "html_zip": "/api/website/templates/trades-industry/fixit-home/fixit-home-html-site.zip",
-    "php_zip": "/api/website/templates/trades-industry/fixit-home/fixit-home-php-site.zip"
+    "site_json": "/api/website/templates/trades-industry/fixit-home/fixit-home.site.json"
    },
    "preview": "/#/template/fixit-home",
    "domain": "website"
@@ -6521,9 +6463,7 @@
    },
    "api": {
     "full": "/api/website/templates/business/civic-hall/civic-hall.json",
-    "site_json": "/api/website/templates/business/civic-hall/civic-hall.site.json",
-    "html_zip": "/api/website/templates/business/civic-hall/civic-hall-html-site.zip",
-    "php_zip": "/api/website/templates/business/civic-hall/civic-hall-php-site.zip"
+    "site_json": "/api/website/templates/business/civic-hall/civic-hall.site.json"
    },
    "preview": "/#/template/civic-hall",
    "domain": "website"
@@ -6689,9 +6629,7 @@
    },
    "api": {
     "full": "/api/website/templates/community/hope-foundation/hope-foundation.json",
-    "site_json": "/api/website/templates/community/hope-foundation/hope-foundation.site.json",
-    "html_zip": "/api/website/templates/community/hope-foundation/hope-foundation-html-site.zip",
-    "php_zip": "/api/website/templates/community/hope-foundation/hope-foundation-php-site.zip"
+    "site_json": "/api/website/templates/community/hope-foundation/hope-foundation.site.json"
    },
    "preview": "/#/template/hope-foundation",
    "domain": "website"
@@ -6882,9 +6820,7 @@
    },
    "api": {
     "full": "/api/website/templates/travel-events-property/evergreen-weddings/evergreen-weddings.json",
-    "site_json": "/api/website/templates/travel-events-property/evergreen-weddings/evergreen-weddings.site.json",
-    "html_zip": "/api/website/templates/travel-events-property/evergreen-weddings/evergreen-weddings-html-site.zip",
-    "php_zip": "/api/website/templates/travel-events-property/evergreen-weddings/evergreen-weddings-php-site.zip"
+    "site_json": "/api/website/templates/travel-events-property/evergreen-weddings/evergreen-weddings.site.json"
    },
    "preview": "/#/template/evergreen-weddings",
    "domain": "website"
@@ -7075,9 +7011,7 @@
    },
    "api": {
     "full": "/api/website/templates/travel-events-property/wanderlust-travel/wanderlust-travel.json",
-    "site_json": "/api/website/templates/travel-events-property/wanderlust-travel/wanderlust-travel.site.json",
-    "html_zip": "/api/website/templates/travel-events-property/wanderlust-travel/wanderlust-travel-html-site.zip",
-    "php_zip": "/api/website/templates/travel-events-property/wanderlust-travel/wanderlust-travel-php-site.zip"
+    "site_json": "/api/website/templates/travel-events-property/wanderlust-travel/wanderlust-travel.site.json"
    },
    "preview": "/#/template/wanderlust-travel",
    "domain": "website"
@@ -7273,9 +7207,7 @@
    },
    "api": {
     "full": "/api/website/templates/trades-industry/autoline-motors/autoline-motors.json",
-    "site_json": "/api/website/templates/trades-industry/autoline-motors/autoline-motors.site.json",
-    "html_zip": "/api/website/templates/trades-industry/autoline-motors/autoline-motors-html-site.zip",
-    "php_zip": "/api/website/templates/trades-industry/autoline-motors/autoline-motors-php-site.zip"
+    "site_json": "/api/website/templates/trades-industry/autoline-motors/autoline-motors.site.json"
    },
    "preview": "/#/template/autoline-motors",
    "domain": "website"
@@ -7446,9 +7378,7 @@
    },
    "api": {
     "full": "/api/website/templates/business/lexington-law/lexington-law.json",
-    "site_json": "/api/website/templates/business/lexington-law/lexington-law.site.json",
-    "html_zip": "/api/website/templates/business/lexington-law/lexington-law-html-site.zip",
-    "php_zip": "/api/website/templates/business/lexington-law/lexington-law-php-site.zip"
+    "site_json": "/api/website/templates/business/lexington-law/lexington-law.site.json"
    },
    "preview": "/#/template/lexington-law",
    "domain": "website"
@@ -7644,9 +7574,7 @@
    },
    "api": {
     "full": "/api/website/templates/creative-media/pulse-records/pulse-records.json",
-    "site_json": "/api/website/templates/creative-media/pulse-records/pulse-records.site.json",
-    "html_zip": "/api/website/templates/creative-media/pulse-records/pulse-records-html-site.zip",
-    "php_zip": "/api/website/templates/creative-media/pulse-records/pulse-records-php-site.zip"
+    "site_json": "/api/website/templates/creative-media/pulse-records/pulse-records.site.json"
    },
    "preview": "/#/template/pulse-records",
    "domain": "website"
@@ -7787,9 +7715,7 @@
    },
    "api": {
     "full": "/api/website/templates/shop-fashion/oakline-furniture/oakline-furniture.json",
-    "site_json": "/api/website/templates/shop-fashion/oakline-furniture/oakline-furniture.site.json",
-    "html_zip": "/api/website/templates/shop-fashion/oakline-furniture/oakline-furniture-html-site.zip",
-    "php_zip": "/api/website/templates/shop-fashion/oakline-furniture/oakline-furniture-php-site.zip"
+    "site_json": "/api/website/templates/shop-fashion/oakline-furniture/oakline-furniture.site.json"
    },
    "preview": "/#/template/oakline-furniture",
    "domain": "website"
@@ -7930,9 +7856,7 @@
    },
    "api": {
     "full": "/api/website/templates/shop-fashion/loft-industrial/loft-industrial.json",
-    "site_json": "/api/website/templates/shop-fashion/loft-industrial/loft-industrial.site.json",
-    "html_zip": "/api/website/templates/shop-fashion/loft-industrial/loft-industrial-html-site.zip",
-    "php_zip": "/api/website/templates/shop-fashion/loft-industrial/loft-industrial-php-site.zip"
+    "site_json": "/api/website/templates/shop-fashion/loft-industrial/loft-industrial.site.json"
    },
    "preview": "/#/template/loft-industrial",
    "domain": "website"
@@ -8074,9 +7998,7 @@
    },
    "api": {
     "full": "/api/website/templates/shop-fashion/curve-modern/curve-modern.json",
-    "site_json": "/api/website/templates/shop-fashion/curve-modern/curve-modern.site.json",
-    "html_zip": "/api/website/templates/shop-fashion/curve-modern/curve-modern-html-site.zip",
-    "php_zip": "/api/website/templates/shop-fashion/curve-modern/curve-modern-php-site.zip"
+    "site_json": "/api/website/templates/shop-fashion/curve-modern/curve-modern.site.json"
    },
    "preview": "/#/template/curve-modern",
    "domain": "website"
@@ -8217,9 +8139,7 @@
    },
    "api": {
     "full": "/api/website/templates/shop-fashion/heirloom-classic/heirloom-classic.json",
-    "site_json": "/api/website/templates/shop-fashion/heirloom-classic/heirloom-classic.site.json",
-    "html_zip": "/api/website/templates/shop-fashion/heirloom-classic/heirloom-classic-html-site.zip",
-    "php_zip": "/api/website/templates/shop-fashion/heirloom-classic/heirloom-classic-php-site.zip"
+    "site_json": "/api/website/templates/shop-fashion/heirloom-classic/heirloom-classic.site.json"
    },
    "preview": "/#/template/heirloom-classic",
    "domain": "website"
@@ -8355,9 +8275,7 @@
    },
    "api": {
     "full": "/api/website/templates/health-wellness/sprint-gear/sprint-gear.json",
-    "site_json": "/api/website/templates/health-wellness/sprint-gear/sprint-gear.site.json",
-    "html_zip": "/api/website/templates/health-wellness/sprint-gear/sprint-gear-html-site.zip",
-    "php_zip": "/api/website/templates/health-wellness/sprint-gear/sprint-gear-php-site.zip"
+    "site_json": "/api/website/templates/health-wellness/sprint-gear/sprint-gear.site.json"
    },
    "preview": "/#/template/sprint-gear",
    "domain": "website"
@@ -8498,9 +8416,7 @@
    },
    "api": {
     "full": "/api/website/templates/health-wellness/trailhead-outdoor/trailhead-outdoor.json",
-    "site_json": "/api/website/templates/health-wellness/trailhead-outdoor/trailhead-outdoor.site.json",
-    "html_zip": "/api/website/templates/health-wellness/trailhead-outdoor/trailhead-outdoor-html-site.zip",
-    "php_zip": "/api/website/templates/health-wellness/trailhead-outdoor/trailhead-outdoor-php-site.zip"
+    "site_json": "/api/website/templates/health-wellness/trailhead-outdoor/trailhead-outdoor.site.json"
    },
    "preview": "/#/template/trailhead-outdoor",
    "domain": "website"
@@ -8641,9 +8557,7 @@
    },
    "api": {
     "full": "/api/website/templates/health-wellness/peak-performance/peak-performance.json",
-    "site_json": "/api/website/templates/health-wellness/peak-performance/peak-performance.site.json",
-    "html_zip": "/api/website/templates/health-wellness/peak-performance/peak-performance-html-site.zip",
-    "php_zip": "/api/website/templates/health-wellness/peak-performance/peak-performance-php-site.zip"
+    "site_json": "/api/website/templates/health-wellness/peak-performance/peak-performance.site.json"
    },
    "preview": "/#/template/peak-performance",
    "domain": "website"
@@ -8779,9 +8693,7 @@
    },
    "api": {
     "full": "/api/website/templates/shop-fashion/renovo-studio/renovo-studio.json",
-    "site_json": "/api/website/templates/shop-fashion/renovo-studio/renovo-studio.site.json",
-    "html_zip": "/api/website/templates/shop-fashion/renovo-studio/renovo-studio-html-site.zip",
-    "php_zip": "/api/website/templates/shop-fashion/renovo-studio/renovo-studio-php-site.zip"
+    "site_json": "/api/website/templates/shop-fashion/renovo-studio/renovo-studio.site.json"
    },
    "preview": "/#/template/renovo-studio",
    "domain": "website"
@@ -8917,9 +8829,7 @@
    },
    "api": {
     "full": "/api/website/templates/trades-industry/blueprint-build/blueprint-build.json",
-    "site_json": "/api/website/templates/trades-industry/blueprint-build/blueprint-build.site.json",
-    "html_zip": "/api/website/templates/trades-industry/blueprint-build/blueprint-build-html-site.zip",
-    "php_zip": "/api/website/templates/trades-industry/blueprint-build/blueprint-build-php-site.zip"
+    "site_json": "/api/website/templates/trades-industry/blueprint-build/blueprint-build.site.json"
    },
    "preview": "/#/template/blueprint-build",
    "domain": "website"
@@ -9050,9 +8960,7 @@
    },
    "api": {
     "full": "/api/website/templates/trades-industry/casa-makeover/casa-makeover.json",
-    "site_json": "/api/website/templates/trades-industry/casa-makeover/casa-makeover.site.json",
-    "html_zip": "/api/website/templates/trades-industry/casa-makeover/casa-makeover-html-site.zip",
-    "php_zip": "/api/website/templates/trades-industry/casa-makeover/casa-makeover-php-site.zip"
+    "site_json": "/api/website/templates/trades-industry/casa-makeover/casa-makeover.site.json"
    },
    "preview": "/#/template/casa-makeover",
    "domain": "website"
@@ -9188,9 +9096,7 @@
    },
    "api": {
     "full": "/api/website/templates/health-wellness/thai-touch/thai-touch.json",
-    "site_json": "/api/website/templates/health-wellness/thai-touch/thai-touch.site.json",
-    "html_zip": "/api/website/templates/health-wellness/thai-touch/thai-touch-html-site.zip",
-    "php_zip": "/api/website/templates/health-wellness/thai-touch/thai-touch-php-site.zip"
+    "site_json": "/api/website/templates/health-wellness/thai-touch/thai-touch.site.json"
    },
    "preview": "/#/template/thai-touch",
    "domain": "website"
@@ -9321,9 +9227,7 @@
    },
    "api": {
     "full": "/api/website/templates/health-wellness/reflex-point/reflex-point.json",
-    "site_json": "/api/website/templates/health-wellness/reflex-point/reflex-point.site.json",
-    "html_zip": "/api/website/templates/health-wellness/reflex-point/reflex-point-html-site.zip",
-    "php_zip": "/api/website/templates/health-wellness/reflex-point/reflex-point-php-site.zip"
+    "site_json": "/api/website/templates/health-wellness/reflex-point/reflex-point.site.json"
    },
    "preview": "/#/template/reflex-point",
    "domain": "website"
@@ -9459,9 +9363,7 @@
    },
    "api": {
     "full": "/api/website/templates/health-wellness/tuina-heritage/tuina-heritage.json",
-    "site_json": "/api/website/templates/health-wellness/tuina-heritage/tuina-heritage.site.json",
-    "html_zip": "/api/website/templates/health-wellness/tuina-heritage/tuina-heritage-html-site.zip",
-    "php_zip": "/api/website/templates/health-wellness/tuina-heritage/tuina-heritage-php-site.zip"
+    "site_json": "/api/website/templates/health-wellness/tuina-heritage/tuina-heritage.site.json"
    },
    "preview": "/#/template/tuina-heritage",
    "domain": "website"
@@ -9618,9 +9520,7 @@
    },
    "api": {
     "full": "/api/website/templates/food/cafe-bakery/cafe-bakery.json",
-    "site_json": "/api/website/templates/food/cafe-bakery/cafe-bakery.site.json",
-    "html_zip": "/api/website/templates/food/cafe-bakery/cafe-bakery-html-site.zip",
-    "php_zip": "/api/website/templates/food/cafe-bakery/cafe-bakery-php-site.zip"
+    "site_json": "/api/website/templates/food/cafe-bakery/cafe-bakery.site.json"
    },
    "preview": "/#/template/cafe-bakery",
    "domain": "website"
@@ -9751,9 +9651,7 @@
    },
    "api": {
     "full": "/api/website/templates/shop-fashion/salon-studio/salon-studio.json",
-    "site_json": "/api/website/templates/shop-fashion/salon-studio/salon-studio.site.json",
-    "html_zip": "/api/website/templates/shop-fashion/salon-studio/salon-studio-html-site.zip",
-    "php_zip": "/api/website/templates/shop-fashion/salon-studio/salon-studio-php-site.zip"
+    "site_json": "/api/website/templates/shop-fashion/salon-studio/salon-studio.site.json"
    },
    "preview": "/#/template/salon-studio",
    "domain": "website"
@@ -9879,9 +9777,7 @@
    },
    "api": {
     "full": "/api/website/templates/trades-industry/auto-workshop/auto-workshop.json",
-    "site_json": "/api/website/templates/trades-industry/auto-workshop/auto-workshop.site.json",
-    "html_zip": "/api/website/templates/trades-industry/auto-workshop/auto-workshop-html-site.zip",
-    "php_zip": "/api/website/templates/trades-industry/auto-workshop/auto-workshop-php-site.zip"
+    "site_json": "/api/website/templates/trades-industry/auto-workshop/auto-workshop.site.json"
    },
    "preview": "/#/template/auto-workshop",
    "domain": "website"
@@ -10007,9 +9903,7 @@
    },
    "api": {
     "full": "/api/website/templates/travel-events-property/homestay-stays/homestay-stays.json",
-    "site_json": "/api/website/templates/travel-events-property/homestay-stays/homestay-stays.site.json",
-    "html_zip": "/api/website/templates/travel-events-property/homestay-stays/homestay-stays-html-site.zip",
-    "php_zip": "/api/website/templates/travel-events-property/homestay-stays/homestay-stays-php-site.zip"
+    "site_json": "/api/website/templates/travel-events-property/homestay-stays/homestay-stays.site.json"
    },
    "preview": "/#/template/homestay-stays",
    "domain": "website"
@@ -10120,9 +10014,7 @@
    },
    "api": {
     "full": "/api/website/templates/business/folio-portfolio/folio-portfolio.json",
-    "site_json": "/api/website/templates/business/folio-portfolio/folio-portfolio.site.json",
-    "html_zip": "/api/website/templates/business/folio-portfolio/folio-portfolio-html-site.zip",
-    "php_zip": "/api/website/templates/business/folio-portfolio/folio-portfolio-php-site.zip"
+    "site_json": "/api/website/templates/business/folio-portfolio/folio-portfolio.site.json"
    },
    "preview": "/#/template/folio-portfolio",
    "domain": "website"
@@ -10253,9 +10145,7 @@
    },
    "api": {
     "full": "/api/website/templates/business/accounting-firm/accounting-firm.json",
-    "site_json": "/api/website/templates/business/accounting-firm/accounting-firm.site.json",
-    "html_zip": "/api/website/templates/business/accounting-firm/accounting-firm-html-site.zip",
-    "php_zip": "/api/website/templates/business/accounting-firm/accounting-firm-php-site.zip"
+    "site_json": "/api/website/templates/business/accounting-firm/accounting-firm.site.json"
    },
    "preview": "/#/template/accounting-firm",
    "domain": "website"
@@ -10381,9 +10271,7 @@
    },
    "api": {
     "full": "/api/website/templates/health-wellness/herbal-clinic/herbal-clinic.json",
-    "site_json": "/api/website/templates/health-wellness/herbal-clinic/herbal-clinic.site.json",
-    "html_zip": "/api/website/templates/health-wellness/herbal-clinic/herbal-clinic-html-site.zip",
-    "php_zip": "/api/website/templates/health-wellness/herbal-clinic/herbal-clinic-php-site.zip"
+    "site_json": "/api/website/templates/health-wellness/herbal-clinic/herbal-clinic.site.json"
    },
    "preview": "/#/template/herbal-clinic",
    "domain": "website"
@@ -10504,9 +10392,7 @@
    },
    "api": {
     "full": "/api/website/templates/travel-events-property/wedding-photo/wedding-photo.json",
-    "site_json": "/api/website/templates/travel-events-property/wedding-photo/wedding-photo.site.json",
-    "html_zip": "/api/website/templates/travel-events-property/wedding-photo/wedding-photo-html-site.zip",
-    "php_zip": "/api/website/templates/travel-events-property/wedding-photo/wedding-photo-php-site.zip"
+    "site_json": "/api/website/templates/travel-events-property/wedding-photo/wedding-photo.site.json"
    },
    "preview": "/#/template/wedding-photo",
    "domain": "website"
@@ -10632,9 +10518,7 @@
    },
    "api": {
     "full": "/api/website/templates/travel-events-property/expo-summit/expo-summit.json",
-    "site_json": "/api/website/templates/travel-events-property/expo-summit/expo-summit.site.json",
-    "html_zip": "/api/website/templates/travel-events-property/expo-summit/expo-summit-html-site.zip",
-    "php_zip": "/api/website/templates/travel-events-property/expo-summit/expo-summit-php-site.zip"
+    "site_json": "/api/website/templates/travel-events-property/expo-summit/expo-summit.site.json"
    },
    "preview": "/#/template/expo-summit",
    "domain": "website"
@@ -10760,9 +10644,7 @@
    },
    "api": {
     "full": "/api/website/templates/shop-fashion/pet-boutique/pet-boutique.json",
-    "site_json": "/api/website/templates/shop-fashion/pet-boutique/pet-boutique.site.json",
-    "html_zip": "/api/website/templates/shop-fashion/pet-boutique/pet-boutique-html-site.zip",
-    "php_zip": "/api/website/templates/shop-fashion/pet-boutique/pet-boutique-php-site.zip"
+    "site_json": "/api/website/templates/shop-fashion/pet-boutique/pet-boutique.site.json"
    },
    "preview": "/#/template/pet-boutique",
    "domain": "website"
@@ -10884,9 +10766,7 @@
    },
    "api": {
     "full": "/api/website/templates/health-wellness/court-line/court-line.json",
-    "site_json": "/api/website/templates/health-wellness/court-line/court-line.site.json",
-    "html_zip": "/api/website/templates/health-wellness/court-line/court-line-html-site.zip",
-    "php_zip": "/api/website/templates/health-wellness/court-line/court-line-php-site.zip"
+    "site_json": "/api/website/templates/health-wellness/court-line/court-line.site.json"
    },
    "preview": "/#/template/court-line",
    "domain": "website"
@@ -11027,9 +10907,7 @@
    },
    "api": {
     "full": "/api/website/templates/shop-fashion/aizome-goods/aizome-goods.json",
-    "site_json": "/api/website/templates/shop-fashion/aizome-goods/aizome-goods.site.json",
-    "html_zip": "/api/website/templates/shop-fashion/aizome-goods/aizome-goods-html-site.zip",
-    "php_zip": "/api/website/templates/shop-fashion/aizome-goods/aizome-goods-php-site.zip"
+    "site_json": "/api/website/templates/shop-fashion/aizome-goods/aizome-goods.site.json"
    },
    "preview": "/#/template/aizome-goods",
    "domain": "website"
@@ -11170,9 +11048,7 @@
    },
    "api": {
     "full": "/api/website/templates/travel-events-property/tsukimi-ryokan/tsukimi-ryokan.json",
-    "site_json": "/api/website/templates/travel-events-property/tsukimi-ryokan/tsukimi-ryokan.site.json",
-    "html_zip": "/api/website/templates/travel-events-property/tsukimi-ryokan/tsukimi-ryokan-html-site.zip",
-    "php_zip": "/api/website/templates/travel-events-property/tsukimi-ryokan/tsukimi-ryokan-php-site.zip"
+    "site_json": "/api/website/templates/travel-events-property/tsukimi-ryokan/tsukimi-ryokan.site.json"
    },
    "preview": "/#/template/tsukimi-ryokan",
    "domain": "website"
@@ -11324,9 +11200,7 @@
    },
    "api": {
     "full": "/api/website/templates/health-wellness/diamond-shop/diamond-shop.json",
-    "site_json": "/api/website/templates/health-wellness/diamond-shop/diamond-shop.site.json",
-    "html_zip": "/api/website/templates/health-wellness/diamond-shop/diamond-shop-html-site.zip",
-    "php_zip": "/api/website/templates/health-wellness/diamond-shop/diamond-shop-php-site.zip"
+    "site_json": "/api/website/templates/health-wellness/diamond-shop/diamond-shop.site.json"
    },
    "preview": "/#/template/diamond-shop",
    "domain": "website"
@@ -11473,9 +11347,7 @@
    },
    "api": {
     "full": "/api/website/templates/food/kissa-showa/kissa-showa.json",
-    "site_json": "/api/website/templates/food/kissa-showa/kissa-showa.site.json",
-    "html_zip": "/api/website/templates/food/kissa-showa/kissa-showa-html-site.zip",
-    "php_zip": "/api/website/templates/food/kissa-showa/kissa-showa-php-site.zip"
+    "site_json": "/api/website/templates/food/kissa-showa/kissa-showa.site.json"
    },
    "preview": "/#/template/kissa-showa",
    "domain": "website"
@@ -11611,9 +11483,7 @@
    },
    "api": {
     "full": "/api/website/templates/health-wellness/ippon-dojo/ippon-dojo.json",
-    "site_json": "/api/website/templates/health-wellness/ippon-dojo/ippon-dojo.site.json",
-    "html_zip": "/api/website/templates/health-wellness/ippon-dojo/ippon-dojo-html-site.zip",
-    "php_zip": "/api/website/templates/health-wellness/ippon-dojo/ippon-dojo-php-site.zip"
+    "site_json": "/api/website/templates/health-wellness/ippon-dojo/ippon-dojo.site.json"
    },
    "preview": "/#/template/ippon-dojo",
    "domain": "website"
@@ -11744,9 +11614,7 @@
    },
    "api": {
     "full": "/api/website/templates/travel-events-property/hanabi-matsuri/hanabi-matsuri.json",
-    "site_json": "/api/website/templates/travel-events-property/hanabi-matsuri/hanabi-matsuri.site.json",
-    "html_zip": "/api/website/templates/travel-events-property/hanabi-matsuri/hanabi-matsuri-html-site.zip",
-    "php_zip": "/api/website/templates/travel-events-property/hanabi-matsuri/hanabi-matsuri-php-site.zip"
+    "site_json": "/api/website/templates/travel-events-property/hanabi-matsuri/hanabi-matsuri.site.json"
    },
    "preview": "/#/template/hanabi-matsuri",
    "domain": "website"
@@ -11877,9 +11745,7 @@
    },
    "api": {
     "full": "/api/website/templates/learning/commit-camp/commit-camp.json",
-    "site_json": "/api/website/templates/learning/commit-camp/commit-camp.site.json",
-    "html_zip": "/api/website/templates/learning/commit-camp/commit-camp-html-site.zip",
-    "php_zip": "/api/website/templates/learning/commit-camp/commit-camp-php-site.zip"
+    "site_json": "/api/website/templates/learning/commit-camp/commit-camp.site.json"
    },
    "preview": "/#/template/commit-camp",
    "domain": "website"
@@ -12010,9 +11876,7 @@
    },
    "api": {
     "full": "/api/website/templates/learning/plainspeak-english/plainspeak-english.json",
-    "site_json": "/api/website/templates/learning/plainspeak-english/plainspeak-english.site.json",
-    "html_zip": "/api/website/templates/learning/plainspeak-english/plainspeak-english-html-site.zip",
-    "php_zip": "/api/website/templates/learning/plainspeak-english/plainspeak-english-php-site.zip"
+    "site_json": "/api/website/templates/learning/plainspeak-english/plainspeak-english.site.json"
    },
    "preview": "/#/template/plainspeak-english",
    "domain": "website"
@@ -12143,9 +12007,7 @@
    },
    "api": {
     "full": "/api/website/templates/learning/nihongo-path/nihongo-path.json",
-    "site_json": "/api/website/templates/learning/nihongo-path/nihongo-path.site.json",
-    "html_zip": "/api/website/templates/learning/nihongo-path/nihongo-path-html-site.zip",
-    "php_zip": "/api/website/templates/learning/nihongo-path/nihongo-path-php-site.zip"
+    "site_json": "/api/website/templates/learning/nihongo-path/nihongo-path.site.json"
    },
    "preview": "/#/template/nihongo-path",
    "domain": "website"
@@ -12271,9 +12133,7 @@
    },
    "api": {
     "full": "/api/website/templates/creative-media/fermata-piano/fermata-piano.json",
-    "site_json": "/api/website/templates/creative-media/fermata-piano/fermata-piano.site.json",
-    "html_zip": "/api/website/templates/creative-media/fermata-piano/fermata-piano-html-site.zip",
-    "php_zip": "/api/website/templates/creative-media/fermata-piano/fermata-piano-php-site.zip"
+    "site_json": "/api/website/templates/creative-media/fermata-piano/fermata-piano.site.json"
    },
    "preview": "/#/template/fermata-piano",
    "domain": "website"
@@ -12399,9 +12259,7 @@
    },
    "api": {
     "full": "/api/website/templates/creative-media/atelier-wall/atelier-wall.json",
-    "site_json": "/api/website/templates/creative-media/atelier-wall/atelier-wall.site.json",
-    "html_zip": "/api/website/templates/creative-media/atelier-wall/atelier-wall-html-site.zip",
-    "php_zip": "/api/website/templates/creative-media/atelier-wall/atelier-wall-php-site.zip"
+    "site_json": "/api/website/templates/creative-media/atelier-wall/atelier-wall.site.json"
    },
    "preview": "/#/template/atelier-wall",
    "domain": "website"
@@ -12527,9 +12385,7 @@
    },
    "api": {
     "full": "/api/website/templates/business/pass-lab/pass-lab.json",
-    "site_json": "/api/website/templates/business/pass-lab/pass-lab.site.json",
-    "html_zip": "/api/website/templates/business/pass-lab/pass-lab-html-site.zip",
-    "php_zip": "/api/website/templates/business/pass-lab/pass-lab-php-site.zip"
+    "site_json": "/api/website/templates/business/pass-lab/pass-lab.site.json"
    },
    "preview": "/#/template/pass-lab",
    "domain": "website"
@@ -12671,9 +12527,7 @@
    },
    "api": {
     "full": "/api/website/templates/food/wok-and-steam/wok-and-steam.json",
-    "site_json": "/api/website/templates/food/wok-and-steam/wok-and-steam.site.json",
-    "html_zip": "/api/website/templates/food/wok-and-steam/wok-and-steam-html-site.zip",
-    "php_zip": "/api/website/templates/food/wok-and-steam/wok-and-steam-php-site.zip"
+    "site_json": "/api/website/templates/food/wok-and-steam/wok-and-steam.site.json"
    },
    "preview": "/#/template/wok-and-steam",
    "domain": "website"
@@ -12815,9 +12669,7 @@
    },
    "api": {
     "full": "/api/website/templates/food/washoku-note/washoku-note.json",
-    "site_json": "/api/website/templates/food/washoku-note/washoku-note.site.json",
-    "html_zip": "/api/website/templates/food/washoku-note/washoku-note-html-site.zip",
-    "php_zip": "/api/website/templates/food/washoku-note/washoku-note-php-site.zip"
+    "site_json": "/api/website/templates/food/washoku-note/washoku-note.site.json"
    },
    "preview": "/#/template/washoku-note",
    "domain": "website"
@@ -12954,9 +12806,7 @@
    },
    "api": {
     "full": "/api/website/templates/food/sugar-and-crumb/sugar-and-crumb.json",
-    "site_json": "/api/website/templates/food/sugar-and-crumb/sugar-and-crumb.site.json",
-    "html_zip": "/api/website/templates/food/sugar-and-crumb/sugar-and-crumb-html-site.zip",
-    "php_zip": "/api/website/templates/food/sugar-and-crumb/sugar-and-crumb-php-site.zip"
+    "site_json": "/api/website/templates/food/sugar-and-crumb/sugar-and-crumb.site.json"
    },
    "preview": "/#/template/sugar-and-crumb",
    "domain": "website"
@@ -13098,9 +12948,7 @@
    },
    "api": {
     "full": "/api/website/templates/food/daily-table/daily-table.json",
-    "site_json": "/api/website/templates/food/daily-table/daily-table.site.json",
-    "html_zip": "/api/website/templates/food/daily-table/daily-table-html-site.zip",
-    "php_zip": "/api/website/templates/food/daily-table/daily-table-php-site.zip"
+    "site_json": "/api/website/templates/food/daily-table/daily-table.site.json"
    },
    "preview": "/#/template/daily-table",
    "domain": "website"
@@ -13221,9 +13069,7 @@
    },
    "api": {
     "full": "/api/website/templates/learning/knack-index/knack-index.json",
-    "site_json": "/api/website/templates/learning/knack-index/knack-index.site.json",
-    "html_zip": "/api/website/templates/learning/knack-index/knack-index-html-site.zip",
-    "php_zip": "/api/website/templates/learning/knack-index/knack-index-php-site.zip"
+    "site_json": "/api/website/templates/learning/knack-index/knack-index.site.json"
    },
    "preview": "/#/template/knack-index",
    "domain": "website"
@@ -13349,9 +13195,7 @@
    },
    "api": {
     "full": "/api/website/templates/health-wellness/mind-notes/mind-notes.json",
-    "site_json": "/api/website/templates/health-wellness/mind-notes/mind-notes.site.json",
-    "html_zip": "/api/website/templates/health-wellness/mind-notes/mind-notes-html-site.zip",
-    "php_zip": "/api/website/templates/health-wellness/mind-notes/mind-notes-php-site.zip"
+    "site_json": "/api/website/templates/health-wellness/mind-notes/mind-notes.site.json"
    },
    "preview": "/#/template/mind-notes",
    "domain": "website"
@@ -13472,9 +13316,7 @@
    },
    "api": {
     "full": "/api/website/templates/business/petal-desk/petal-desk.json",
-    "site_json": "/api/website/templates/business/petal-desk/petal-desk.site.json",
-    "html_zip": "/api/website/templates/business/petal-desk/petal-desk-html-site.zip",
-    "php_zip": "/api/website/templates/business/petal-desk/petal-desk-php-site.zip"
+    "site_json": "/api/website/templates/business/petal-desk/petal-desk.site.json"
    },
    "preview": "/#/template/petal-desk",
    "domain": "website"
@@ -13595,9 +13437,7 @@
    },
    "api": {
     "full": "/api/website/templates/travel-events-property/blue-hour/blue-hour.json",
-    "site_json": "/api/website/templates/travel-events-property/blue-hour/blue-hour.site.json",
-    "html_zip": "/api/website/templates/travel-events-property/blue-hour/blue-hour-html-site.zip",
-    "php_zip": "/api/website/templates/travel-events-property/blue-hour/blue-hour-php-site.zip"
+    "site_json": "/api/website/templates/travel-events-property/blue-hour/blue-hour.site.json"
    },
    "preview": "/#/template/blue-hour",
    "domain": "website"

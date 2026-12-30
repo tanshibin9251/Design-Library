@@ -50,8 +50,7 @@ def make_catalog(public=False, local=False):
             summary=x["tag"], summary_zh=x["line"], tags=x["types"] + x["ind"] + x["styles"], types=x["types"], industries=x["ind"], styles=x["styles"],
             page_count=len(x["pagelist"]), pages=x["pagelist"], needs=["免费"], license=x["license"], format=x["format"],
             tokens=dict(colors=x["colors"], fonts=x["fonts"], tok=x["tok"]), files=files,
-            api=dict(full=f"/api/website/templates/{PT.tpl_rel(slug, x['ind'])}/{slug}.json", site_json=f"/api/website/templates/{PT.tpl_rel(slug, x['ind'])}/{slug}.site.json",
-                     html_zip=f"/api/website/templates/{PT.tpl_rel(slug, x['ind'])}/{slug}-html-site.zip", php_zip=f"/api/website/templates/{PT.tpl_rel(slug, x['ind'])}/{slug}-php-site.zip"),
+            api=dict(full=f"/api/website/templates/{PT.tpl_rel(slug, x['ind'])}/{slug}.json", site_json=f"/api/website/templates/{PT.tpl_rel(slug, x['ind'])}/{slug}.site.json"),
             preview=f"/#/template/{slug}"))
     cn = {c["id"]: c for c in tax["effect_cats"]}
     for e in dlib.load_effects():

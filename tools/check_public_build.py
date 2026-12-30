@@ -2,13 +2,13 @@
 import json
 from pathlib import Path
 import sys
-import zipfile
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'build'))
 import catalog
-import dlib
-import paths as public_paths
+
+# Hostinger timed out cloning 402 MB and took 210 s for 366 MB (limit about 240 s).
+MAX_MB = 300
 
 
 def check(output):
@@ -39,10 +39,8 @@ def check(output):
         raise ValueError('Public catalog counts do not match source')
     for item in public['items']:
         for endpoint, url in item.get('api', {}).items():
-            # Imported document templates have only a raw -site.zip export.
-            if item.get('format') == 'documents' and endpoint in {
-                'site_json', 'html_zip', 'php_zip'
-            }:
+            # Imported document templates have no .site.json export.
+            if item.get('format') == 'documents' and endpoint == 'site_json':
                 continue
             target = (output / url.lstrip('/')).resolve()
             if not target.is_relative_to(output) or not target.is_file():
@@ -61,25 +59,16 @@ def check(output):
             source = ROOT / item['files']['file']
             if (output / 'api/graphic/assets' / item['category'] / source.name).exists():
                 raise ValueError(f'Restricted asset is public: {slug}')
-    for template in dlib.template_slugs():
-        item = dlib.load_template(template, full=False)
-        if item['license'] == 'local_only' or item['format'] != 'documents':
-            continue
-        relative = public_paths.tpl_rel(template, item['ind'])
-        if not (output / f'api/website/templates/{relative}/{template}-site.zip').is_file():
-            raise ValueError(f'Missing imported template archive: {template}')
-    archives = list(output.rglob('*.zip'))
-    for archive in archives:
-        with zipfile.ZipFile(archive) as package:
-            bad = package.testzip()
-            if bad:
-                raise ValueError(f'Corrupt archive entry: {archive.name}: {bad}')
-            for name in package.namelist():
-                entry = Path(name)
-                if entry.is_absolute() or '..' in entry.parts:
-                    raise ValueError(f'Unsafe archive path: {archive.name}: {name}')
-    count = sum(p.is_file() for p in output.rglob('*'))
-    print(f'Public build checked: {count} files, {len(archives)} valid ZIPs; no local_only catalog entries')
+    # The site packs downloads in the browser. Archives here once made the deploy
+    # branch too large for Hostinger's clone time limit.
+    archives = [p for p in output.rglob('*') if p.suffix.lower() == '.zip']
+    if archives:
+        raise ValueError(f'ZIP files must not be published: {archives[0].relative_to(output)}')
+    files = [p for p in output.rglob('*') if p.is_file()]
+    size = sum(p.stat().st_size for p in files) / 1e6
+    if size > MAX_MB:
+        raise ValueError(f'Public build is {size:.0f} MB; Hostinger may time out above {MAX_MB} MB')
+    print(f'Public build checked: {len(files)} files, {size:.0f} MB; no local_only catalog entries')
 
 
 if __name__ == '__main__':

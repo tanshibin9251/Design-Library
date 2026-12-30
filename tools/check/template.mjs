@@ -7,8 +7,8 @@ import fs from 'fs';import os from 'os';import path from 'path';import {spawn,sp
 import {launch,sl} from './chrome.mjs';import {serve,servePhp,ROOT,PUB} from './serve.mjs';import {LAYOUT,CONTRAST} from './probes.mjs';
 const slug=process.argv[2],look=process.argv.includes('--look'),local=process.argv.includes('--local');if(!slug){console.log('用法：node tools/check/template.mjs <slug> [--look]');process.exit(2)}
 const g=local?'local':fs.readdirSync(PUB+'/api/website/templates').find(x=>fs.existsSync(`${PUB}/api/website/templates/${x}/${slug}`));if(!g){console.log('找不到这套模板，先跑 build：',slug);process.exit(2)}
-const T=fs.mkdtempSync(path.join(os.tmpdir(),'dl-check-')),Z=local?path.join(T,slug):`${PUB}/api/website/templates/${g}/${slug}/${slug}`,win=process.platform==='win32',tar=win?path.join(process.env.SystemRoot||'C:/Windows','System32/tar.exe'):'unzip';
-if(local){const r=spawnSync(win?'py':'python3',['-X','utf8',path.join(ROOT,'tools/check/export_local.py'),slug,T],{encoding:'utf8'});if(r.status){console.log('导出失败',r.stderr);process.exit(1)}}
+const T=fs.mkdtempSync(path.join(os.tmpdir(),'dl-check-')),Z=path.join(T,slug),win=process.platform==='win32',tar=win?path.join(process.env.SystemRoot||'C:/Windows','System32/tar.exe'):'unzip';
+{const r=spawnSync(win?'py':'python3',['-X','utf8',path.join(ROOT,'tools/check/export_local.py'),slug,T],{encoding:'utf8'});if(r.status){console.log('导出失败',r.stderr);process.exit(1)}}
 for(const k of ['html','php']){const d=path.join(T,k);fs.mkdirSync(d);const r=win?spawnSync(tar,['-xf',`${Z}-${k}-site.zip`,'-C',d]):spawnSync(tar,['-q',`${Z}-${k}-site.zip`,'-d',d]);if(r.status){console.log('解压失败',k,String(r.stderr));process.exit(1)}}
 const web=await serve(path.join(T,'html')),lib=look?{close(){}}:await servePhp(PUB),P=fs.readdirSync(path.join(T,'html')).filter(f=>f.endsWith('.html')).map(f=>f.slice(0,-5));
 const acts=path.join(ROOT,'tools/check/acts',slug+'.mjs'),seedf=path.join(ROOT,'tools/check/acts',slug+'.seed.js'),act=fs.existsSync(acts)?(await import(pathToFileURL(acts))).default:null,seed=fs.existsSync(seedf)?fs.readFileSync(seedf,'utf8'):'';

@@ -279,14 +279,10 @@ def build(quiet=False):
         w(OUT / f"api/website/templates/{tr}/{s}.json", json.dumps(x, ensure_ascii=False, separators=(",", ":")))
         x["dir"] = d
         for n in x["imgs"]: w(OUT / f"api/website/templates/{tr}/img/{n}", (d / "img" / n).read_bytes(), True)   # 模板自带的照片
+        # 不生成 ZIP：网站的下载按钮在浏览器里现打包；放进来会让 deploy 太大，Hostinger 下载超时（见 docs/GITHUB_DEPLOYMENT.md）
         if x["format"] == "fragments":
             t = SE.settings(x)
-            w(OUT / f"api/website/templates/{tr}/{s}-html-site.zip", SE.make_zip(SE.zip_html(x, t)), True)
-            w(OUT / f"api/website/templates/{tr}/{s}-php-site.zip", SE.make_zip(SE.zip_php(x, t)), True)
-            w(OUT / f"api/website/templates/{tr}/{s}-elementor-kit.zip", SE.make_zip(SE.el_kit(x, t)), True)
             w(OUT / f"api/website/templates/{tr}/{s}.site.json", SE.json_site(x, t))
-        else:
-            w(OUT / f"api/website/templates/{tr}/{s}-site.zip", SE.make_zip(SE.raw_files(x)), True)
     for f in dlib.load_effects():
         w(OUT / f"api/website/effects/{PT.effect_rel(f['cat'], f['slug'], 'html')}", read(LIB / "effects" / f["cat"] / f["slug"] / "snippet.html"))
     for t in dlib.load_transitions():
@@ -304,7 +300,7 @@ def build(quiet=False):
         if a["license"] == "local_only": continue
         w(OUT / f"api/graphic/assets/{a['cat']}/{a['file']}", (a["dir"] / a["file"]).read_bytes(), True)
     write_redirects()
-    w(OUT / "api/index.json", json.dumps(dict(name="Design Library API", counts=cat["counts"], endpoints=["catalog.json", "taxonomy.json", "palettes.json", "website/templates/<group>/<slug>/<slug>.json", "website/templates/<group>/<slug>/<slug>.site.json", "website/templates/<group>/<slug>/<slug>-html-site.zip", "website/templates/<group>/<slug>/<slug>-php-site.zip", "website/templates/<group>/<slug>/<slug>-elementor-kit.zip", "website/effects/<effect-group>/<category>/<slug>.html", "website/transitions/<group>/<slug>.css", "graphic/designs/<type>/<slug>.json", "graphic/designs/<type>/<slug>.html", "graphic/assets/<category>/<file>"]), indent=1))
+    w(OUT / "api/index.json", json.dumps(dict(name="Design Library API", counts=cat["counts"], endpoints=["catalog.json", "taxonomy.json", "palettes.json", "website/templates/<group>/<slug>/<slug>.json", "website/templates/<group>/<slug>/<slug>.site.json", "website/effects/<effect-group>/<category>/<slug>.html", "website/transitions/<group>/<slug>.css", "graphic/designs/<type>/<slug>.json", "graphic/designs/<type>/<slug>.html", "graphic/assets/<category>/<file>"]), indent=1))
     n = sum(1 for _ in OUT.rglob("*") if _.is_file())
     size = sum(f.stat().st_size for f in OUT.rglob("*") if f.is_file()) / 1e6
     if not quiet: print(f"{OUT.name} 已生成：{n} 个文件 · {size:.1f} MB · 模板 {cat['counts']['template']} · 效果 {cat['counts']['effect']} · 转场 {cat['counts']['transition']} · 色板 {cat['counts']['palette']} · 图 {cat['counts'].get('graphic', 0)} · 素材 {cat['counts'].get('asset', 0)}")
