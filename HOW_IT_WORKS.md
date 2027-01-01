@@ -21,9 +21,9 @@
 
 `build/src/app.js` 把列表筛选写进网址（`#/?s=template&g=food,beauty&sty=warm&q=咖啡&o=pages`），刷新、返回和分享都会保留。`s` 是 template / effect / transition / asset / graphic；`#/parts/<区块>` 是按区块找；`#/saved` 是项目；`#/client?…` 是给客户看的页面。旧网址继续可用：`#/compare` 会打开项目页，已合并的风格 id 由 `STY_OLD` 对应，合并掉的分隔线由 `MOVED` 转过去。以后再合并风格或条目，要在这两处补上对应。
 
-每套模板只归一个行业、一种风格、一个类型。网站上的行业组（`WHO`）来自 `library/taxonomy.json` 的 `client_groups`，每个行业 id 只属于一组；首页的感觉（`FEEL`）就是 taxonomy 的风格。`dlib.category_errors()` 会检查，不符合就停止 build，这样每一组的数字加起来一定等于总数。旧网址 `g=shop` 会转成类型「网店」，没有模板在用的行业 id 会转成它所属的组。
+每套模板只归一个行业、一种风格、一个类型。网站上的行业组（`WHO`）来自 `library/taxonomy.json` 的 `client_groups`，每个行业 id 只属于一组；感觉（`FE`）就是 taxonomy 的风格。`dlib.category_errors()` 会检查，不符合就停止 build。旧网址 `g=shop` 会转成类型「网店」，没有模板在用的行业 id 会转成它所属的组。
 
-项目存在 localStorage 的 `dl_projects_v1`，最多 30 个。`library-state.js` 负责验证、迁移旧收藏和合并备份。2026-12-24 起每个项目可以有 `itemNotes`（每一项的备注）和 `brand`（客户名称、两种颜色、缩小过的 PNG Logo），旧备份没有这两项也能恢复。
+项目存在 localStorage 的 `dl_projects_v1`，最多 30 个。`library-state.js` 负责验证、迁移旧收藏和合并备份。2026-12-24 起每个项目可以有 `itemNotes`（每一项的备注）和 `brand`（客户名称、两种颜色、缩小过的 PNG Logo），2026-12-31 起可以有 `chosen`（客户选的那一套）和 `part` 项目，旧备份没有这些也能恢复。
 
 套上客户品牌后，卡片会从图片换成真的页面（滑到附近才载入，离开就移除），名称和 Logo 由 `PVJS` 换到页头。`PVJS` 和滚动动画只存在于预览，下载的文件不会有；下载的文件会带上当时选的颜色和字体，店名仍是示范内容。
 
@@ -31,15 +31,20 @@
 
 ## 版面
 
-全站用满窗口宽度，没有最大栏宽。`app.css` 开头的变量管尺寸：`--hd` 页头高、`--rail` 导航宽、`--side` 左栏宽、`--mp` 内容左右留白。页头、导航和页脚是深色（`--bar`、`--bar2`、`--bar3`），内容是浅色。页脚上缘的色带由 `byHue` 画出，每一格是一套模板的颜色。`shell(目前的导航, 内容, 左边的面板)` 负责整个外框：页头和搜索、深色导航栏（`.rail`）、左边面板（`.ctx`）、右边内容。导航图标画在 `ICON`，跟 logo 同一个画法：一个实心形状站在橙色横条上，新增时照这个画。
+网站界面全英文，字体 Kumbh Sans，方角、细线。`app.css` 开头的变量管颜色：石墨 `--ink`、墙白 `--chalk`、线 `--line`；胡桃木 `--walnut` 只用来表示「选中的」和主要按钮。照片和木纹在 `build/src/img/`，构建时按文件内容加版本号。
 
-- 首页 `homeView`：上面深色区由 `recsHTML` 放大一套推荐，列出颜色、字体和适合的客户，右边可以换另外几套（`S.rec`）。下面是按颜色找、区块、目前的项目、效果、按行业找和最近看过（`dl_recent`，最多 8 套）。
-- 找网站 `findView`：左边的筛选由 `facetsHTML` 算出来，数量会跟着其他筛选变。`g`（行业）可以多选，`col` 是颜色（分类在 `HUES`，由 `hueOf` 算出），`o` 是排序。
-- 打开模板 `viewerView`：页面清单、预览、资料三栏。`big()` 是全屏预览，不会重新载入预览。
-- 区块、效果、素材共用 `listPage`：左边 `ctxInner` 是分类，中间 `listResults` 是卡片，右边 `peekHTML` 放大看。宽度 1080px 以下，右边改成从底部滑上来的面板，左边改成抽屉。
-- 项目 `projectView`：候选并排比较、备注、客户品牌和要求。
+`shell(目前的导航, 内容, 右边的面板)` 负责内页外框：左边长栏 `.rail`（导航和正在做的项目）、中间 `#main`、右边 `.peek`（快速看）或 `.cp`（客户资料）。宽度低于 1180px 时快速看变成滑出的面板，低于 1000px 时导航移到底部。句子里的选单都由 `choice()` 产生：上面是字，下面是透明的真 `select`。
 
-有列表的页面改了筛选之后都走 `relist()`，它会一起更新左边、中间、右边、数量和网址。
+- 首页 `homeView`：木墙由 31 条木片组成，`turnWall` 翻面换一套，`wallMove` 跟着鼠标起波纹；减少动画时直接换。下面是客户 `WHO`、感觉（木架图 `shelf.avif`，换封面要重新渲染）和区块。
+- 网站 `findView`：`sayWeb` 是那句筛选，`filtHTML` 是颜色、类型和排序。颜色分类在 `HUES`。没有筛选时的先后看 `FIRST`。
+- 区块 `partsView`：左边网页草图是 `AREAS`，「Anywhere on the page」是 `ANYW`；效果和转场也在这里。单个区块存进项目时写成 `part:<模板>--<区块>`。
+- 素材 `assetView`：图形用项目的客户颜色显示；`#/asset/<slug>` 会打开这一页并选中它。
+- 打开模板、效果或转场 `viewerView`：左边页面、中间预览、右边 `sideHTML`（颜色、字体、版面，或 Take it with you）。
+- 项目 `projectView`：候选并排、备注、客户的选择（`chosen`），右边是品牌和客户要求，改了就存。
+- 客户页 `clientView`：没有长栏，选好后用 WhatsApp 发回来。
+- 使用说明 `guideView`：正文在 `guide.html`，三张图是网站的真截图（`guide-1/2/3.avif`，1608×900），界面改了要重拍。
+
+改了筛选之后都走 `relist()`，它会一起更新句子、列表、右边和网址。
 
 ## 卡片用的图片
 

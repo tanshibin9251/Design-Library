@@ -35,6 +35,7 @@ build/
   src/app.js、app.css     网站界面源码
   src/library-state.js    项目收藏验证、迁移、备份合并
   src/guide.html          网站使用说明正文
+  src/img/                网站自己的照片、木纹和使用说明截图
   ui_icons.py             Logo 和 favicon
   template_review.py      模板源码检查信号（非浏览器验收）
   deploy.py               真正联网上传的独立脚本
@@ -51,7 +52,7 @@ UPLOAD_LOG.md             人工维护的变更/上传交接记录
 | 想改什么 | 源码位置 |
 |---|---|
 | 导航、搜索、收藏、筛选和预览 UI | `build/src/app.js`、`build/src/app.css` |
-| 网站使用说明 | `build/src/guide.html`；构建时注入数量 |
+| 网站使用说明 | `build/src/guide.html`，截图在 `build/src/img/` |
 | 模板内容、品牌变量 | `library/templates/<slug>/` |
 | 效果的实现和使用说明 | `library/effects/<cat>/<slug>/` |
 | 分类名称与分组 | `library/taxonomy.json`（`zh` 就是网站上的按钮名称），行业组在 `client_groups`；同时检查 paths 和 app.js 的 STY_OLD |

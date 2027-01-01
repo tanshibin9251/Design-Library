@@ -246,8 +246,8 @@
  "client_groups": [
   {
    "id": "food",
-   "name": "Restaurants, Cafes & Food",
-   "zh": "餐厅、咖啡店和食品",
+   "name": "Food and drink",
+   "zh": "吃的喝的",
    "industries": [
     "restaurant",
     "agriculture"
@@ -255,46 +255,41 @@
   },
   {
    "id": "beauty",
-   "name": "Fashion & Beauty",
-   "zh": "时装和美容",
+   "name": "Beauty and fashion",
+   "zh": "美容和时装",
    "industries": [
     "fashion",
     "beauty"
    ]
   },
   {
-   "id": "decor",
-   "name": "Furniture & Interiors",
-   "zh": "家具和室内设计",
+   "id": "home",
+   "name": "Home and interiors",
+   "zh": "家里的事",
    "industries": [
     "furniture",
-    "interior"
-   ]
-  },
-  {
-   "id": "home",
-   "name": "Building & Repairs",
-   "zh": "装修、工程和维修",
-   "industries": [
+    "interior",
     "construction",
     "homeservices"
    ]
   },
   {
    "id": "health",
-   "name": "Clinics, Massage & Wellness",
-   "zh": "诊所、按摩和养生",
+   "name": "Health and fitness",
+   "zh": "身体",
    "industries": [
     "health",
     "medical",
     "massage",
-    "psychology"
+    "psychology",
+    "fitness",
+    "sports"
    ]
   },
   {
    "id": "edu",
-   "name": "Tuition & Courses",
-   "zh": "补习和课程",
+   "name": "Classes and courses",
+   "zh": "上课",
    "industries": [
     "education",
     "language",
@@ -305,95 +300,44 @@
   },
   {
    "id": "corp",
-   "name": "Companies & Firms",
-   "zh": "公司和事务所",
+   "name": "Companies",
+   "zh": "公司",
    "industries": [
     "corporate",
     "legal",
     "finance",
     "logistics",
-    "coworking"
-   ]
-  },
-  {
-   "id": "tech",
-   "name": "Software & Technology",
-   "zh": "软件和科技",
-   "industries": [
+    "coworking",
     "saas",
-    "tech"
+    "tech",
+    "agency",
+    "photography"
    ]
   },
   {
-   "id": "media",
-   "name": "Magazines, Recipes & Know-how",
-   "zh": "杂志、食谱和知识分享",
-   "industries": [
-    "media",
-    "culinary",
-    "lifestyle"
-   ]
-  },
-  {
-   "id": "stay",
-   "name": "Travel, Stays & Property",
-   "zh": "旅游、民宿和房产",
+   "id": "travel",
+   "name": "Travel and events",
+   "zh": "出门和活动",
    "industries": [
     "travel",
-    "realestate"
-   ]
-  },
-  {
-   "id": "sport",
-   "name": "Fitness & Sports",
-   "zh": "健身和运动",
-   "industries": [
-    "fitness",
-    "sports"
-   ]
-  },
-  {
-   "id": "event",
-   "name": "Weddings, Events & Entertainment",
-   "zh": "婚礼、活动和娱乐",
-   "industries": [
+    "realestate",
     "events",
     "music",
     "gaming"
    ]
   },
   {
-   "id": "folio",
-   "name": "Designers & Studios",
-   "zh": "设计师和工作室",
+   "id": "other",
+   "name": "Everything else",
+   "zh": "其他",
    "industries": [
-    "agency",
-    "photography"
-   ]
-  },
-  {
-   "id": "ngo",
-   "name": "Community & Government",
-   "zh": "公益、社团和政府",
-   "industries": [
+    "media",
+    "culinary",
+    "lifestyle",
     "nonprofit",
     "faith",
-    "government"
-   ]
-  },
-  {
-   "id": "pet",
-   "name": "Pets",
-   "zh": "宠物店",
-   "industries": [
-    "pets"
-   ]
-  },
-  {
-   "id": "car",
-   "name": "Automotive",
-   "zh": "汽车行",
-   "industries": [
+    "government",
+    "pets",
     "automotive"
    ]
   }

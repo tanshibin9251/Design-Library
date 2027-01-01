@@ -19,4 +19,7 @@ assert.deepEqual(rich.itemNotes,{'template:cafe-bakery':'喜欢菜单'});assert.
 const unsafe=state.validate({version:1,active:'a',projects:[{id:'a',name:'K',items:[],notes:'',brand:{on:true,name:'x',c1:'#112233',c2:'#445566',logo:'javascript:alert(1)'}}]}).projects[0];
 assert.equal(unsafe.brand.logo,'');
 assert.equal('brand' in state.validate({version:1,active:'a',projects:[{id:'a',name:'K',items:[],notes:'',brand:{c1:'red'}}]}).projects[0],false);
-console.log('Library state checks passed: migration, deduplication, non-destructive restore, validation, item notes, client brand.');
+const pick=c=>state.validate({version:1,active:'a',projects:[{id:'a',name:'K',items:['template:cafe-bakery','part:cafe-bakery--price'],notes:'',chosen:c}]}).projects[0];
+assert.deepEqual(pick('cafe-bakery').items,['template:cafe-bakery','part:cafe-bakery--price']);assert.equal(pick('cafe-bakery').chosen,'cafe-bakery');
+assert.equal('chosen' in pick('not-saved'),false);assert.equal('chosen' in pick('<img>'),false);
+console.log('Library state checks passed: migration, deduplication, non-destructive restore, validation, item notes, client brand, saved parts, client choice.');

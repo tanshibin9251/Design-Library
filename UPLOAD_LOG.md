@@ -1,5 +1,14 @@
 # Design Library 上传记录（流水账）
 
+## 2027-01-01 · 网站界面重做
+
+- 照 Figma 定稿重做首页、Websites、Parts、Assets、My projects、打开模板、客户页和使用说明；全英文，新 logo、配色和字体。
+- 改了 `build/src/`（app.js、app.css、guide.html、library-state.js、新的 img/）、`build/build.py`、`build/ui_icons.py`。客户分类从 16 组并成 8 组（`library/taxonomy.json`）。模板、效果和素材内容没有改。
+- 旧网址、旧项目和旧备份照样能用。项目多了「客户选了哪一套」和单个区块。
+- 检查工具 `tools/check/site.mjs`、`tools/test_library_state.cjs` 跟着更新。
+- 没有查的：Safari、Firefox、真手机、logo 有没有跟别人的商标相似。
+- 使用者确认后推送到 main。未运行 FTP、deploy.py 或 --mark-uploaded。
+
 ## 2026-12-31 · 新增模板：seven-seats（七席：七种颜色的寿司吧台）
 
 - 6 页，繁体中文，先在 Figma 定稿再写成网页。`order.json` 构建后共 81 套，删掉旧的之后 80 套。

@@ -1,18 +1,10 @@
-<h1>使用说明</h1>
-<p>这里放的是可以重复用的网站设计：挑一个，换成客户的样子，再拿去做网站。现在有 {{COUNTS}}。</p>
-<h2>挑设计</h2>
-<p>在首页把第一句话的客户和感觉换成你要的，下面会出现推荐。想自己逛，就去「找网站」，左边可以同时勾选颜色、行业、风格和类型。每套网站只归一个行业、一种风格、一个类型，所以每一组的数字加起来就是全部。把鼠标停在图片上，会从头滚到尾给你看。</p>
-<p>如果网站已经有了，只差一个价格表或联系页，去「区块」比较快。左边选区块，点一张图，右边会放大给你看，也会列出同一套网站的其他区块。</p>
-<p>「效果」和「素材」也是一样的看法：左边选分类，点一个，右边就能试用和复制。素材可以先在左边选好颜色，再挑形状。</p>
-<h2>换成客户的样子</h2>
-<p>按右上角的「套上客户品牌」，填客户名称和颜色，每一套模板都会一起换。打开某一套之后，按右边的「换样式」，还能再改颜色、字体、宽度和间距，中间马上看到结果。想看得更清楚，按「全屏预览」。</p>
-<h2>给客户挑</h2>
-<p>看到合适的就按「收进项目」。在「项目」里可以并排比较、写备注，再按「复制给客户的链接」。客户打开链接只会看到你挑的那几套，不会看到你的备注。客户选好之后，要自己按 WhatsApp 或复制文字发回来给你，这里不会自动通知。</p>
-<p>项目只存在这个浏览器。换电脑或清除浏览记录之前，先到项目页的左边下载备份。</p>
-<h2>拿去做网站</h2>
-<table><thead><tr><th>你要做什么</th><th>选哪一个</th></tr></thead><tbody><tr><td>让 Claude Code 或 Codex 做</td><td>按「复制说明」，贴过去，再补上客户资料和项目文件夹。</td></tr><tr><td>放上 Hostinger</td><td>下载 PHP。每一页共用同一份页头和页脚。</td></tr><tr><td>放在一般的网页空间</td><td>下载 HTML，解压后打开 index.html。</td></tr><tr><td>用 WordPress 和 Elementor</td><td>下载 Elementor 参考包，照着里面的颜色、字体和页面重做。它不能直接导入 Elementor。</td></tr></tbody></table>
-<h2>上线之前要自己做的事</h2>
-<ul><li>店名、文字、价格和照片都是示范，要换成客户自己的。</li><li>表单、预约、付款和会员只是画面，要另外接服务。</li><li>照片和字体需要连网才会显示。外部照片各有授权，请看页面里写的来源。</li></ul>
-<h2>给 AI 和开发用的入口</h2>
-<p>有接 <code>design-library</code> MCP 的话，AI 可以直接找模板和导出，入口是 <code>mcp-server/server.py</code>。没有 MCP，也能读 <code>/api/catalog.json</code>。</p>
-<p>要加新的模板或素材，先把资料放进源项目的 <code>_work/inbox/</code>，查清楚授权，再照 <code>docs/CONTENT_WORKFLOWS.md</code> 入库。</p>
+<h1 class="say xl">From library to live site</h1>
+<div class="gs"><div class="gi" role="group" aria-label="On this page"><button data-jump="g1" aria-current="true">Pick a design</button><button data-jump="g2">Make it theirs</button><button data-jump="g3">Let the client choose</button><button data-jump="g4">Take it with you</button><button data-jump="g5">Before it goes live</button></div>
+<div class="gt" id="g1"><h2>Pick a design</h2><p>Change the two choices at the top of Websites: who it is for, and how it should feel. Click a design to see the whole page. If the site already exists and only needs a price list or a form, go to Parts.</p><a class="t" href="#/?s=template">Open Websites</a></div>
+<img src="{{img:guide-1}}" alt="The Websites page, with the two choices at the top" width="1072" height="600" loading="lazy">
+<div class="gt" id="g2"><h2>Make it theirs</h2><p>Open a design and press Use client colours to bring in the colours you saved in the project. Then change fonts, page width and spacing. The page in the middle changes as you go.</p><a class="t" href="#/template/restaurant-warm">Open a design</a></div>
+<img src="{{img:guide-2}}" alt="An open design with its colours and fonts on the right" width="1072" height="600" loading="lazy">
+<div class="gt" id="g3"><h2>Let the client choose</h2><p>Save designs to a project, then press Copy client link. They see only the designs you picked, never your notes. Their choice does not arrive here by itself: they send it to you by WhatsApp or as a message.</p><a class="t" href="#/saved">Open my projects</a></div>
+<img src="{{img:guide-3}}" alt="A project with three designs side by side" width="1072" height="600" loading="lazy"></div>
+<section class="gd2" id="g4"><h2>Take it with you</h2><dl><div><dt>AI brief</dt><dd>Claude Code or Codex builds it. Paste the brief, then add the client’s details.</dd></div><div><dt>PHP</dt><dd>For Hostinger. Every page shares one header and one footer.</dd></div><div><dt>HTML</dt><dd>For any other web space. Unzip it and open index.html.</dd></div><div><dt>Elementor</dt><dd>For WordPress. A reference pack to rebuild from. It cannot be imported directly.</dd></div></dl></section>
+<section class="gl" id="g5"><h2>Before it goes live</h2><ul><li><label><input type="checkbox"><strong>Swap the samples</strong><span>Shop names, words, prices and photos are examples.</span></label></li><li><label><input type="checkbox"><strong>Connect the forms</strong><span>Bookings, payments and logins are only pictures until you link a service.</span></label></li><li><label><input type="checkbox"><strong>Check the photos</strong><span>Each outside photo has its own licence. The source is noted on the page.</span></label></li><li><label><input type="checkbox"><strong>Keep a backup</strong><span>Projects live in this browser. Download a backup before you change computers.</span></label></li></ul></section>

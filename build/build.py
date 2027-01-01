@@ -6,7 +6,7 @@
         python build/build.py --serve    生成后本地预览 http://localhost:8080（有 php 用 php，没有就用 Python 静态预览）
 内容全部来自 library/（templates / effects / transitions / palettes / taxonomy.json），新增内容后重跑即可。
 """
-import json, os, stat, shutil, sys, subprocess, webbrowser, hashlib, zipfile, datetime
+import json, os, re, stat, shutil, sys, subprocess, webbrowser, hashlib, zipfile, datetime
 from html import escape as e
 from pathlib import Path
 import dlib, catalog, paths as PT, site_export as SE, ui_icons
@@ -47,12 +47,17 @@ def js_safe(s):
     return s.replace("</", "<\\/").replace("<!--", "<\\u0021--")
 
 
-def guide_html(cat):
-    counts = cat["counts"]
-    summary = "、".join(f"{counts[kind]} {name}" for kind, name in
-                       (("template", "套网站模板"), ("effect", "个动态效果"), ("transition", "种换页动画"),
-                        ("graphic", "张平面设计"), ("asset", "个素材")) if counts.get(kind))
-    return read(SRC / "guide.html").replace("{{COUNTS}}", summary)
+def img_versions():
+    """build/src/img/ 里的图会被长期缓存，网址后面要带内容版本。"""
+    return {f.name: hashlib.md5(f.read_bytes()).hexdigest()[:8] for f in sorted((SRC / "img").glob("*.avif"))}
+
+
+def app_css():
+    """把 app.css 里 img/x.avif?v=2 换成真的版本号。"""
+    css, v = read(SRC / "app.css"), img_versions()
+    return re.sub(r"img/([\w-]+\.avif)\?v=\d+", lambda m: f"img/{m[1]}?v={v[m[1]]}", css)
+
+
 PV_HASH = {}
 TPL_GROUP = {}
 FX_DETAIL = {}
@@ -114,7 +119,7 @@ def build_manifest(cat):
     trs = [dict(slug=t["slug"], name=t["name"], zh=t["zh"], tag=t["tag"], group=t["group"], css=t["css"]) for t in dlib.load_transitions()]
     return dict(templates=tpls, graphics=gfx, assets=ast, acats=tax["asset_cats"], agroups=tax["asset_groups"], gtypes=tax["graphic_types"], domains=tax["domains"], transitions=trs, ptgroups=tax["transition_groups"], effects=fx, palettes=pal["palettes"], pcats=pal["cats"], ecats=tax["effect_cats"], egroups=tax["effect_groups"],
                 types=tax["types"], inds=tax["industries"], clients=tax["client_groups"], styletax=tax["styles"], css=dlib.runtime_css(), runtime=dlib.runtime_js(),
-                fxbase=read(LIB / "runtime/fx-demo.html"), ptbase=read(LIB / "runtime/pt-demo.html"), ptbaseAuto=read(LIB / "runtime/pt-demo-auto.html"), guide=guide_html(cat),
+                fxbase=read(LIB / "runtime/fx-demo.html"), ptbase=read(LIB / "runtime/pt-demo.html"), ptbaseAuto=read(LIB / "runtime/pt-demo-auto.html"), guide=read(SRC / "guide.html"), imgv=img_versions(),
                 livejs=read(LIB / "runtime/live.js"), livecss=read(LIB / "runtime/live.css"))
 
 
@@ -148,15 +153,15 @@ echo strtr((string) file_get_contents($shellFile), [
 """
 
 SHELL = """<!doctype html>
-<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Design Library</title><meta name="description" content="%(desc)s"><meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Mulish:wght@500;600;700&family=Noto+Serif+SC:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@300;400;500&display=swap">
 <link rel="stylesheet" href="assets/app.css?v={{CSS_V}}">
 </head><body>
 %(sprite)s<div id="app"></div><div class="scrim"></div><div class="toast" id="toast" role="status" hidden></div>
-<noscript><div class="ns"><h1>%(logo)s</h1><p>这个资源库要开启 JavaScript 才能预览。原始资料在 <a href="api/catalog.json">api/catalog.json</a>。</p></div></noscript>
+<noscript><div class="ns"><h1>%(logo)s</h1><p>Design Library needs JavaScript to show the designs. The raw list is in <a href="api/catalog.json">api/catalog.json</a>.</p></div></noscript>
 <script>window.DL_DATA={{DATA}};</script>
 <script src="assets/library-state.js?v={{JS_V}}"></script>
 <script src="assets/app.js?v={{JS_V}}"></script>
@@ -266,7 +271,7 @@ def build(quiet=False):
     (OUT / "assets").mkdir(parents=True, exist_ok=True)
     shutil.copy(SRC / "app.js", OUT / "assets/app.js")
     shutil.copy(SRC / "library-state.js", OUT / "assets/library-state.js")
-    shutil.copy(SRC / "app.css", OUT / "assets/app.css"); w(OUT / "assets/favicon.svg", FAVICON)
+    w(OUT / "assets/app.css", app_css()); shutil.copytree(SRC / "img", OUT / "assets/img", dirs_exist_ok=True); w(OUT / "assets/favicon.svg", FAVICON)
     # ---- api
     tax = dlib.taxonomy(); pal = dlib.palettes()
     w(OUT / "api/catalog.json", json.dumps(cat, ensure_ascii=False))
