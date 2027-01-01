@@ -104,7 +104,7 @@ if(seats.length){const P=seats.map(b=>({who:b.textContent==='Free'?'':b.textCont
  $('[data-empty]').addEventListener('click',()=>{P[cur]={who:'',diet:''};pick(cur);who.focus()});pick(1)}
 
 // 导航标出现在这一页（库的预览把所有页放在同一个文件里）；换页时声音停下
-let page;const here=()=>{const m=$('main.on[data-page]'),s=m?m.dataset.page:(location.pathname.split('/').pop()||'index').replace(/\.\w+$/,'');if(s===page)return;page=s;if(on)stop();$$('.an-top [data-go]').forEach(a=>a.dataset.go===(s==='entry'?'journal':s)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))};here();
+let page;const here=()=>{const m=$('main.on[data-page]'),s=m?m.dataset.page:(location.pathname.split('/').pop()||'index').replace(/\.\w+$/,'');if(s===page)return;page=s;if(on)stop();$$('.an-top [data-go]').forEach(a=>a.dataset.go===($('.an-en',m||document)?'journal':s)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))};here();
 const mains=$$('main[data-page]');if(mains.length)new MutationObserver(here).observe(mains[0].parentNode,{subtree:true,attributes:true,attributeFilter:['class']});addEventListener('pagehide',()=>{if(on)stop()});
 const menu=$('.an-mob');if(menu){addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.open){menu.open=false;$('summary',menu).focus()}});$$('a',menu).forEach(a=>a.addEventListener('click',()=>menu.open=false));menu.addEventListener('toggle',()=>$('summary',menu).textContent=menu.open?'Close':'Menu')}
 draw();drawDiet();

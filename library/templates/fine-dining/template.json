@@ -84,7 +84,47 @@
     },
     {
       "slug": "entry",
-      "label": "Journal entry",
+      "label": "The garlic goes in first",
+      "group": "Journal"
+    },
+    {
+      "slug": "boots",
+      "label": "Come in your walking boots",
+      "group": "Journal"
+    },
+    {
+      "slug": "cellar-rain",
+      "label": "What a cellar does in the rain",
+      "group": "Journal"
+    },
+    {
+      "slug": "above-the-clouds",
+      "label": "What grows above the clouds",
+      "group": "Journal"
+    },
+    {
+      "slug": "bread-oven",
+      "label": "Two nights in the bread oven",
+      "group": "Journal"
+    },
+    {
+      "slug": "mandarins",
+      "label": "The mandarins on the stairs",
+      "group": "Journal"
+    },
+    {
+      "slug": "four-oclock",
+      "label": "Flour, water, four o’clock",
+      "group": "Journal"
+    },
+    {
+      "slug": "one-red",
+      "label": "Six courses, one red",
+      "group": "Journal"
+    },
+    {
+      "slug": "late-onions",
+      "label": "The onions are late, and we’re glad",
       "group": "Journal"
     }
   ]
