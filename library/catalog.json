@@ -1523,12 +1523,12 @@
     "elementor"
    ],
    "local_only": false,
-   "summary": "The room is dark and one lamp hangs over each table. The lit table is the O in the name, dishes lie straight on the page, engravings from 1904 do the drawing.",
-   "summary_zh": "全黑的餐厅只亮一盏灯：桌子就是店名里的 O，可以先选一张桌子再订位",
+   "summary": "An inn on a foggy hill with one sitting and five rooms. Listen to a room before you book it, cross out what you don’t eat and the menu changes, and the bill adds itself up.",
+   "summary_zh": "雾里的山中旅店：一晚六道菜、五间房，先听声音再选房，不吃的划掉就换菜",
    "tags": [
     "booking",
     "restaurant",
-    "dark"
+    "elegant"
    ],
    "types": [
     "booking"
@@ -1537,147 +1537,87 @@
     "restaurant"
    ],
    "styles": [
-    "dark"
+    "elegant"
    ],
-   "page_count": 21,
+   "page_count": 9,
    "pages": [
     {
      "slug": "home",
      "label": "Home",
-     "group": "Dinner"
+     "group": "The inn"
     },
     {
      "slug": "menu",
      "label": "Menu",
-     "group": "Dinner"
+     "group": "The inn"
     },
     {
-     "slug": "wine",
-     "label": "Wine",
-     "group": "Dinner"
+     "slug": "rooms",
+     "label": "Rooms",
+     "group": "The inn"
     },
     {
-     "slug": "reservations",
-     "label": "Book a table",
-     "group": "Dinner"
+     "slug": "house",
+     "label": "The house",
+     "group": "The inn"
     },
     {
      "slug": "private-dining",
      "label": "Private dining",
-     "group": "Dinner"
+     "group": "Coming here"
     },
     {
-     "slug": "about",
-     "label": "The room",
-     "group": "The house"
+     "slug": "book",
+     "label": "Book",
+     "group": "Coming here"
     },
     {
-     "slug": "team",
-     "label": "The kitchen",
-     "group": "The house"
+     "slug": "visit",
+     "label": "Visit",
+     "group": "Coming here"
     },
     {
-     "slug": "gallery",
-     "label": "One evening",
-     "group": "The house"
-    },
-    {
-     "slug": "blog",
+     "slug": "journal",
      "label": "Journal",
-     "group": "The house"
+     "group": "Journal"
     },
     {
-     "slug": "post",
+     "slug": "entry",
      "label": "Journal entry",
-     "group": "The house"
-    },
-    {
-     "slug": "shop",
-     "label": "The larder",
-     "group": "Take home"
-    },
-    {
-     "slug": "product",
-     "label": "One jar",
-     "group": "Take home"
-    },
-    {
-     "slug": "cart",
-     "label": "Basket",
-     "group": "Take home"
-    },
-    {
-     "slug": "checkout",
-     "label": "Checkout",
-     "group": "Take home"
-    },
-    {
-     "slug": "pricing",
-     "label": "Gift cards",
-     "group": "Take home"
-    },
-    {
-     "slug": "contact",
-     "label": "Find us",
-     "group": "Come over"
-    },
-    {
-     "slug": "faq",
-     "label": "Before you come",
-     "group": "Come over"
-    },
-    {
-     "slug": "careers",
-     "label": "Work with us",
-     "group": "Come over"
-    },
-    {
-     "slug": "privacy",
-     "label": "Privacy",
-     "group": "Utility"
-    },
-    {
-     "slug": "404",
-     "label": "404 error",
-     "group": "Utility"
-    },
-    {
-     "slug": "coming-soon",
-     "label": "Closed for the season",
-     "group": "Utility"
+     "group": "Journal"
     }
    ],
    "needs": [
     "免费"
    ],
-   "license": "库内自有",
+   "license": "版面和程式是自己做的；照片来自 Unsplash，声音来自 Freesound（CC0），逐个写在 images.json。",
    "format": "fragments",
    "tokens": {
     "colors": {
-     "primary": "#090a0a",
-     "secondary": "#b9cb3c",
-     "text": "#1a1c1b",
-     "accent": "#97123f",
-     "surface": "#eef0f2",
-     "border": "#c9cdd1"
+     "primary": "#1f2628",
+     "secondary": "#d3dada",
+     "text": "#1f2628",
+     "accent": "#b4521c",
+     "surface": "#e4e8e8",
+     "border": "#a9b0b0"
     },
     "fonts": {
-     "head": "Sorts Mill Goudy",
-     "body": "Ysabeau Office"
+     "head": "Rosarivo",
+     "body": "Karla"
     },
     "tok": {
      "radius": "0px",
-     "hlh": "1.04",
+     "hlh": "1.15",
      "hw": "400",
      "hcase": "none",
-     "hls": "-.012em",
-     "h1": "96px",
-     "h2": "62px",
-     "h3": "32px",
-     "pad": "128px",
-     "ew": "600",
+     "hls": "0em",
+     "h1": "52px",
+     "h2": "40px",
+     "h3": "28px",
+     "pad": "110px",
+     "ew": "500",
      "stat": "var(--c-accent)",
-     "fsb": "19px"
+     "fsb": "17px"
     }
    },
    "files": {

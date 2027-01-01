@@ -1,6 +1,6 @@
 import {spawn} from 'child_process';
 export const sl=ms=>new Promise(r=>setTimeout(r,ms));
-export async function launch(P,dir){const pr=spawn('C:/Program Files/Google/Chrome/Application/chrome.exe',['--headless=new','--disable-gpu','--hide-scrollbars','--allow-file-access-from-files','--remote-debugging-port='+P,'--user-data-dir='+dir,'about:blank'],{stdio:'ignore'});
+export async function launch(P,dir){const pr=spawn('C:/Program Files/Google/Chrome/Application/chrome.exe',['--headless=new','--disable-gpu','--hide-scrollbars','--allow-file-access-from-files','--autoplay-policy=no-user-gesture-required','--mute-audio','--remote-debugging-port='+P,'--user-data-dir='+dir,'about:blank'],{stdio:'ignore'});
  for(let i=0;i<60;i++){try{await fetch(`http://127.0.0.1:${P}/json`);break}catch{await sl(200)}}
  const tab=async()=>{const t=await(await fetch(`http://127.0.0.1:${P}/json/new?about:blank`,{method:'PUT'})).json();
   const ws=new WebSocket(t.webSocketDebuggerUrl);await new Promise(r=>ws.onopen=r);let id=0;const w={},logs=[];

@@ -1,5 +1,15 @@
 # Design Library 上传记录（流水账）
 
+## 2027-01-02 · 重做模板：fine-dining（Auberge Noir，雾里的山中旅店）
+
+- 先在 Figma 定稿，再写成网页。旧的 21 页和 65 张图全部换掉，现在 9 页；网址 `/food/fine-dining` 没变。需要旧版时，在提交 `9bfef2c` 里有完整的一份。
+- 五间房先听声音再选；不吃的点一下，菜单当场换菜；月历、人数、房间自动加总；十二张椅子的座位表。
+- 风格从「深色有气氛」改到「高级优雅」。设计说明、缩略图、整页长图一起换，旧的 faq 和 team 区块图拿掉。
+- 40 张照片（Unsplash，作者名没查到，来源逐张记）；5 段录音（Freesound，CC0）。每个文件不到 300 KB。
+- `tools/check/chrome.mjs` 加了两个启动选项，让检查时的脚本点击也能播声音（静音）。新增 `tools/check/acts/fine-dining.mjs`。
+- 验证：下载包 18 页没有错误和死链接；操作测试在 390、1440px 和库的预览全部通过；没有脚本、减少动画都查过；五段声音用真实鼠标点击播得出来；模板升级、收藏状态、全站操作测试通过。没有试：人耳听声音、Safari、真手机、Elementor 包导入。
+- 使用者确认后推送到 main。未运行 FTP、deploy.py 或 --mark-uploaded。
+
 ## 2027-01-01 · 网站界面重做
 
 - 照 Figma 定稿重做首页、Websites、Parts、Assets、My projects、打开模板、客户页和使用说明；全英文，新 logo、配色和字体。

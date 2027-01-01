@@ -1,151 +1,91 @@
 {
- "format": "fragments",
- "slug": "fine-dining",
- "name": "Auberge Noir",
- "zh": "高端餐饮",
- "tag": "The room is dark and one lamp hangs over each table. The lit table is the O in the name, dishes lie straight on the page, engravings from 1904 do the drawing.",
- "line": "全黑的餐厅只亮一盏灯：桌子就是店名里的 O，可以先选一张桌子再订位",
- "colors": {
-  "primary": "#090a0a",
-  "secondary": "#b9cb3c",
-  "text": "#1a1c1b",
-  "accent": "#97123f",
-  "surface": "#eef0f2",
-  "border": "#c9cdd1"
- },
- "fonts": {
-  "head": "Sorts Mill Goudy",
-  "body": "Ysabeau Office"
- },
- "tok": {
-  "radius": "0px",
-  "hlh": "1.04",
-  "hw": "400",
-  "hcase": "none",
-  "hls": "-.012em",
-  "h1": "96px",
-  "h2": "62px",
-  "h3": "32px",
-  "pad": "128px",
-  "ew": "600",
-  "stat": "var(--c-accent)",
-  "fsb": "19px"
- },
- "types": [
-  "booking"
- ],
- "industries": [
-  "restaurant"
- ],
- "styles": [
-  "dark"
- ],
- "license": "库内自有",
- "pages": [
-  {
-   "slug": "home",
-   "label": "Home",
-   "group": "Dinner"
+  "format": "fragments",
+  "slug": "fine-dining",
+  "name": "Auberge Noir",
+  "zh": "高端餐饮",
+  "tag": "An inn on a foggy hill with one sitting and five rooms. Listen to a room before you book it, cross out what you don’t eat and the menu changes, and the bill adds itself up.",
+  "line": "雾里的山中旅店：一晚六道菜、五间房，先听声音再选房，不吃的划掉就换菜",
+  "colors": {
+    "primary": "#1f2628",
+    "secondary": "#d3dada",
+    "text": "#1f2628",
+    "accent": "#b4521c",
+    "surface": "#e4e8e8",
+    "border": "#a9b0b0"
   },
-  {
-   "slug": "menu",
-   "label": "Menu",
-   "group": "Dinner"
+  "fonts": {
+    "head": "Rosarivo",
+    "body": "Karla"
   },
-  {
-   "slug": "wine",
-   "label": "Wine",
-   "group": "Dinner"
+  "tok": {
+    "radius": "0px",
+    "hlh": "1.15",
+    "hw": "400",
+    "hcase": "none",
+    "hls": "0em",
+    "h1": "52px",
+    "h2": "40px",
+    "h3": "28px",
+    "pad": "110px",
+    "ew": "500",
+    "stat": "var(--c-accent)",
+    "fsb": "17px"
   },
-  {
-   "slug": "reservations",
-   "label": "Book a table",
-   "group": "Dinner"
-  },
-  {
-   "slug": "private-dining",
-   "label": "Private dining",
-   "group": "Dinner"
-  },
-  {
-   "slug": "about",
-   "label": "The room",
-   "group": "The house"
-  },
-  {
-   "slug": "team",
-   "label": "The kitchen",
-   "group": "The house"
-  },
-  {
-   "slug": "gallery",
-   "label": "One evening",
-   "group": "The house"
-  },
-  {
-   "slug": "blog",
-   "label": "Journal",
-   "group": "The house"
-  },
-  {
-   "slug": "post",
-   "label": "Journal entry",
-   "group": "The house"
-  },
-  {
-   "slug": "shop",
-   "label": "The larder",
-   "group": "Take home"
-  },
-  {
-   "slug": "product",
-   "label": "One jar",
-   "group": "Take home"
-  },
-  {
-   "slug": "cart",
-   "label": "Basket",
-   "group": "Take home"
-  },
-  {
-   "slug": "checkout",
-   "label": "Checkout",
-   "group": "Take home"
-  },
-  {
-   "slug": "pricing",
-   "label": "Gift cards",
-   "group": "Take home"
-  },
-  {
-   "slug": "contact",
-   "label": "Find us",
-   "group": "Come over"
-  },
-  {
-   "slug": "faq",
-   "label": "Before you come",
-   "group": "Come over"
-  },
-  {
-   "slug": "careers",
-   "label": "Work with us",
-   "group": "Come over"
-  },
-  {
-   "slug": "privacy",
-   "label": "Privacy",
-   "group": "Utility"
-  },
-  {
-   "slug": "404",
-   "label": "404 error",
-   "group": "Utility"
-  },
-  {
-   "slug": "coming-soon",
-   "label": "Closed for the season",
-   "group": "Utility"
-  }
- ]
+  "types": [
+    "booking"
+  ],
+  "industries": [
+    "restaurant"
+  ],
+  "styles": [
+    "elegant"
+  ],
+  "license": "版面和程式是自己做的；照片来自 Unsplash，声音来自 Freesound（CC0），逐个写在 images.json。",
+  "pages": [
+    {
+      "slug": "home",
+      "label": "Home",
+      "group": "The inn"
+    },
+    {
+      "slug": "menu",
+      "label": "Menu",
+      "group": "The inn"
+    },
+    {
+      "slug": "rooms",
+      "label": "Rooms",
+      "group": "The inn"
+    },
+    {
+      "slug": "house",
+      "label": "The house",
+      "group": "The inn"
+    },
+    {
+      "slug": "private-dining",
+      "label": "Private dining",
+      "group": "Coming here"
+    },
+    {
+      "slug": "book",
+      "label": "Book",
+      "group": "Coming here"
+    },
+    {
+      "slug": "visit",
+      "label": "Visit",
+      "group": "Coming here"
+    },
+    {
+      "slug": "journal",
+      "label": "Journal",
+      "group": "Journal"
+    },
+    {
+      "slug": "entry",
+      "label": "Journal entry",
+      "group": "Journal"
+    }
+  ]
 }

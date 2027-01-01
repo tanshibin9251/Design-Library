@@ -434,20 +434,16 @@
   }
  },
  "fine-dining": {
-  "v": "70c6fd68",
+  "v": "69c9d6c2",
   "h": 5200,
   "sec": {
-   "footer": 710,
+   "footer": 263,
    "price": 1000,
-   "faq": 1000,
-   "contact": 1000,
-   "team": 1000
+   "contact": 1000
   },
   "pg": {
-   "price": "pricing",
-   "faq": "faq",
-   "contact": "contact",
-   "team": "team"
+   "price": "menu",
+   "contact": "book"
   }
  },
  "fitness-energy": {
