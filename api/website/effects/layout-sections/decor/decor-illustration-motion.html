@@ -1,0 +1,46 @@
+<!-- Animated Illustration (scroll-triggered) — paste where you want it -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:300,400,500,600,700|Mulish:300,400,500,600,700|Noto+Sans+SC:300,400,500,600,700&display=swap">
+<style>
+:root{
+  --primary: #1f2a44;
+  --secondary: #4b5675;
+  --text: #1f2328;
+  --accent: #e8590c;
+  --surface: #faf8f5;
+  --border: #e6e0d6;
+  --on-primary: #ffffff;
+  --on-accent: #ffffff;
+  --font-heading: 'Lora', 'Noto Serif SC', serif;
+  --font-body: 'Mulish', 'Noto Sans SC', sans-serif;
+  --radius: 12px;
+  --scale: 1;   /* text size multiplier */
+  --speed: 1;   /* animation speed multiplier */
+}
+
+.fx{font-family:var(--font-body);font-size:calc(16px*var(--scale,1));color:var(--text);line-height:1.55}
+.fx,.fx *,.fx *::before,.fx *::after{box-sizing:border-box}
+.fx{max-width:100%}
+@media (pointer:coarse){.fx :not(.dots)>button,.fx select,.fx summary,.fx [role=button],.fx input:not([type=checkbox]):not([type=radio]):not([type=range]){min-height:44px}.fx :not(.dots)>button{min-width:44px}.fx nav a,.fx footer a,.fx header a,.fx li>a{display:inline-flex;align-items:center;min-height:44px}.fx .dots button{min-width:28px;min-height:28px}}
+.fx h1,.fx h2,.fx h3{font-family:var(--font-heading);margin:0;font-weight:600;letter-spacing:-.01em;line-height:1.12}
+.fx p{margin:0}
+.fx-ilm{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2em;align-items:center;padding:3em 1.25em;max-width:900px;margin:auto}
+.fx-ilm h2{font-size:clamp(1.6em,3.6vw,2.4em)}.fx-ilm p{opacity:.78;margin-top:.6em}
+.fx-ilm svg{width:100%;max-width:340px;justify-self:center;overflow:visible}
+.fx-ilm svg *{stroke:var(--text);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.fx-ilm .cup{fill:#fff}.fx-ilm .liq{fill:var(--primary)}.fx-ilm .sau{fill:color-mix(in srgb,var(--accent) 25%,#fff)}
+.fx-ilm .bean{fill:#b9763f}.fx-ilm .stm{fill:none;stroke:var(--secondary);stroke-width:3}.fx-ilm .spk{fill:var(--accent);stroke:none}
+.fx-ilm.armed .drop,.fx-ilm.armed .spk{opacity:0}.fx-ilm.armed .stm{opacity:0}
+.fx-ilm.in .drop{animation:fxilmD calc(.8s/var(--speed)) cubic-bezier(.3,.7,.4,1) forwards var(--d,0s)}
+.fx-ilm.in .stm{animation:fxilmS calc(2.6s/var(--speed)) ease-out 3 var(--d,0s)}
+.fx-ilm.in .spk{animation:fxilmP calc(.5s/var(--speed)) cubic-bezier(.3,1.6,.5,1) forwards var(--d,0s);transform-box:fill-box;transform-origin:50% 50%}
+@keyframes fxilmD{0%{opacity:1;transform:translateY(-120px)}70%{transform:translateY(6px)}100%{opacity:1;transform:none}}
+@keyframes fxilmS{0%{opacity:0;transform:translateY(6px)}40%{opacity:.9}100%{opacity:0;transform:translateY(-14px)}}
+@keyframes fxilmP{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.fx-ilm.armed .drop,.fx-ilm.armed .spk{opacity:1}.fx-ilm.in *{animation:none!important}}
+</style>
+
+<section class="fx fx-ilm"><div><h2>插画会动，但只动一次</h2><p>滑到这里才播：豆子落进杯里、冒出热气、闪一下。播完停在最后一格，不放重播按钮；系统开了「减少动态效果」就直接显示最后的样子。</p></div><svg viewBox="0 0 300 240" role="img" aria-label="一杯咖啡，豆子落进去，冒着热气"><ellipse class="sau" cx="140" cy="206" rx="110" ry="16"/><path class="cup" d="M60 110h160v40c0 40-34 62-80 62s-80-22-80-62Z"/><path class="cup" d="M220 124c26 0 34 12 34 24s-12 26-38 26" fill="none"/><ellipse class="liq" cx="140" cy="110" rx="80" ry="14"/><g class="drop" style="--d:.2s"><ellipse class="bean" cx="112" cy="104" rx="9" ry="6"/></g><g class="drop" style="--d:.5s"><ellipse class="bean" cx="146" cy="100" rx="9" ry="6"/></g><g class="drop" style="--d:.8s"><ellipse class="bean" cx="172" cy="106" rx="9" ry="6"/></g><path class="stm" style="--d:1.2s" d="M112 82c-8-10 8-18 0-30"/><path class="stm" style="--d:1.5s" d="M140 76c-8-10 8-18 0-30"/><path class="stm" style="--d:1.8s" d="M168 82c-8-10 8-18 0-30"/><path class="spk" style="--d:2.2s" d="M246 54l5 13 13 5-13 5-5 13-5-13-13-5 13-5Z"/><path class="spk" style="--d:2.5s" d="M40 70l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/></svg></section>
+
+<script>
+(function(){var r=document.querySelector('.fx-ilm');if(!r)return;if(!('IntersectionObserver' in window)){return}r.classList.add('armed');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){r.classList.add('in');io.disconnect()}})},{threshold:.35});io.observe(r)})();
+</script>

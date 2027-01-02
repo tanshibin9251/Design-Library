@@ -1,0 +1,35 @@
+<!-- Colour Block Rhythm — paste where you want it -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:300,400,500,600,700|Mulish:300,400,500,600,700|Noto+Sans+SC:300,400,500,600,700&display=swap">
+<style>
+:root{
+  --primary: #1f2a44;
+  --secondary: #4b5675;
+  --text: #1f2328;
+  --accent: #e8590c;
+  --surface: #faf8f5;
+  --border: #e6e0d6;
+  --on-primary: #ffffff;
+  --on-accent: #ffffff;
+  --font-heading: 'Lora', 'Noto Serif SC', serif;
+  --font-body: 'Mulish', 'Noto Sans SC', sans-serif;
+  --radius: 12px;
+  --scale: 1;   /* text size multiplier */
+  --speed: 1;   /* animation speed multiplier */
+}
+
+.fx{font-family:var(--font-body);font-size:calc(16px*var(--scale,1));color:var(--text);line-height:1.55}
+.fx,.fx *,.fx *::before,.fx *::after{box-sizing:border-box}
+.fx{max-width:100%}
+@media (pointer:coarse){.fx :not(.dots)>button,.fx select,.fx summary,.fx [role=button],.fx input:not([type=checkbox]):not([type=radio]):not([type=range]){min-height:44px}.fx :not(.dots)>button{min-width:44px}.fx nav a,.fx footer a,.fx header a,.fx li>a{display:inline-flex;align-items:center;min-height:44px}.fx .dots button{min-width:28px;min-height:28px}}
+.fx h1,.fx h2,.fx h3{font-family:var(--font-heading);margin:0;font-weight:600;letter-spacing:-.01em;line-height:1.12}
+.fx p{margin:0}
+.fx-crh{width:100%}
+.fx-crh{display:flex;flex-direction:column}
+.fx-crh .s{padding:3.2em 1.25em}
+.fx-crh .w{max-width:40em;margin:0 auto}.fx-crh .w>*{display:block;margin:0 0 .45em}
+.fx-crh h3{font-size:clamp(1.3em,3vw,1.9em)}.fx-crh .k{font-size:.72em;font-weight:700;letter-spacing:.16em;text-transform:uppercase;opacity:.7}
+.fx-crh .a{background:var(--surface)}.fx-crh .b{background:var(--primary);color:var(--on-primary)}
+.fx-crh .c{background:color-mix(in srgb,var(--accent) 14%,var(--surface))}.fx-crh .d{background:var(--text);color:var(--surface)}
+</style>
+
+<div class="fx fx-crh"><section class="s a"><div class="w"><span class="k">Light</span><h3>浅色：正文、列表、卡片</h3><p>大部分内容放在浅色上，读起来最舒服。</p></div></section><section class="s b"><div class="w"><span class="k">Brand</span><h3>品牌色：重点、口号、CTA</h3><p>一页只出现一两次，才有分量。</p></div></section><section class="s c"><div class="w"><span class="k">Tint</span><h3>淡色调：说明、FAQ、证明</h3><p>品牌色加很多白，用来分区不抢戏。</p></div></section><section class="s d"><div class="w"><span class="k">Dark</span><h3>深色：页尾、数据带、hero</h3><p>亮色站加一点深色，页面更有层次。</p></div></section></div>

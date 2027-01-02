@@ -1,0 +1,38 @@
+<!-- Floating Shapes Background — paste where you want it -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:300,400,500,600,700|Mulish:300,400,500,600,700|Noto+Sans+SC:300,400,500,600,700&display=swap">
+<style>
+:root{
+  --primary: #1f2a44;
+  --secondary: #4b5675;
+  --text: #1f2328;
+  --accent: #e8590c;
+  --surface: #faf8f5;
+  --border: #e6e0d6;
+  --on-primary: #ffffff;
+  --on-accent: #ffffff;
+  --font-heading: 'Lora', 'Noto Serif SC', serif;
+  --font-body: 'Mulish', 'Noto Sans SC', sans-serif;
+  --radius: 12px;
+  --scale: 1;   /* text size multiplier */
+  --speed: 1;   /* animation speed multiplier */
+}
+
+.fx{font-family:var(--font-body);font-size:calc(16px*var(--scale,1));color:var(--text);line-height:1.55}
+.fx,.fx *,.fx *::before,.fx *::after{box-sizing:border-box}
+.fx{max-width:100%}
+@media (pointer:coarse){.fx :not(.dots)>button,.fx select,.fx summary,.fx [role=button],.fx input:not([type=checkbox]):not([type=radio]):not([type=range]){min-height:44px}.fx :not(.dots)>button{min-width:44px}.fx nav a,.fx footer a,.fx header a,.fx li>a{display:inline-flex;align-items:center;min-height:44px}.fx .dots button{min-width:28px;min-height:28px}}
+.fx h1,.fx h2,.fx h3{font-family:var(--font-heading);margin:0;font-weight:600;letter-spacing:-.01em;line-height:1.12}
+.fx p{margin:0}
+.fx-fls{width:100%}
+.fx-fls{position:relative;overflow:hidden;min-height:480px;display:grid;place-items:center;text-align:center;padding:4em 1.25em;background:color-mix(in srgb,var(--primary) 6%,var(--surface))}
+.fx-fls .in{position:relative;z-index:2;display:grid;gap:.9em;justify-items:center;max-width:36em}.fx-fls h2{font-size:clamp(1.8em,4.4vw,2.9em)}.fx-fls p{opacity:.78}.fx-fls .btn{display:inline-flex;align-items:center;min-height:44px;padding:.7em 1.4em;border-radius:999px;background:var(--primary);color:var(--on-primary);text-decoration:none;font-weight:600}
+.fx-fls .sh{position:absolute;left:var(--x);top:var(--y);width:calc(38px*var(--s));height:calc(38px*var(--s));opacity:.55;animation:fxfls calc(14s/var(--speed)) ease-in-out infinite alternate;animation-delay:var(--d)}
+.fx-fls .o{border-radius:50%;background:var(--accent)}
+.fx-fls .r{border-radius:50%;border:5px solid var(--primary)}
+.fx-fls .t{width:0;height:0;border-left:calc(20px*var(--s)) solid transparent;border-right:calc(20px*var(--s)) solid transparent;border-bottom:calc(34px*var(--s)) solid var(--secondary)}
+.fx-fls .q{height:calc(16px*var(--s));background:radial-gradient(circle at 10px 100%,transparent 8px,var(--accent) 8px 12px,transparent 12px) 0 0/20px 100% repeat-x}
+@keyframes fxfls{to{transform:translate(18px,-26px) rotate(40deg)}}
+@media(prefers-reduced-motion:reduce){.fx-fls .sh{animation:none}}
+</style>
+
+<section class="fx fx-fls"><i class="sh o" style="--x:8%;--y:18%;--d:0s;--s:1"></i><i class="sh r" style="--x:84%;--y:14%;--d:-3s;--s:1.2"></i><i class="sh t" style="--x:72%;--y:70%;--d:-6s;--s:0.9"></i><i class="sh q" style="--x:18%;--y:74%;--d:-9s;--s:1.1"></i><i class="sh o" style="--x:50%;--y:8%;--d:-4s;--s:0.6"></i><i class="sh r" style="--x:30%;--y:44%;--d:-12s;--s:0.7"></i><i class="sh t" style="--x:90%;--y:48%;--d:-2s;--s:0.8"></i><i class="sh q" style="--x:62%;--y:88%;--d:-7s;--s:0.9"></i><div class="in"><h2>Quiet motion in the background</h2><p>A handful of shapes drifting slowly. Use it for a hero, a 404 page or an empty state.</p><a class="btn" href="#">Back to home</a></div></section>

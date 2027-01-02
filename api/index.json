@@ -1,0 +1,22 @@
+{
+ "name": "Design Library API",
+ "counts": {
+  "template": 80,
+  "effect": 133,
+  "transition": 22,
+  "asset": 73,
+  "palette": 97
+ },
+ "endpoints": [
+  "catalog.json",
+  "taxonomy.json",
+  "palettes.json",
+  "website/templates/<group>/<slug>/<slug>.json",
+  "website/templates/<group>/<slug>/<slug>.site.json",
+  "website/effects/<effect-group>/<category>/<slug>.html",
+  "website/transitions/<group>/<slug>.css",
+  "graphic/designs/<type>/<slug>.json",
+  "graphic/designs/<type>/<slug>.html",
+  "graphic/assets/<category>/<file>"
+ ]
+}

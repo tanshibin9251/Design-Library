@@ -1,0 +1,38 @@
+<!-- Custom Duotone Icon Set — paste where you want it -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:300,400,500,600,700|Mulish:300,400,500,600,700|Noto+Sans+SC:300,400,500,600,700&display=swap">
+<style>
+:root{
+  --primary: #1f2a44;
+  --secondary: #4b5675;
+  --text: #1f2328;
+  --accent: #e8590c;
+  --surface: #faf8f5;
+  --border: #e6e0d6;
+  --on-primary: #ffffff;
+  --on-accent: #ffffff;
+  --font-heading: 'Lora', 'Noto Serif SC', serif;
+  --font-body: 'Mulish', 'Noto Sans SC', sans-serif;
+  --radius: 12px;
+  --scale: 1;   /* text size multiplier */
+  --speed: 1;   /* animation speed multiplier */
+}
+
+.fx{font-family:var(--font-body);font-size:calc(16px*var(--scale,1));color:var(--text);line-height:1.55}
+.fx,.fx *,.fx *::before,.fx *::after{box-sizing:border-box}
+.fx{max-width:100%}
+@media (pointer:coarse){.fx :not(.dots)>button,.fx select,.fx summary,.fx [role=button],.fx input:not([type=checkbox]):not([type=radio]):not([type=range]){min-height:44px}.fx :not(.dots)>button{min-width:44px}.fx nav a,.fx footer a,.fx header a,.fx li>a{display:inline-flex;align-items:center;min-height:44px}.fx .dots button{min-width:28px;min-height:28px}}
+.fx h1,.fx h2,.fx h3{font-family:var(--font-heading);margin:0;font-weight:600;letter-spacing:-.01em;line-height:1.12}
+.fx p{margin:0}
+.fx-ics{padding:2.6em 1.25em;background:var(--surface)}
+.fx-ics .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:1em;max-width:860px;margin:auto}
+.fx-ics .i{display:grid;justify-items:center;gap:.6em;padding:1.1em .6em;border-radius:var(--radius);transition:background .2s}
+.fx-ics .i:hover{background:#fff}
+.fx-ics .ic{position:relative;display:grid;place-items:center;width:64px;height:64px}
+.fx-ics .ic::before{content:"";position:absolute;inset:6px 4px 2px 10px;border-radius:46% 54% 42% 58%/55% 45% 55% 45%;background:color-mix(in srgb,var(--accent) 26%,var(--surface));transition:transform .3s}
+.fx-ics .i:hover .ic::before{transform:rotate(18deg) scale(1.08)}
+.fx-ics svg{position:relative;width:34px;height:34px;fill:none;stroke:var(--primary);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fx-ics b{font-weight:600}
+@media(prefers-reduced-motion:reduce){.fx-ics .ic::before,.fx-ics .i{transition:none}}
+</style>
+
+<div class="fx fx-ics"><div class="g"><div class="i"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 5 6a2 2 0 0 1 2-2Z"/></svg></span><b>电话</b></div><div class="i"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12Z"/><circle cx="12" cy="10" r="2.6"/></svg></span><b>地点</b></div><div class="i"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><b>时间</b></div><div class="i"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span><b>安全</b></div><div class="i"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></span><b>送货</b></div><div class="i"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="1.5"/><path d="M3 9h18M12 9v11M12 9c-2-4-6-4-6-1s6 1 6 1Zm0 0c2-4 6-4 6-1s-6 1-6 1Z"/></svg></span><b>礼物</b></div><div class="i"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg></span><b>评价</b></div><div class="i"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4Z"/><path d="M8 10h8M8 13h5"/></svg></span><b>对话</b></div></div></div>

@@ -1,0 +1,40 @@
+<!-- Background Slideshow — paste where you want it -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:300,400,500,600,700|Mulish:300,400,500,600,700|Noto+Sans+SC:300,400,500,600,700&display=swap">
+<style>
+:root{
+  --primary: #1f2a44;
+  --secondary: #4b5675;
+  --text: #1f2328;
+  --accent: #e8590c;
+  --surface: #faf8f5;
+  --border: #e6e0d6;
+  --on-primary: #ffffff;
+  --on-accent: #ffffff;
+  --font-heading: 'Lora', 'Noto Serif SC', serif;
+  --font-body: 'Mulish', 'Noto Sans SC', sans-serif;
+  --radius: 12px;
+  --scale: 1;   /* text size multiplier */
+  --speed: 1;   /* animation speed multiplier */
+}
+
+.fx{font-family:var(--font-body);font-size:calc(16px*var(--scale,1));color:var(--text);line-height:1.55}
+.fx,.fx *,.fx *::before,.fx *::after{box-sizing:border-box}
+.fx{max-width:100%}
+@media (pointer:coarse){.fx :not(.dots)>button,.fx select,.fx summary,.fx [role=button],.fx input:not([type=checkbox]):not([type=radio]):not([type=range]){min-height:44px}.fx :not(.dots)>button{min-width:44px}.fx nav a,.fx footer a,.fx header a,.fx li>a{display:inline-flex;align-items:center;min-height:44px}.fx .dots button{min-width:28px;min-height:28px}}
+.fx h1,.fx h2,.fx h3{font-family:var(--font-heading);margin:0;font-weight:600;letter-spacing:-.01em;line-height:1.12}
+.fx p{margin:0}
+.fx-sls{width:100%}
+.fx-sls{position:relative;overflow:hidden;min-height:520px;display:grid;place-items:center;text-align:center;padding:4em 1.25em;color:#fff}
+.fx-sls .sl{position:absolute;inset:0;display:grid;place-items:end start;padding:1.2em;font-weight:700;letter-spacing:.1em;opacity:0;animation:fxsls calc(15s/var(--speed)) infinite}
+.fx-sls .s1{background:linear-gradient(135deg,var(--primary),var(--secondary));animation-delay:0s}
+.fx-sls .s2{background:linear-gradient(135deg,var(--secondary),var(--accent));animation-delay:calc(5s/var(--speed))}
+.fx-sls .s3{background:linear-gradient(135deg,var(--accent),var(--primary));animation-delay:calc(10s/var(--speed))}
+.fx-sls .sl span{background:rgba(0,0,0,.35);padding:.3em .7em;border-radius:6px;font-size:.8em}
+.fx-sls::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.55));z-index:1}
+.fx-sls .in{position:relative;z-index:2;display:grid;gap:.9em;justify-items:center;max-width:36em}.fx-sls h2{font-size:clamp(1.8em,4.4vw,2.9em)}.fx-sls p{opacity:.78}.fx-sls .btn{display:inline-flex;align-items:center;min-height:44px;padding:.7em 1.4em;border-radius:999px;background:var(--primary);color:var(--on-primary);text-decoration:none;font-weight:600}
+.fx-sls .btn{background:#fff;color:var(--text)}
+@keyframes fxsls{0%{opacity:0;transform:scale(1.04)}6%,33%{opacity:1}40%,100%{opacity:0;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.fx-sls .sl{animation:none}.fx-sls .s1{opacity:1}}
+</style>
+
+<section class="fx fx-sls"><div class="sl s1"><span>缺图 1</span></div><div class="sl s2"><span>缺图 2</span></div><div class="sl s3"><span>缺图 3</span></div><div class="in"><h2>Three photos, one message</h2><p>Swap each slide for a real photo. The overlay keeps the text readable whatever the picture.</p><a class="btn" href="#">Book a visit</a></div></section>

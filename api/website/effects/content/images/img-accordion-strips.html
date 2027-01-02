@@ -1,0 +1,58 @@
+<!-- Opening Strips — paste where you want it -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:300,400,500,600,700|Mulish:300,400,500,600,700|Noto+Sans+SC:300,400,500,600,700&display=swap">
+<style>
+:root{
+  --primary: #1f2a44;
+  --secondary: #4b5675;
+  --text: #1f2328;
+  --accent: #e8590c;
+  --surface: #faf8f5;
+  --border: #e6e0d6;
+  --on-primary: #ffffff;
+  --on-accent: #ffffff;
+  --font-heading: 'Lora', 'Noto Serif SC', serif;
+  --font-body: 'Mulish', 'Noto Sans SC', sans-serif;
+  --radius: 12px;
+  --scale: 1;   /* text size multiplier */
+  --speed: 1;   /* animation speed multiplier */
+}
+
+.fx{font-family:var(--font-body);font-size:calc(16px*var(--scale,1));color:var(--text);line-height:1.55}
+.fx,.fx *,.fx *::before,.fx *::after{box-sizing:border-box}
+.fx{max-width:100%}
+@media (pointer:coarse){.fx :not(.dots)>button,.fx select,.fx summary,.fx [role=button],.fx input:not([type=checkbox]):not([type=radio]):not([type=range]){min-height:44px}.fx :not(.dots)>button{min-width:44px}.fx nav a,.fx footer a,.fx header a,.fx li>a{display:inline-flex;align-items:center;min-height:44px}.fx .dots button{min-width:28px;min-height:28px}}
+.fx h1,.fx h2,.fx h3{font-family:var(--font-heading);margin:0;font-weight:600;letter-spacing:-.01em;line-height:1.12}
+.fx p{margin:0}
+.fx-as{width:100%;min-height:100svh;display:grid;grid-template-rows:auto minmax(0,1fr);gap:clamp(1.2em,3vw,2.2em);padding:clamp(1.4em,4vw,3em) clamp(1.2em,4vw,4em)}
+.as-h{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:.8em 3em}.as-h h2{font-size:clamp(2em,4.4vw,4em);line-height:1.02}.as-h p{max-width:25em}
+.as-r{container-type:inline-size;display:flex;gap:8px;min-height:min(62svh,620px);margin:0;padding:0;list-style:none}
+.as-r li{position:relative;flex:1 1 0px;min-width:0;overflow:hidden;border-radius:var(--radius);background:var(--primary);transition:flex calc(.75s/var(--speed)) cubic-bezier(.3,.8,.15,1)}.as-r li.on{flex:0 0 66cqi}
+.as-r img{position:absolute;left:50%;top:0;height:100%;width:66cqi;max-width:none;object-fit:cover;transform:translateX(-50%);filter:saturate(.55) brightness(.72);transition:filter .5s}.as-r li:hover img{filter:none}.as-r li.on img{filter:none}
+.fx-as .as-r button{position:absolute;inset:0;width:100%;border:0;padding:0;background:none;color:#fff;font:600 1.12em/1.2 var(--font-heading);cursor:pointer;text-align:left}.fx-as .as-r button:focus-visible{outline:3px solid #fff;outline-offset:-7px}
+.as-r button span{position:absolute;left:0;right:0;bottom:1.2em;margin:auto;width:max-content;writing-mode:vertical-rl;transform:rotate(180deg);transition:opacity .25s;text-shadow:0 1px 10px rgba(0,0,0,.6)}.as-r li.on button span{opacity:0}
+.as-c{position:absolute;left:0;bottom:0;width:66cqi;max-width:100%;padding:5em clamp(1.1em,2.4vw,2.2em) clamp(1.1em,2.2vw,2em);color:#fff;background:linear-gradient(0deg,rgba(10,10,12,.84),rgba(10,10,12,.5) 55%,transparent);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s,visibility 0s .3s}.as-r li.on .as-c{opacity:1;visibility:visible;transition:opacity .45s .3s}
+.as-c h3{font-size:clamp(1.5em,2.8vw,2.5em)}.as-c p{max-width:32em;margin-top:.5em}
+@media(max-width:760px){.as-r{flex-direction:column;min-height:min(76svh,640px)}.as-r img{width:100%}.as-r button span{writing-mode:horizontal-tb;transform:none;bottom:0;top:0;margin:auto auto auto 1.1em;height:max-content}.as-c{width:100%}.as-r li{min-height:52px}.as-r li.on{flex:8 1 0px}}
+@media(prefers-reduced-motion:reduce){.fx-as *{transition:none!important}}
+</style>
+
+<section class="fx fx-as" aria-label="Rooms"><div class="as-h"><h2>Where would you like to sit?</h2><p>Every room has its own table size and its own noise level. Choose one to see it.</p></div>
+<ul class="as-r"><li class="on"><img src="https://images.unsplash.com/photo-1776763255189-3c8237aec808?auto=format&amp;fit=crop&amp;w=1100&amp;h=900&amp;q=75" alt="Restaurant with tables and seating"><button type="button" aria-expanded="true"><span>Main room</span></button><div class="as-c"><h3>Main room</h3><p>Forty seats and the most talking. Best for tables of two to six, and you can walk in before seven.</p></div></li>
+<li><img src="https://images.unsplash.com/photo-1752135534175-44aa59a1bb50?auto=format&amp;fit=crop&amp;w=1100&amp;h=900&amp;q=75" alt="Chefs preparing food behind a counter"><button type="button" aria-expanded="false"><span>The counter</span></button><div class="as-c"><h3>The counter</h3><p>Eight stools in front of the chefs. Dinner is set and starts at half past seven, so please be on time.</p></div></li>
+<li><img src="https://images.unsplash.com/photo-1773847521422-77ff84e29353?auto=format&amp;fit=crop&amp;w=1100&amp;h=900&amp;q=75" alt="Wooden table and chairs in the sun"><button type="button" aria-expanded="false"><span>Long table</span></button><div class="as-c"><h3>Long table</h3><p>One table for twelve with the door closed. We cook one menu for everybody and serve it on big plates.</p></div></li>
+<li><img src="https://images.unsplash.com/photo-1774014045872-3cc2b5e7e816?auto=format&amp;fit=crop&amp;w=1100&amp;h=900&amp;q=75" alt="Coffee made with a siphon"><button type="button" aria-expanded="false"><span>Coffee bar</span></button><div class="as-c"><h3>Coffee bar</h3><p>Open from eight in the morning. There is no booking here, and laptops are fine until noon.</p></div></li>
+<li><img src="https://images.unsplash.com/photo-1750943082452-c714763f73b2?auto=format&amp;fit=crop&amp;w=1100&amp;h=900&amp;q=75" alt="Chef holding a finished plate"><button type="button" aria-expanded="false"><span>Kitchen seats</span></button><div class="as-c"><h3>Kitchen seats</h3><p>Two chairs beside the pass. You eat what the kitchen eats and you can ask anything.</p></div></li></ul></section>
+
+<script>
+(function(){
+var S=document.querySelector('.fx-as');if(!S)return;
+var L=[].slice.call(S.querySelectorAll('.as-r li')),t=0;
+function open(i){L.forEach(function(l,n){l.classList.toggle('on',n===i);l.querySelector('button').setAttribute('aria-expanded',n===i)})}
+L.forEach(function(l,i){var b=l.querySelector('button');
+ b.addEventListener('click',function(){clearTimeout(t);open(i)});
+ b.addEventListener('keydown',function(e){var d=/^Arrow(Right|Down)$/.test(e.key)?1:/^Arrow(Left|Up)$/.test(e.key)?-1:0;if(!d)return;e.preventDefault();var n=(i+d+L.length)%L.length;L[n].querySelector('button').focus();open(n)});
+ /* a mouse only has to rest on a strip; a finger or the keyboard presses it */
+ l.addEventListener('pointerenter',function(e){if(e.pointerType!=='mouse')return;clearTimeout(t);t=setTimeout(function(){open(i)},130)});
+ l.addEventListener('pointerleave',function(){clearTimeout(t)})});
+})();
+</script>
