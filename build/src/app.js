@@ -311,7 +311,7 @@ const choice=(attr,label,opts,cur,cls='')=>`<span class="pick ${cls}"><span aria
 const strip=(cs,cls='')=>`<span class="strip ${cls}" aria-hidden="true">${cs.map(c=>`<i style="background:${c}"></i>`).join('')}</span>`;
 const tplStrip=x=>{const t=st('template',x);return strip(['primary','secondary','accent','surface','border'].map(k=>t[k]))};
 const pick=(k,s,cls='')=>{const on=isFav(k,s);return`<button class="b sv ${on?'on':''} ${cls}" data-fav="${k}:${s}" data-cls="${cls}" aria-pressed="${on}">${on?'Saved':cls.includes('to')?'Save to '+esc2(activeProject().name):'Save'}</button>`};
-const COPY=()=>`© 2026 Design Library · Powered by <a href="https://grownotic.com" target="_blank" rel="noopener">Grownotic</a>`;
+const COPY=()=>`© 2027 Design Library · Powered by <a href="https://grownotic.com" target="_blank" rel="noopener">Grownotic</a>`;
 const savedEntries=()=>FAV.map(key=>{const i=key.indexOf(':'),k=key.slice(0,i),s=key.slice(i+1);return{key,k,s,x:items(k).find(a=>a.slug===s)}});
 
 /* ---------- the dashboard frame: graphite rail, page, and sometimes a panel on the right ---------- */
@@ -324,32 +324,48 @@ function shell(on,body,side=''){const cp=side.includes('class="cp"'),mf=`<footer
 const searchBox=(ph,label)=>`<form id="gs" role="search" class="${S.q?'show':''}">${ic('find')}<input type="search" id="q" name="gq" aria-label="${label}" placeholder="${ph}" value="${esc(S.q)}" autocomplete="off"></form><button class="fbtn" data-find aria-label="${label}" aria-controls="gs">${ic('find')}</button>`;
 
 /* ---------- home ---------- */
-const WALL=['fine-dining','restaurant-warm','cafe-bakery','cafe-debout','retro-diner','sejuk'];
-const HOMEPIC={food:'hap-lok',beauty:'clay-beauty',home:'oakline-furniture',health:'thai-touch',edu:'fermata-piano',corp:'blueprint-build',travel:'trailhead-outdoor',other:'pet-boutique'};
-const groupPic=w=>{const l=rank(DATA.templates.filter(t=>inWho(t,w)));return l.find(t=>t.slug===HOMEPIC[w[0]])||l[0]};
-const SHELF=[['warm','Warm'],['minimal','Clean'],['bold','Bold'],['japanese','Japanese'],['dark','Dark']];
-const SLATS=31,SITE0=4,SITE1=26,REST={2:-14,3:-56,27:54,28:18};
-const wallHTML=()=>`<div class="wall" data-wall><div class="slats" aria-hidden="true">${Array.from({length:SLATS},(_,i)=>`<i style="--i:${i}" class="${i>=SITE0&&i<=SITE1?'site':''}"><u><b></b><b class="k"></b></u></i>`).join('')}</div></div>`;
-const whoPic=w=>{const t=groupPic(w);return`<a href="#/template/${t.slug}">${shot(t,1)}<span><strong>${esc2(nm(t))}</strong><small>${esc2(line(t))}</small></span></a>`};
-function homeView(){const W=WHO.slice(1).filter(w=>groupPic(w)),t=T_(WALL[0])||DATA.templates[0],pp=[['price','green-acre','Prices'],['contact','cafe-debout','Bookings'],['faq','cafe-bakery','Questions']].map(([k,s,n])=>[k,T_(s)&&hasPart(T_(s),k)?T_(s):DATA.templates.find(x=>hasPart(x,k)),n]).filter(r=>r[1]);
+/* the wall: one column each, [width, '' or 'm' for phone pictures, where it starts, designs]. Phone pictures are build/src/img/wall-<slug>.avif */
+const WALL=[[360,'',-90,'pulse-records folio-portfolio sugar-and-crumb blue-hour tsukimi-ryokan'],[196,'m',-250,'restaurant-warm kissa-showa green-acre'],[560,'',-120,'cafe-bakery hap-lok fine-dining washoku-note'],[196,'m',-40,'sejuk wok-and-steam cafe-debout'],[360,'',-60,'green-acre retro-diner ippon-dojo hanabi-matsuri blueprint-build'],[196,'m',-180,'seven-seats chez-odile cafe-bakery'],[560,'',-300,'whole-fish daily-table bold-studio kissa-showa'],[196,'m',-90,'oakline-furniture washoku-note hap-lok'],[360,'',-140,'wedding-photo wok-and-steam pet-boutique petal-desk restaurant-warm'],[196,'m',-200,'fine-dining whole-fish retro-diner']];
+const wallHTML=()=>`<div class="wall" data-wall aria-hidden="true">${WALL.map(([,m,,l],c)=>l.split(' ').map(T_).filter(Boolean).map(t=>`<a href="#/template/${t.slug}" tabindex="-1" draggable="false" data-c="${c}"><img alt="" draggable="false" decoding="async" data-src="${m?IMG('wall-'+t.slug):thumb(t)}" data-jpg="${jpg(t)}"><span>${esc2(nm(t))}</span></a>`).join('')).join('')}</div>`;
+const HOMEWHO=[['food','Menus, bookings and a picture that makes people hungry.','home-food'],['home','Rooms, materials and finished work, with a way to ask for a quote.','home-home'],['edu','Timetables, fees and a free trial people can book themselves.','home-edu']];
+const feelPic=(s,k,c)=>{const t=T_(s)||DATA.templates.find(x=>(x.styles||[]).includes(k));return`<a class="${c}" href="#/?s=template&sty=${k}"><img src="${thumb(t,'-full')}" alt="" loading="lazy" decoding="async" width="1200" height="1500" data-jpg="${jpg(t)}"><strong>${FE[k]}</strong></a>`};
+function homeView(){const W=WHO.slice(1),big=HOMEWHO.map(([id,say,pic])=>[W.find(w=>w[0]===id),say,pic]).filter(r=>r[0]),menu=T_('restaurant-warm'),L=(n,h)=>`<a class="t" href="${h}">${n}</a>`;
  return`<header class="htop"><a class="logo" href="#/" aria-label="Design Library, home">${LOGO}</a><button class="menu" data-menu aria-expanded="false" aria-controls="hnav">Menu</button><nav id="hnav" aria-label="Main">${NAV.map(([,n,h])=>`<a href="${h}">${n}</a>`).join('')}</nav></header>
- <main id="main"><section class="hero"><div class="plate"><picture><source media="(max-width:999px)" srcset="${IMG('wall-m')}"><img src="${IMG('wall')}" alt="" width="2400" height="1367" fetchpriority="high"></picture>${wallHTML()}<div class="cap"><a href="#/template/${t.slug}" data-wallname><strong>${esc2(nm(t))}</strong> <span>${esc2(line(t))}</span></a><button class="t" data-turn>Turn the wall</button></div></div>
- <div class="hx"><h1>Websites, ready to move into.</h1><p>Pick a design by client or by feel, then make it theirs.</p><a class="b k" href="#/?s=template">Browse websites</a></div></section>
- <section class="hs who"><h2>Who is it for?</h2><div class="wg"><ul>${W.map((w,i)=>`<li><a href="#/?s=template&g=${w[0]}" data-who="${w[0]}" class="${i?'':'on'}">${w[1]}</a></li>`).join('')}</ul><div class="wp" id="wp">${whoPic(W[0])}</div></div></section>
- <section class="feel"><div class="hs"><h2>What should it feel like?</h2><a class="t" href="#/?s=template">See every feeling</a></div><div class="sh"><div><img src="${IMG('shelf')}" alt="" loading="lazy" width="2880" height="1240">${SHELF.map(([k,n])=>`<a href="#/?s=template&sty=${k}"><span>${n}</span></a>`).join('')}</div></div></section>
- <section class="hs one"><h2>Only need one part?</h2><p>Take a price list, a booking form or a menu, and drop it into a page you already have.</p><div class="og">${pp.map(([k,t,n])=>`<a href="#/parts/${k}">${partImg(t,k,1)}<strong>${n}</strong></a>`).join('')}</div>
- <p class="mv"><span>Things that move</span>${[['Buttons','#/?s=effect&ec=buttons'],['Menus','#/?s=effect&ec=header'],['Scroll effects','#/?s=effect&ec=scroll'],['Page transitions','#/?s=transition'],['Loaders','#/?s=effect&ec=loaders']].map(([n,h])=>`<a class="t" href="${h}">${n}</a>`).join('')}</p></section>
- <section class="keep"><picture><source media="(max-width:699px)" srcset="${IMG('foot-m')}"><img src="${IMG('foot')}" alt="" loading="lazy" width="2400" height="1000"></picture><div class="hx"><h2>Keep the shortlist in one place.</h2><p>Save designs to a project, add the client’s colours and send one link.</p><a class="b k" href="#/saved">Start a project</a></div></section></main>
+ <main id="main"><section class="hero">${wallHTML()}<button class="hold" data-hold aria-label="${wallHeld?'Let the wall move':'Stop the wall moving'}">${HOLD[+wallHeld]}</button><div class="hc"><h1>Websites, ready to move into.</h1><p><a class="b k" href="#/?s=template">Browse websites</a><span>or drag the wall to look around</span></p></div></section>
+ <section class="hs who"><h2>Who is it for?</h2>${big.map(([w,say,pic])=>`<article><a href="#/?s=template&g=${w[0]}" tabindex="-1" aria-hidden="true"><img src="${IMG(pic)}" alt="" loading="lazy" decoding="async" width="1440" height="900"></a><div><h3>${w[1]}</h3><p>${say}</p>${L('See '+low(w[1]),'#/?s=template&g='+w[0])}</div></article>`).join('')}<ul>${W.filter(w=>!big.some(r=>r[0]===w)).map(w=>`<li><a href="#/?s=template&g=${w[0]}">${w[1]}</a></li>`).join('')}</ul></section>
+ <section class="hs feel"><h2>What should it feel like?</h2>${feelPic('cafe-debout','minimal','f1')}${feelPic('seven-seats','japanese','f2')}${feelPic('retro-diner','bold','f3')}<p>${['warm','elegant','playful','retro','editorial','dark'].map(k=>L(FE[k],'#/?s=template&sty='+k)).join('')}</p></section>
+ <section class="swap"><div><h2>Start with this one.</h2><img src="${IMG('home-before')}" alt="The Crumb &amp; Co bakery website in yellow and blue" loading="lazy" decoding="async" width="1400" height="760"><p>Crumb &amp; Co, as it comes</p>${strip(['#ffe06a','#1636a8','#ffffff'])}<p class="say2">Type the client’s name and pick two colours. Every website in the library changes with them.</p></div><div><h2>Hand over theirs.</h2><img src="${IMG('home-after')}" alt="The same website as Rumah Roti, in green" loading="lazy" decoding="async" width="1400" height="760"><p>Rumah Roti, same website</p>${strip(['#d9e48a','#173f35','#ffffff'])}<a class="b lt" href="#/saved">Try your client’s colours</a></div></section>
+ <section class="hs one"><h2>Only need one part?</h2><p>Take a price list, a booking form or a menu, and drop it into a page you already have.</p><div class="og">${[['Prices','#/parts/price',1216],['Bookings','#/parts/contact',1270],['Menus',menu?partTo(menu,'price'):'#/parts/price',1135]].map(([n,h,y],i)=>`<a href="${h}"><img src="${IMG('home-part-'+(i+1))}" alt="" loading="lazy" decoding="async" width="1000" height="${y}"><strong>${n}</strong></a>`).join('')}</div>
+ <p class="mv"><span>Things that move</span>${[['Buttons','#/?s=effect&ec=buttons'],['Menus','#/?s=effect&ec=header'],['Scroll effects','#/?s=effect&ec=scroll'],['Page transitions','#/?s=transition'],['Loaders','#/?s=effect&ec=loaders']].map(r=>L(...r)).join('')}</p></section>
+ <section class="keep"><img src="${IMG('home-keep')}" alt="" loading="lazy" decoding="async" width="1800" height="1125"><div><h2>Keep the shortlist in one place.</h2><p>Save designs to a project, add the client’s colours and send one link.</p><a class="b k" href="#/saved">Start a project</a></div></section></main>
  <footer class="hf"><a class="logo" href="#/" aria-label="Design Library, home">${LOGO}</a><a class="t" href="#/guide">Guide</a><p>${COPY()}</p></footer>`}
-/* the wall: every slat has a wood side and a website side. Turning it shows the next website */
-let wallN=0,wallT=0;
-function setSide(el,img,i){el.style.backgroundImage=`url("${img}")`;el.style.backgroundSize='calc(var(--sw)*23) 100%';el.style.backgroundPosition=`calc(var(--sw)*${SITE0-i}) 0`}
-async function turnWall(first){const w=$('[data-wall]');if(!w||w.busy)return;w.busy=true;if(!first)wallN=(wallN+1)%WALL.length;const t=T_(WALL[wallN]);if(!t){w.busy=false;return}
- const im=new Image();im.src=thumb(t);try{await im.decode()}catch(e){im.src=jpg(t);await im.decode().catch(()=>{})}
- if(!w.isConnected)return;const turn=(w.turn||0)+1;w.turn=turn;
- $$('.slats>i',w).forEach((s,i)=>{if(i>=SITE0&&i<=SITE1){setSide($(turn%2?'.k':'b:not(.k)',s),im.src,i);s.style.setProperty('--t',turn*180+'deg')}else if(REST[i])s.style.setProperty('--t',REST[i]+'deg')});
- const a=$('[data-wallname]');a.href='#/template/'+t.slug;a.innerHTML=`<strong>${esc2(nm(t))}</strong> <span>${esc2(line(t))}</span>`;setTimeout(()=>{w.busy=false},calm.matches?0:1500)}
-function wallMove(e){const w=$('[data-wall]');if(!w||calm.matches||e.pointerType!=='mouse')return;const r=w.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*SLATS,on=e.clientY>r.top-40&&e.clientY<r.bottom+40;cancelAnimationFrame(wallT);wallT=requestAnimationFrame(()=>$$('.slats u',w).forEach((u,i)=>{const d=i+.5-x,k=on?Math.exp(-d*d/7)*(d<0?-1:1)*26*Math.min(1,Math.abs(d)):0;u.style.transform=k?`rotateY(${k.toFixed(1)}deg)`:''}))}
+/* the wall goes on for ever in every direction: a column that leaves on one side comes back on the other.
+   It drifts slowly until someone holds it, and a press that did not move is an ordinary link. */
+const HOLD=['<svg class="ic" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M7 4v12M13 4v12"/></svg>','<svg class="ic" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M6 4v12l10-6z"/></svg>'];
+let wallX=0,wallY=0,wallHeld=false,wall=null;
+function startWall(){const w=$('[data-wall]');wall=null;if(!w)return;
+ const A=$$('a',w).map(el=>({el,im:$('img',el),c:+el.dataset.c})),G=16,mod=(n,m)=>(n%m+m)%m;let W,H,TW,cols,wide,vx=0,vy=0,d=null,over=false,seen=true,last=0,raf=0,moved=false;
+ const layout=()=>{W=w.clientWidth;H=w.clientHeight;const sum=WALL.reduce((n,c)=>n+c[0]+G,0),k=Math.max(Math.min(1.35,Math.max(.62,W/1440)),H/830,W/(sum-580));let x=-150*k;
+  cols=WALL.map(([cw])=>{const o={x,w:cw*k,h:0};x+=(cw+G)*k;return o});TW=sum*k;wide=560*k;
+  A.forEach(a=>{const c=cols[a.c];a.h=c.w*(WALL[a.c][1]?844/390:.625);a.y=c.h;c.h+=a.h+G*k;a.el.style.width=c.w+'px';a.el.style.height=a.h+'px'});cols.forEach((c,i)=>{c.y=WALL[i][2]*k});paint()};
+ const paint=()=>{A.forEach(a=>{const c=cols[a.c],X=mod(c.x+wallX+wide,TW)-wide,Y=mod(c.y+a.y+wallY+a.h,c.h)-a.h;a.el.style.transform=`translate3d(${X.toFixed(1)}px,${Y.toFixed(1)}px,0)`;
+  if(a.im.dataset.src&&X<W+240&&X+c.w>-240&&Y<H+240){a.im.src=a.im.dataset.src;delete a.im.dataset.src}})};
+ const drift=()=>!wallHeld&&!calm.matches&&!over;
+ const step=n=>{raf=0;if(!w.isConnected||!seen)return;const s=Math.min(50,n-last||16)/1000;last=n;
+  if(!d){const f=Math.pow(.05,s),tx=drift()?-20:0,ty=drift()?-9:0;vx=tx+(vx-tx)*f;vy=ty+(vy-ty)*f;wallX+=vx*s;wallY+=vy*s;paint();if(!drift()&&Math.hypot(vx,vy)<2){vx=vy=0;return}}
+  go()};
+ const go=()=>{if(!raf)raf=requestAnimationFrame(step)},wake=()=>{if(!raf){last=performance.now();go()}};
+ w.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')over=true});w.addEventListener('pointerleave',()=>{over=false;wake()});
+ w.addEventListener('pointerdown',e=>{if(e.button)return;d={x:e.clientX,y:e.clientY,t:performance.now(),id:e.pointerId};moved=false;vx=vy=0});
+ w.addEventListener('pointermove',e=>{if(!d||e.pointerId!==d.id)return;const x=e.clientX-d.x,y=e.clientY-d.y;if(!moved){if(Math.hypot(x,y)<6)return;moved=true;w.setPointerCapture(d.id);w.classList.add('grab')}
+  const n=performance.now(),s=Math.max(8,n-d.t)/1000;vx=vx*.6+x/s*.4;vy=vy*.6+y/s*.4;wallX+=x;wallY+=y;d.x=e.clientX;d.y=e.clientY;d.t=n;paint()});
+ const end=()=>{if(!d)return;if(performance.now()-d.t>90||calm.matches)vx=vy=0;const m=Math.hypot(vx,vy);if(m>2600){vx*=2600/m;vy*=2600/m}d=null;w.classList.remove('grab');wake()};
+ w.addEventListener('pointerup',end);w.addEventListener('pointercancel',end);
+ w.addEventListener('click',e=>{if(moved){e.preventDefault();e.stopPropagation();moved=false}},true);w.addEventListener('dragstart',e=>e.preventDefault());
+ w.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)<=Math.abs(e.deltaY))return;e.preventDefault();wallX-=e.deltaX;paint()},{passive:false});
+ new IntersectionObserver(es=>{seen=es[es.length-1].isIntersecting;if(seen)wake()}).observe(w);
+ wall={layout,wake};layout();wake()}
+function holdWall(b){wallHeld=!wallHeld;b.innerHTML=HOLD[+wallHeld];b.setAttribute('aria-label',wallHeld?'Let the wall move':'Stop the wall moving');if(wall)wall.wake()}
 
 /* ---------- Websites ---------- */
 const multi=()=>[...(S.grp.length>1?S.grp.map(id=>['g',id,WHO.find(w=>w[0]===id)[1]]):[]),...(S.f.sty.length>1?S.f.sty.map(id=>['sty',id,FE[id]||YL[id]]):[]),...(S.f.type.length>1?S.f.type.map(id=>['type',id,TL[id]]):[]),...(S.f.col.length>1?S.f.col.map(id=>['col',id,HUES.find(h=>h[0]===id)[1]]):[]),...S.f.ind.map(id=>['ind',id,IL[id]])];
@@ -506,9 +522,9 @@ const KINDN={effect:'Effect',transition:'Page transition',graphic:'Graphic',asse
 const partCard=e=>{const x=e.x,h=e.k==='part'?partTo(x.t,x.k):`#/${e.k}/${e.s}`,pic=e.k==='part'?partImg(x.t,x.k,1):e.k==='effect'?fxPic(x):e.k==='transition'?trPic(x):e.k==='asset'?mask(x):'';return`<li><a href="${h}"><span class="pp ${e.k==='asset'?'as':''}">${pic}</span><strong>${esc2(nm(x))}</strong></a><button class="t" data-fav="${esc(e.key)}">Remove</button></li>`};
 function projectView(){const p=activeProject(),E=savedEntries(),T=E.filter(e=>e.k==='template'&&e.x),O=E.filter(e=>e.k!=='template'&&e.x),gone=E.filter(e=>!e.x),notes=p.itemNotes||{},B=p.brand,on=!!B&&B.on,pad=Math.max(0,3-T.length),fill=pad?`<td class="add" ${pad>1?`colspan="${pad}"`:''}></td>`:'';
  const row=(n,f,c='')=>`<tr class="${c}"><th scope="row">${n}</th>${T.map(e=>`<td>${f(e)}</td>`).join('')}${fill}</tr>`;
- const table=T.length?`<div class="cw" tabindex="0" role="region" aria-label="Shortlist, side by side"><table class="cmp" style="--n:${Math.max(3,T.length)}"><thead><tr><td></td>${T.map(e=>`<th scope="col"><a class="pic" href="#/template/${e.s}" ${on?`data-frame="template:${e.s}"`:''} aria-label="Open ${esc(nm(e.x))}">${on?'':shot(e.x)}</a></th>`).join('')}${pad?`<td class="add" ${pad>1?`colspan="${pad}"`:''}><a href="#/?s=template">Add ${T.length===1?'one or two more':'one more'} to compare</a></td>`:''}</tr><tr class="ledge" aria-hidden="true"><td colspan="${1+T.length+(pad?pad:0)}"></td></tr><tr class="nms"><td></td>${T.map(e=>`<td><a href="#/template/${e.s}">${esc2(nm(e.x))}</a><button class="t" data-fav="${e.key}" aria-label="Remove ${esc(nm(e.x))}">Remove</button></td>`).join('')}${fill}</tr></thead><tbody>
+ const table=T.length?`<div class="cw" tabindex="0" role="region" aria-label="Shortlist, side by side"><table class="cmp" style="--n:${Math.max(3,T.length)}"><thead><tr><td></td>${T.map(e=>`<th scope="col"><a class="pic" href="#/template/${e.s}" ${on?`data-frame="template:${e.s}"`:''} aria-label="Open ${esc(nm(e.x))}">${on?'':shot(e.x)}</a></th>`).join('')}${pad?`<td class="add" ${pad>1?`colspan="${pad}"`:''}><a href="#/?s=template">Add ${T.length===1?'one or two more':'one more'} to compare</a></td>`:''}</tr><tr class="nms"><td></td>${T.map(e=>`<td><a href="#/template/${e.s}">${esc2(nm(e.x))}</a><button class="t" data-fav="${e.key}" aria-label="Remove ${esc(nm(e.x))}">Remove</button></td>`).join('')}${fill}</tr></thead><tbody>
  ${row('Feel',e=>feelOf(e.x))}${row('Headings',e=>{const h=st('template',e.x).head;return`<span class="hf1" style="${specFont(h)}">${esc2(h)}</span>`})}${row('Colours',e=>tplStrip(e.x))}${row('Comes with',e=>pagesOf(e.x))}${row('My note',e=>`<textarea data-itemnote="${esc(e.key)}" maxlength="600" rows="2" aria-label="My note about ${esc(nm(e.x))}" placeholder="What they like, what to change">${esc2(notes[e.key]||'')}</textarea>`)}${row('Client’s choice',e=>`<button class="b ${p.chosen===e.s?'w':'o'}" data-pchoose="${e.s}" aria-pressed="${p.chosen===e.s}">${p.chosen===e.s?'Chosen':'Choose'}</button>`)}</tbody></table></div>`
- :`<div class="cw empty"><div class="es"><p>Nothing on the shelf yet.</p><a class="b lt" href="#/?s=template">Find a website</a></div><div class="ledge"></div></div>`;
+ :`<div class="cw empty"><div class="es"><p>Nothing saved yet.</p><a class="b lt" href="#/?s=template">Find a website</a></div></div>`;
  const nb=S.newp?`<form id="pnew" class="npf"><label for="pnn">Name of the client or website</label><input type="text" id="pnn" name="n" maxlength="80" required autocomplete="off"><button class="b k">Create</button><button type="button" class="t" data-newp>Cancel</button></form>`:'';
  return shell('projects',`<div class="ph"><h1 class="say xl">${choice('data-project-select','Project',PROJECTS.projects.map(x=>[x.id,x.name]),p.id)}</h1><button class="t end" data-newp aria-expanded="${!!S.newp}">New project</button></div>${nb}<section class="sl"><div class="slh"><h2>Shortlist</h2>${T.length?'<a class="t" href="#/?s=template">Add a website</a>':''}</div>${table}</section>
  <section class="pfp"><h2>Parts for this project</h2>${O.length?`<ul>${O.map(partCard).join('')}</ul>`:'<p>A price list, a form or a graphic you save will be kept here. <a class="t" href="#/parts/price">Look at parts</a></p>'}${gone.length?`<h3>No longer in the library</h3><ul class="gone">${gone.map(e=>`<li><span>${esc2(e.s)}</span><button class="t" data-fav="${esc(e.key)}">Remove</button></li>`).join('')}</ul>`:''}</section>`,
@@ -528,7 +544,7 @@ function chosenBar(){const t=S.client.picks.find(x=>x.slug===S.chosen);if(!t)ret
 function clientView(){const{name,picks,slug}=S.client,t=slug&&picks.find(x=>x.slug===slug),v=CB.on?`style="--cc:${CB.c2};--co:${onc(CB.c2)}"`:'';
  if(t){const nx=picks[(picks.indexOf(t)+1)%picks.length];return`<div class="cview" ${v}><header class="cbar"><a class="bk" href="${esc(cHash(''))}">${ic('back')}<span>${picks.length>1?allN():'Back'}</span></a><nav aria-label="Designs">${picks.slice(0,6).map(x=>`<a href="${esc(cHash(x.slug))}" ${x===t?'aria-current="page"':''}>${esc2(nm(x))}</a>`).join('')}</nav><h1>${esc2(nm(t))}</h1><span class="cb1">${chooseBtn(t)}</span></header><main class="stage desktop plain" id="stage"><div class="wait">${shot(t,1)}</div></main><aside>${t.pi&&!CB.on?`<h2>On a phone</h2><img src="${thumb(t,'-m')}" alt="" width="300" height="600">`:''}<p>${esc2(line(t))}.</p><p>The words, photos and prices are examples.</p></aside><div class="cbot">${chooseBtn(t)}${picks.length>1?`<a class="t" href="${esc(cHash(nx.slug))}">Next: ${esc2(nm(nx))}</a>`:''}</div><div id="chosen">${chosenBar()}</div></div>`}
  const rows=[];for(let i=0;i<picks.length;i+=3)rows.push(picks.slice(i,i+3));
- return`<div class="client" ${v}><header><p class="cn"><strong>${esc2(CB.name||name||'Your new website')}</strong>${CB.on?strip([CB.c1,CB.c2]):''}</p><h1>Which one feels like you?</h1><p>Look inside each one and scroll through it. Then choose the one you like most.</p></header><main id="main">${picks.length?'':'<p class="nop1">There are no designs in this link. Please ask the person who sent it.</p>'}${rows.map(r=>`<section class="shelf n${r.length}"><img class="sb" src="${IMG('shelf-empty')}" alt="" width="2400" height="1033">${r.map(x=>`<article><a class="bd" href="${esc(cHash(x.slug))}" ${CB.on?`data-frame="template:${x.slug}"`:''} aria-label="Look inside ${esc(nm(x))}">${CB.on?'':shot(x,1)}</a><h2>${esc2(nm(x))}</h2><div class="two"><a class="b" href="${esc(cHash(x.slug))}">Look inside</a>${chooseBtn(x)}</div></article>`).join('')}</section>`).join('')}</main><div id="chosen">${chosenBar()}</div><footer><p>These are examples. Your own words, photos and prices go in later.</p><p>${COPY()}</p></footer></div>`}
+ return`<div class="client" ${v}><header><p class="cn"><strong>${esc2(CB.name||name||'Your new website')}</strong>${CB.on?strip([CB.c1,CB.c2]):''}</p><h1>Which one feels like you?</h1><p>Look inside each one and scroll through it. Then choose the one you like most.</p></header><main id="main">${picks.length?'':'<p class="nop1">There are no designs in this link. Please ask the person who sent it.</p>'}${rows.map(r=>`<section class="shelf n${r.length}">${r.map(x=>`<article><a class="bd" href="${esc(cHash(x.slug))}" ${CB.on?`data-frame="template:${x.slug}"`:''} aria-label="Look inside ${esc(nm(x))}">${CB.on?'':shot(x,1)}</a><h2>${esc2(nm(x))}</h2><div class="two"><a class="b" href="${esc(cHash(x.slug))}">Look inside</a>${chooseBtn(x)}</div></article>`).join('')}</section>`).join('')}</main><div id="chosen">${chosenBar()}</div><footer><p>These are examples. Your own words, photos and prices go in later.</p><p>${COPY()}</p></footer></div>`}
 async function fillClient(){const t=S.client.picks.find(x=>x.slug===S.client.slug),h=location.hash;if(!t)return;S.page='home';
  try{await loadT(t)}catch(e){if($('#stage'))$('#stage').innerHTML=failHTML;return}
  if(location.hash!==h)return;const f=makeFrame('template',t);f.title=nm(t);f.id='cv';$('#stage').append(f);fitClient();f.addEventListener('load',()=>{const w=$('.wait');if(w)w.remove()},{once:true})}
@@ -552,11 +568,7 @@ const wire=()=>{io.disconnect();$$('[data-frame]').forEach(p=>io.observe(p))};
 const calm=matchMedia('(prefers-reduced-motion:reduce)');
 /* a browser that cannot read AVIF gets the small JPG */
 document.addEventListener('error',e=>{const i=e.target;if(i.tagName!=='IMG')return;const j=i.dataset.jpg;if(j){delete i.dataset.jpg;i.src=j}},true);
-document.addEventListener('mouseover',e=>{const c=e.target.closest&&e.target.closest('.pc');if(c&&!c.contains(e.relatedTarget)){const s=$('[data-still]',c);if(s)playStill(s)}
- const w=e.target.closest&&e.target.closest('[data-who]');if(w)showWho(w)});
-document.addEventListener('focusin',e=>{const w=e.target.closest&&e.target.closest('[data-who]');if(w)showWho(w)});
-function showWho(a){if(a.classList.contains('on'))return;$$('[data-who]').forEach(x=>x.classList.toggle('on',x===a));$('#wp').innerHTML=whoPic(WHO.find(w=>w[0]===a.dataset.who))}
-document.addEventListener('pointermove',e=>{if($('[data-wall]'))wallMove(e)},{passive:true});
+document.addEventListener('mouseover',e=>{const c=e.target.closest&&e.target.closest('.pc');if(c&&!c.contains(e.relatedTarget)){const s=$('[data-still]',c);if(s)playStill(s)}});
 
 /* ---------- loading ---------- */
 const getJSON=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()});
@@ -575,7 +587,7 @@ function render(keep){const h=location.hash||'#/',y=scrollY,af=document.activeEl
  $('#app').innerHTML=V();document.body.className=S.client?'is-client':S.route&&cur()?'is-work':V===homeView?'is-home':'is-in';
  const x=S.route&&cur(),h1=$('h1');document.title=(S.client?(S.client.name||'Design choices'):x?nm(x)+' · Design Library':S.saved?activeProject().name+' · Design Library':S.guide?'Guide · Design Library':py?'Parts · Design Library':V===assetView?'Assets · Design Library':V===findView?'Websites · Design Library':'Design Library');
  if($('#peek'))drawPeek();wire();if(x)fillStage();else if(S.client&&S.client.slug)fillClient();warnCheck();
- if(V===homeView){const go1=()=>turnWall(true);if(calm.matches)go1();else setTimeout(go1,500)}
+ if(V===homeView)startWall()
  if(same&&af){const a=$(`#main [href="${CSS.escape?af.replace(/"/g,'\\"'):af}"]`);if(a)a.focus({preventScroll:true})}
  else if(!keep&&last&&h1&&last!==h){h1.tabIndex=-1;h1.focus({preventScroll:true})}
  if(x&&S.route.kind==='template')seen(x);if(S.want){S.want=false;if(!isWide())openPeek()}
@@ -588,7 +600,7 @@ function openPeek(){document.body.classList.add('peeking');const b=$('[data-unpe
 addEventListener('hashchange',()=>{S.orig=false;S.clearing=false;S.newp=false;render()});
 addEventListener('scroll',()=>{if(last===(location.hash||'#/')&&!S.route)POS[last]=scrollY},{passive:true});
 let wide0=innerWidth>=1180;
-addEventListener('resize',()=>{fit();fitClient();if(isWide()!==wide0){wide0=isWide();document.body.classList.remove('peeking');if($('#peek'))drawPeek()}});
+addEventListener('resize',()=>{if(wall)wall.layout();fit();fitClient();if(isWide()!==wide0){wide0=isWide();document.body.classList.remove('peeking');if($('#peek'))drawPeek()}});
 const setHash=()=>{try{history.replaceState(null,'','#/'+S.route.kind+'/'+S.route.slug+(S.page&&S.page!=='home'?'/'+S.page:''));last=location.hash}catch(e){}};
 function gotoPage(p,own){const x=cur();S.page=p;setHash();$$('.plist [data-page]').forEach(b=>b.dataset.page===p?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));const f=$('#pv');if(f){if(x.format==='documents')f.srcdoc=rawDoc(x,p);else if(!own)f.contentWindow.postMessage({type:'dl-goto',page:p},'*')}fillCode()}
 
@@ -633,7 +645,7 @@ const face=s=>{const p=s.closest('.pick'),t=p&&$('span',p);if(t)t.textContent=s.
 const useProject=id=>{PROJECTS.active=id;FAV=activeProject().items;S.clearing=false;C=Object.fromEntries(Object.entries(C).filter(([k])=>k==='fx'||k==='pt'));saveProjects();render(1);if($('#pv')&&S.route)push()};
 document.addEventListener('click',e=>{const c=s=>e.target.closest&&e.target.closest(s);let el;
  if(c('.scrim')){closePeek();return}
- if(c('[data-turn]')){turnWall();return}
+ if(el=c('[data-hold]')){holdWall(el);return}
  if(el=c('[data-menu]')){const on=el.getAttribute('aria-expanded')!=='true';el.setAttribute('aria-expanded',on);el.textContent=on?'Close':'Menu';$('.htop').classList.toggle('open',on);return}
  if(c('[data-find]')){$('#gs').classList.toggle('show');$('#q').focus();return}
  if(c('[data-unq]')){noq();if(partsy())render(1);else relist();return}
