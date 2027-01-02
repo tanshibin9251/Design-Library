@@ -167,18 +167,14 @@
   }
  },
  "cafe-bakery": {
-  "v": "a87fcf64",
-  "h": 5200,
+  "v": "ba9f2e50",
+  "h": 3560,
   "sec": {
-   "footer": 710,
-   "price": 1000,
-   "faq": 752,
-   "contact": 915
+   "footer": 184,
+   "contact": 1000
   },
   "pg": {
-   "price": "menu",
-   "faq": "faq",
-   "contact": "contact"
+   "contact": "visit"
   }
  },
  "cafe-debout": {
@@ -623,16 +619,14 @@
   }
  },
  "kissa-showa": {
-  "v": "e7f210f5",
-  "h": 4977,
+  "v": "595a4081",
+  "h": 3675,
   "sec": {
-   "footer": 805,
-   "price": 1000,
-   "faq": 670
+   "footer": 267,
+   "price": 1000
   },
   "pg": {
-   "price": "menu",
-   "faq": "faq"
+   "price": "menu"
   }
  },
  "knack-index": {
@@ -966,19 +960,6 @@
    "team": "stylists"
   }
  },
- "sejuk": {
-  "v": "0462520c",
-  "h": 5200,
-  "sec": {
-   "footer": 275,
-   "faq": 480,
-   "contact": 680
-  },
-  "pg": {
-   "faq": "faq",
-   "contact": "visit"
-  }
- },
  "seven-seats": {
   "v": "8044e534",
   "h": 5031,
@@ -1088,6 +1069,14 @@
    "faq": "faq",
    "contact": "contact"
   }
+ },
+ "velvet-churn": {
+  "v": "c7377284",
+  "h": 5200,
+  "sec": {
+   "footer": 321
+  },
+  "pg": {}
  },
  "wanderlust-travel": {
   "v": "24f18e5f",

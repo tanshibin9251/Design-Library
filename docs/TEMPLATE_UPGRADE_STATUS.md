@@ -1,7 +1,7 @@
 # 82 套模板执行记录
 
 > 2026-12-29：当天有 79 套。移除了 8 套（tuition-centre、gilded-ledger、app-landing、cleaning-service、calm-spa、grownotic、lens-light、job-atlas），新增了 hap-lok、air-pasang、nana-omakase、chez-odile 和 sejuk。 2026-12-30 加了 cafe-debout 和 whole-fish，移除 air-pasang，剩 80 套。 2026-12-31 加了 seven-seats，移除 nana-omakase，现有 80 套。
-> 下面十一套后来整套重做过，页数和照片以各自的 `TEMPLATE.md` 和 `UPLOAD_LOG.md` 为准：fine-dining、restaurant-warm、retro-diner、green-acre、cafe-bakery、kissa-showa、daily-table、wok-and-steam、washoku-note、sugar-and-crumb、hap-lok。air-pasang、nana-omakase、chez-odile 和 sejuk 是 2026-12-29 新做的，也看各自的 `TEMPLATE.md`。其余保留当时的记录。
+> 下面十一套后来整套重做过，页数和照片以各自的 `TEMPLATE.md` 和 `UPLOAD_LOG.md` 为准：fine-dining、restaurant-warm、retro-diner、green-acre、cafe-bakery、kissa-showa、daily-table、wok-and-steam、washoku-note、sugar-and-crumb、hap-lok。air-pasang、nana-omakase、chez-odile 和 sejuk 是 2026-12-29 新做的，也看各自的 `TEMPLATE.md`。其余保留当时的记录。 2027-01-02：sejuk 已换成 velvet-churn。
 
 2026-11-07：已按用户授权完成本轮全库升级。这里记录实际落地范围；原评审清单保留为基线，不能将所有建议都视为逐页业务验收完成。
 

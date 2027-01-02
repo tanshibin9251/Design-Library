@@ -31,7 +31,7 @@ if(part==='old'){
  await go('#/?s=transition&tg=Soft');ok('旧转场链接',await count('.pc')>0);
  await go('#/?s=asset&ac=frame');ok('旧素材链接',await count('.tray button')>0);
  await go('#/?s=graphic');ok('平面设计空的时候不报错',await count('main')===1);
- await go('#/template/cafe-bakery/keeping',1500);ok('旧的分页链接',await until(`(()=>{const f=document.querySelector('#pv');const m=f&&f.contentDocument.querySelector('main.on');return m&&m.dataset.page==='keeping'})()`));
+ await go('#/template/cafe-bakery/diary',1500);ok('旧的分页链接',await until(`(()=>{const f=document.querySelector('#pv');const m=f&&f.contentDocument.querySelector('main.on');return m&&m.dataset.page==='diary'})()`));
  // search
  await go('#/?s=template');for(const[q,min]of[['咖啡',3],['装修',3],['日式',3],['coffee',3],['大字排版',1],['宠物',1]]){await set('#q',q);await sl(150);const n=await count('#results .card');ok(`搜索「${q}」${n} 套`,n>=min)}
  ok('搜索后光标不丢',await t.ev(`(document.querySelector('#q').focus(),document.querySelector('#q').value='按钮',document.querySelector('#q').dispatchEvent(new Event('input',{bubbles:true})),document.activeElement.id)`)==='q');ok('别处也有的提示',await count('.alsoin a')>0);

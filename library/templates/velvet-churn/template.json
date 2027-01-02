@@ -1,0 +1,81 @@
+{
+  "format": "fragments",
+  "slug": "velvet-churn",
+  "name": "Velvet Churn",
+  "zh": "高级冰淇淋",
+  "tag": "Small-batch ice cream seen very close: flavours that fill the screen, where each ingredient comes from, and a box of pints you fill yourself.",
+  "line": "凑近看奶油的冰淇淋店：大特写、原料来源、自己装一盒",
+  "colors": {
+    "primary": "#7a1f45",
+    "secondary": "#f4e6d3",
+    "text": "#3b1b20",
+    "accent": "#7a1f45",
+    "surface": "#fbf3e6",
+    "border": "#e3d3c2"
+  },
+  "fonts": {
+    "head": "Young Serif",
+    "body": "DM Sans"
+  },
+  "tok": {
+    "radius": "12px",
+    "hlh": "1.2",
+    "hw": "400",
+    "hcase": "none",
+    "hls": "0",
+    "h1": "62px",
+    "h2": "40px",
+    "h3": "22px",
+    "pad": "92px",
+    "ew": "700",
+    "stat": "var(--c-primary)",
+    "fsb": "17px"
+  },
+  "types": [
+    "ecommerce"
+  ],
+  "industries": [
+    "restaurant"
+  ],
+  "styles": [
+    "elegant"
+  ],
+  "license": "库内自有",
+  "pages": [
+    {
+      "slug": "home",
+      "label": "Home",
+      "group": "The counter"
+    },
+    {
+      "slug": "flavours",
+      "label": "Flavours",
+      "group": "The counter"
+    },
+    {
+      "slug": "takehome",
+      "label": "Take home",
+      "group": "The counter"
+    },
+    {
+      "slug": "origins",
+      "label": "Where it comes from",
+      "group": "The counter"
+    },
+    {
+      "slug": "season",
+      "label": "This season",
+      "group": "The counter"
+    },
+    {
+      "slug": "privacy",
+      "label": "Privacy",
+      "group": "More"
+    },
+    {
+      "slug": "404",
+      "label": "Page not found",
+      "group": "More"
+    }
+  ]
+}

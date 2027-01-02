@@ -16,7 +16,7 @@
 | [Seven Seats](./templates/seven-seats/TEMPLATE.md)（`seven-seats`） | 6 | Restaurant & Cafe | Japanese | 完整可定制 |
 | [Chez Odile](./templates/chez-odile/TEMPLATE.md)（`chez-odile`） | 14 | Restaurant & Cafe | Retro & Vintage | 完整可定制 |
 | [Café Debout](./templates/cafe-debout/TEMPLATE.md)（`cafe-debout`） | 6 | Restaurant & Cafe | Minimal & Clean | 完整可定制 |
-| [Sejuk](./templates/sejuk/TEMPLATE.md)（`sejuk`） | 14 | Restaurant & Cafe | Playful & Colorful | 完整可定制 |
+| [Velvet Churn](./templates/velvet-churn/TEMPLATE.md)（`velvet-churn`） | 7 | Restaurant & Cafe | Elegant & Luxury | 完整可定制 |
 | [Boutique Rose](./templates/boutique-rose/TEMPLATE.md)（`boutique-rose`） | 24 | Fashion & Beauty | Elegant & Luxury | 完整可定制 |
 | [Bold Studio](./templates/bold-studio/TEMPLATE.md)（`bold-studio`） | 24 | Agency & Studio | Bold & Loud | 完整可定制 |
 | [Magazine Classic](./templates/magazine-classic/TEMPLATE.md)（`magazine-classic`） | 25 | News & Magazine | Editorial & Magazine | 完整可定制 |
@@ -57,7 +57,7 @@
 | [Thai Touch](./templates/thai-touch/TEMPLATE.md)（`thai-touch`） | 12 | Massage & Wellness | Warm & Natural | 完整可定制 |
 | [Reflex Point](./templates/reflex-point/TEMPLATE.md)（`reflex-point`） | 11 | Massage & Wellness | Japanese | 完整可定制 |
 | [Tuina Heritage](./templates/tuina-heritage/TEMPLATE.md)（`tuina-heritage`） | 12 | Massage & Wellness | Retro & Vintage | 完整可定制 |
-| [Crumb & Co](./templates/cafe-bakery/TEMPLATE.md)（`cafe-bakery`） | 16 | Restaurant & Cafe | Warm & Natural | 完整可定制 |
+| [Crumb & Co](./templates/cafe-bakery/TEMPLATE.md)（`cafe-bakery`） | 6 | Restaurant & Cafe | Warm & Natural | 完整可定制 |
 | [Maison Verde](./templates/salon-studio/TEMPLATE.md)（`salon-studio`） | 11 | Beauty & Salon | Bold & Loud | 完整可定制 |
 | [Torque Garage](./templates/auto-workshop/TEMPLATE.md)（`auto-workshop`） | 10 | Automotive | Bold & Loud | 完整可定制 |
 | [Rumah Singgah](./templates/homestay-stays/TEMPLATE.md)（`homestay-stays`） | 10 | Travel & Hotels | Warm & Natural | 完整可定制 |
@@ -71,7 +71,7 @@
 | [Aizome Goods](./templates/aizome-goods/TEMPLATE.md)（`aizome-goods`） | 13 | Fashion & Beauty | Japanese | 完整可定制 |
 | [Tsukimi Ryokan](./templates/tsukimi-ryokan/TEMPLATE.md)（`tsukimi-ryokan`） | 13 | Travel & Hotels | Japanese | 完整可定制 |
 | [Diamond Shop](./templates/diamond-shop/TEMPLATE.md)（`diamond-shop`） | 15 | Sports & Outdoor Gear | Bold & Loud | 完整可定制 |
-| [Kissa Maruyo](./templates/kissa-showa/TEMPLATE.md)（`kissa-showa`） | 14 | Restaurant & Cafe | Japanese | 完整可定制 |
+| [Kissa Maruyo](./templates/kissa-showa/TEMPLATE.md)（`kissa-showa`） | 7 | Restaurant & Cafe | Japanese | 完整可定制 |
 | [Ippon Dojo](./templates/ippon-dojo/TEMPLATE.md)（`ippon-dojo`） | 12 | Fitness & Sports | Japanese | 完整可定制 |
 | [Hanabi Matsuri](./templates/hanabi-matsuri/TEMPLATE.md)（`hanabi-matsuri`） | 11 | Events & Weddings | Japanese | 完整可定制 |
 | [Commit Camp](./templates/commit-camp/TEMPLATE.md)（`commit-camp`） | 11 | Coding & Tech Skills | Futuristic & Technical | 完整可定制 |

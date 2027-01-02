@@ -3,33 +3,33 @@
   "slug": "kissa-showa",
   "name": "Kissa Maruyo",
   "zh": "喫茶まるよ",
-  "tag": "A Showa coffee house with wax food in the window: point at a dish to order it, tear days off the calendar, and print your own matchbox label in one ink.",
-  "line": "橱窗里摆着蜡做的样品，火柴盒标签可以自己印",
+  "tag": "An old coffee house that shows you its front door first: a vertical greeting, the morning set, the notice board and a short menu.",
+  "line": "老铺喫茶店：门面、公告栏、早餐和一本喫茶帳",
   "colors": {
-    "primary": "#7a0f22",
-    "secondary": "#b5ecc6",
-    "text": "#2a0d10",
-    "accent": "#d3202c",
-    "surface": "#ffffff",
-    "border": "#e3c9c4"
+    "primary": "#8e3b34",
+    "secondary": "#f1e6df",
+    "text": "#2b211e",
+    "accent": "#8e3b34",
+    "surface": "#fbf7ef",
+    "border": "#dccbbe"
   },
   "fonts": {
-    "head": "Tsukimi Rounded",
-    "body": "Zen Maru Gothic"
+    "head": "Yuji Syuku",
+    "body": "Shippori Mincho"
   },
   "tok": {
-    "radius": "9px",
-    "hlh": "1.16",
-    "hw": "700",
+    "radius": "0px",
+    "hlh": "1.2",
+    "hw": "400",
     "hcase": "none",
-    "hls": "-.01em",
-    "h1": "96px",
-    "h2": "62px",
-    "h3": "29px",
-    "pad": "100px",
-    "ew": "900",
+    "hls": "0",
+    "h1": "62px",
+    "h2": "40px",
+    "h3": "22px",
+    "pad": "92px",
+    "ew": "700",
     "stat": "var(--c-primary)",
-    "fsb": "19px"
+    "fsb": "17px"
   },
   "types": [
     "company"
@@ -44,63 +44,28 @@
   "pages": [
     {
       "slug": "home",
-      "label": "The window",
-      "group": "Eat and drink"
+      "label": "Home",
+      "group": "The shop"
     },
     {
       "slug": "menu",
       "label": "Menu",
-      "group": "Eat and drink"
-    },
-    {
-      "slug": "morning",
-      "label": "Morning",
-      "group": "Eat and drink"
-    },
-    {
-      "slug": "siphon",
-      "label": "Siphon",
-      "group": "Eat and drink"
-    },
-    {
-      "slug": "cart",
-      "label": "Your slip",
-      "group": "Eat and drink"
-    },
-    {
-      "slug": "seats",
-      "label": "Keep a seat",
-      "group": "Eat and drink"
-    },
-    {
-      "slug": "beans",
-      "label": "Beans",
-      "group": "Take home"
-    },
-    {
-      "slug": "matchbox",
-      "label": "Matchboxes",
-      "group": "Take home"
+      "group": "The shop"
     },
     {
       "slug": "story",
       "label": "Our story",
-      "group": "The house"
+      "group": "The shop"
     },
     {
       "slug": "news",
-      "label": "Notice board",
-      "group": "The house"
+      "label": "Notes",
+      "group": "The shop"
     },
     {
       "slug": "access",
-      "label": "Finding us",
-      "group": "The house"
-    },
-    {
-      "slug": "faq",
-      "label": "Questions",
-      "group": "The house"
+      "label": "Visit",
+      "group": "The shop"
     },
     {
       "slug": "privacy",

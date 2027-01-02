@@ -2280,22 +2280,22 @@
    "domain": "website"
   },
   {
-   "id": "template:sejuk",
+   "id": "template:velvet-churn",
    "kind": "template",
-   "slug": "sejuk",
-   "name": "Sejuk",
-   "name_zh": "冰淇淋和甜品",
+   "slug": "velvet-churn",
+   "name": "Velvet Churn",
+   "name_zh": "高级冰淇淋",
    "tracks": [
     "web",
     "elementor"
    ],
    "local_only": false,
-   "summary": "An ice cream shop looked at from far too close: one seven-scoop cone taller than the page, a site that changes colour with the flavour, and a counter where you stack your own and see it, priced.",
-   "summary_zh": "凑得很近看的冰淇淋店：整页是一支七球大甜筒，换口味整个网站跟着换颜色，还能自己叠一支、当场看到样子和价钱",
+   "summary": "Small-batch ice cream seen very close: flavours that fill the screen, where each ingredient comes from, and a box of pints you fill yourself.",
+   "summary_zh": "凑近看奶油的冰淇淋店：大特写、原料来源、自己装一盒",
    "tags": [
     "ecommerce",
     "restaurant",
-    "playful"
+    "elegant"
    ],
    "types": [
     "ecommerce"
@@ -2304,9 +2304,9 @@
     "restaurant"
    ],
    "styles": [
-    "playful"
+    "elegant"
    ],
-   "page_count": 14,
+   "page_count": 7,
    "pages": [
     {
      "slug": "home",
@@ -2319,64 +2319,29 @@
      "group": "The counter"
     },
     {
-     "slug": "stack",
-     "label": "Stack one",
+     "slug": "takehome",
+     "label": "Take home",
      "group": "The counter"
     },
     {
-     "slug": "sundaes",
-     "label": "Sundaes",
+     "slug": "origins",
+     "label": "Where it comes from",
      "group": "The counter"
     },
     {
-     "slug": "floats",
-     "label": "Floats",
-     "group": "More to eat"
-    },
-    {
-     "slug": "cakes",
-     "label": "Cakes",
-     "group": "More to eat"
-    },
-    {
-     "slug": "tubs",
-     "label": "Tubs to go",
-     "group": "More to eat"
-    },
-    {
-     "slug": "cart",
-     "label": "The cart",
-     "group": "More to eat"
-    },
-    {
-     "slug": "made",
-     "label": "How it’s made",
-     "group": "The shop"
-    },
-    {
-     "slug": "visit",
-     "label": "Visit",
-     "group": "The shop"
-    },
-    {
-     "slug": "about",
-     "label": "Who we are",
-     "group": "The shop"
-    },
-    {
-     "slug": "faq",
-     "label": "Questions",
-     "group": "The shop"
+     "slug": "season",
+     "label": "This season",
+     "group": "The counter"
     },
     {
      "slug": "privacy",
      "label": "Privacy",
-     "group": "Other"
+     "group": "More"
     },
     {
      "slug": "404",
-     "label": "Not found",
-     "group": "Other"
+     "label": "Page not found",
+     "group": "More"
     }
    ],
    "needs": [
@@ -2386,44 +2351,44 @@
    "format": "fragments",
    "tokens": {
     "colors": {
-     "primary": "#3a0d4a",
-     "secondary": "#ffcf45",
-     "text": "#3a0d4a",
-     "accent": "#a6152f",
-     "surface": "#cdb8f4",
-     "border": "#a98fd6"
+     "primary": "#7a1f45",
+     "secondary": "#f4e6d3",
+     "text": "#3b1b20",
+     "accent": "#7a1f45",
+     "surface": "#fbf3e6",
+     "border": "#e3d3c2"
     },
     "fonts": {
-     "head": "Mitr",
-     "body": "Mitr"
+     "head": "Young Serif",
+     "body": "DM Sans"
     },
     "tok": {
-     "radius": "30px",
-     "hlh": "1.12",
-     "hw": "500",
+     "radius": "12px",
+     "hlh": "1.2",
+     "hw": "400",
      "hcase": "none",
-     "hls": "-.012em",
-     "h1": "46px",
-     "h2": "46px",
+     "hls": "0",
+     "h1": "62px",
+     "h2": "40px",
      "h3": "22px",
-     "pad": "80px",
-     "ew": "400",
-     "stat": "var(--c-text)",
-     "fsb": "18px"
+     "pad": "92px",
+     "ew": "700",
+     "stat": "var(--c-primary)",
+     "fsb": "17px"
     }
    },
    "files": {
-    "dir": "library/templates/sejuk",
-    "meta": "library/templates/sejuk/template.json",
-    "doc": "library/templates/sejuk/TEMPLATE.md",
-    "pages": "library/templates/sejuk/pages",
-    "design_doc": "library/styles/sejuk/DESIGN.md"
+    "dir": "library/templates/velvet-churn",
+    "meta": "library/templates/velvet-churn/template.json",
+    "doc": "library/templates/velvet-churn/TEMPLATE.md",
+    "pages": "library/templates/velvet-churn/pages",
+    "design_doc": "library/styles/velvet-churn/DESIGN.md"
    },
    "api": {
-    "full": "/api/website/templates/food/sejuk/sejuk.json",
-    "site_json": "/api/website/templates/food/sejuk/sejuk.site.json"
+    "full": "/api/website/templates/food/velvet-churn/velvet-churn.json",
+    "site_json": "/api/website/templates/food/velvet-churn/velvet-churn.site.json"
    },
-   "preview": "/#/template/sejuk",
+   "preview": "/#/template/velvet-churn",
    "domain": "website"
   },
   {
@@ -9232,14 +9197,14 @@
    "kind": "template",
    "slug": "cafe-bakery",
    "name": "Crumb & Co",
-   "name_zh": "面包咖啡馆",
+   "name_zh": "面包店",
    "tracks": [
     "web",
     "elementor"
    ],
    "local_only": false,
-   "summary": "A bakery printed like a butter wrapper: cobalt on butter yellow, a loaf you slice to the millimetre, and baking trays that empty as the day goes on.",
-   "summary_zh": "自己决定面包切多厚，烤盘会随着时间越来越空",
+   "summary": "A brick oven bakery told in big honest photographs: what comes out at which hour, and an order you can put together for tomorrow.",
+   "summary_zh": "老砖窑面包房：几点出炉什么，今晚订明天拿",
    "tags": [
     "company",
     "restaurant",
@@ -9254,71 +9219,26 @@
    "styles": [
     "warm"
    ],
-   "page_count": 16,
+   "page_count": 6,
    "pages": [
     {
      "slug": "home",
-     "label": "What is out now",
-     "group": "Buy"
-    },
-    {
-     "slug": "menu",
-     "label": "Price list",
-     "group": "Buy"
-    },
-    {
-     "slug": "shop",
-     "label": "Order ahead",
-     "group": "Buy"
-    },
-    {
-     "slug": "product",
-     "label": "One thing",
-     "group": "Buy"
-    },
-    {
-     "slug": "cart",
-     "label": "Your bag",
-     "group": "Buy"
-    },
-    {
-     "slug": "checkout",
-     "label": "Pick a time",
-     "group": "Buy"
-    },
-    {
-     "slug": "club",
-     "label": "Bread club",
-     "group": "Buy"
-    },
-    {
-     "slug": "catering",
-     "label": "For a crowd",
-     "group": "Buy"
-    },
-    {
-     "slug": "about",
-     "label": "Our oven",
-     "group": "Bread"
-    },
-    {
-     "slug": "keeping",
-     "label": "Keeping bread",
-     "group": "Bread"
-    },
-    {
-     "slug": "contact",
-     "label": "Find us",
+     "label": "Home",
      "group": "The shop"
     },
     {
-     "slug": "faq",
-     "label": "Questions",
+     "slug": "breads",
+     "label": "Breads & pre-order",
      "group": "The shop"
     },
     {
-     "slug": "careers",
-     "label": "Work here",
+     "slug": "diary",
+     "label": "Bake diary",
+     "group": "The shop"
+    },
+    {
+     "slug": "visit",
+     "label": "Visit us",
      "group": "The shop"
     },
     {
@@ -9330,11 +9250,6 @@
      "slug": "404",
      "label": "Page not found",
      "group": "More"
-    },
-    {
-     "slug": "coming-soon",
-     "label": "Second oven",
-     "group": "More"
     }
    ],
    "needs": [
@@ -9344,30 +9259,30 @@
    "format": "fragments",
    "tokens": {
     "colors": {
-     "primary": "#1636a8",
-     "secondary": "#ffe06a",
-     "text": "#1636a8",
-     "accent": "#d1490c",
-     "surface": "#ffffff",
-     "border": "#c4cdea"
+     "primary": "#2e231d",
+     "secondary": "#ede5d8",
+     "text": "#2e231d",
+     "accent": "#8a4b22",
+     "surface": "#f7f3ec",
+     "border": "#d9cfc0"
     },
     "fonts": {
-     "head": "Corben",
-     "body": "Albert Sans"
+     "head": "Tenor Sans",
+     "body": "Karla"
     },
     "tok": {
-     "radius": "6px",
-     "hlh": "1.05",
-     "hw": "700",
+     "radius": "0px",
+     "hlh": "1.2",
+     "hw": "400",
      "hcase": "none",
-     "hls": "-.02em",
-     "h1": "120px",
-     "h2": "72px",
-     "h3": "30px",
-     "pad": "104px",
+     "hls": "0",
+     "h1": "62px",
+     "h2": "40px",
+     "h3": "22px",
+     "pad": "92px",
      "ew": "700",
      "stat": "var(--c-primary)",
-     "fsb": "19px"
+     "fsb": "17px"
     }
    },
    "files": {
@@ -11075,8 +10990,8 @@
     "elementor"
    ],
    "local_only": false,
-   "summary": "A Showa coffee house with wax food in the window: point at a dish to order it, tear days off the calendar, and print your own matchbox label in one ink.",
-   "summary_zh": "橱窗里摆着蜡做的样品，火柴盒标签可以自己印",
+   "summary": "An old coffee house that shows you its front door first: a vertical greeting, the morning set, the notice board and a short menu.",
+   "summary_zh": "老铺喫茶店：门面、公告栏、早餐和一本喫茶帳",
    "tags": [
     "company",
     "restaurant",
@@ -11091,67 +11006,32 @@
    "styles": [
     "japanese"
    ],
-   "page_count": 14,
+   "page_count": 7,
    "pages": [
     {
      "slug": "home",
-     "label": "The window",
-     "group": "Eat and drink"
+     "label": "Home",
+     "group": "The shop"
     },
     {
      "slug": "menu",
      "label": "Menu",
-     "group": "Eat and drink"
-    },
-    {
-     "slug": "morning",
-     "label": "Morning",
-     "group": "Eat and drink"
-    },
-    {
-     "slug": "siphon",
-     "label": "Siphon",
-     "group": "Eat and drink"
-    },
-    {
-     "slug": "cart",
-     "label": "Your slip",
-     "group": "Eat and drink"
-    },
-    {
-     "slug": "seats",
-     "label": "Keep a seat",
-     "group": "Eat and drink"
-    },
-    {
-     "slug": "beans",
-     "label": "Beans",
-     "group": "Take home"
-    },
-    {
-     "slug": "matchbox",
-     "label": "Matchboxes",
-     "group": "Take home"
+     "group": "The shop"
     },
     {
      "slug": "story",
      "label": "Our story",
-     "group": "The house"
+     "group": "The shop"
     },
     {
      "slug": "news",
-     "label": "Notice board",
-     "group": "The house"
+     "label": "Notes",
+     "group": "The shop"
     },
     {
      "slug": "access",
-     "label": "Finding us",
-     "group": "The house"
-    },
-    {
-     "slug": "faq",
-     "label": "Questions",
-     "group": "The house"
+     "label": "Visit",
+     "group": "The shop"
     },
     {
      "slug": "privacy",
@@ -11171,30 +11051,30 @@
    "format": "fragments",
    "tokens": {
     "colors": {
-     "primary": "#7a0f22",
-     "secondary": "#b5ecc6",
-     "text": "#2a0d10",
-     "accent": "#d3202c",
-     "surface": "#ffffff",
-     "border": "#e3c9c4"
+     "primary": "#8e3b34",
+     "secondary": "#f1e6df",
+     "text": "#2b211e",
+     "accent": "#8e3b34",
+     "surface": "#fbf7ef",
+     "border": "#dccbbe"
     },
     "fonts": {
-     "head": "Tsukimi Rounded",
-     "body": "Zen Maru Gothic"
+     "head": "Yuji Syuku",
+     "body": "Shippori Mincho"
     },
     "tok": {
-     "radius": "9px",
-     "hlh": "1.16",
-     "hw": "700",
+     "radius": "0px",
+     "hlh": "1.2",
+     "hw": "400",
      "hcase": "none",
-     "hls": "-.01em",
-     "h1": "96px",
-     "h2": "62px",
-     "h3": "29px",
-     "pad": "100px",
-     "ew": "900",
+     "hls": "0",
+     "h1": "62px",
+     "h2": "40px",
+     "h3": "22px",
+     "pad": "92px",
+     "ew": "700",
      "stat": "var(--c-primary)",
-     "fsb": "19px"
+     "fsb": "17px"
     }
    },
    "files": {

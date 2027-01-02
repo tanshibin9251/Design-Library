@@ -1,0 +1,117 @@
+{
+  "purpose": "Pictures stored with this template, in img/. The food, people and places in them have no connection with this invented business: replace them with the client’s own before launch.",
+  "license_note": "Unsplash License: commercial use allowed, credit not required but given.",
+  "checked_at": "2027-01-02",
+  "images": [
+    {
+      "id": "swirl-pan",
+      "file": "img/swirl-pan.webp",
+      "provider": "unsplash",
+      "author": "@ishaanthephotoman",
+      "source": "https://unsplash.com/photos/RBT1hujIljs",
+      "original_width": 5424,
+      "original_height": 8144,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license"
+    },
+    {
+      "id": "blackcurrant",
+      "file": "img/blackcurrant.webp",
+      "provider": "unsplash",
+      "author": "@ishaanthephotoman",
+      "source": "https://unsplash.com/photos/4AWbwJWYgOA",
+      "original_width": 5424,
+      "original_height": 8144,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license"
+    },
+    {
+      "id": "raspberry",
+      "file": "img/raspberry.webp",
+      "provider": "unsplash",
+      "author": "@umeshsonii",
+      "source": "https://unsplash.com/photos/MeGx6pA1zGA",
+      "original_width": 4185,
+      "original_height": 3203,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license"
+    },
+    {
+      "id": "vanilla",
+      "file": "img/vanilla.webp",
+      "provider": "unsplash",
+      "author": "@hidden_iye",
+      "source": "https://unsplash.com/photos/qRMwLstHD_o",
+      "original_width": 6000,
+      "original_height": 4000,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license"
+    },
+    {
+      "id": "chocolate",
+      "file": "img/chocolate.webp",
+      "provider": "unsplash",
+      "author": "@amandamariagf",
+      "source": "https://unsplash.com/photos/QTjngyCJsq4",
+      "original_width": 3027,
+      "original_height": 4541,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license"
+    },
+    {
+      "id": "pistachio",
+      "file": "img/pistachio.webp",
+      "provider": "unsplash",
+      "author": "@jasonthedesigner",
+      "source": "https://unsplash.com/photos/PnIHvHZsH4Q",
+      "original_width": 4928,
+      "original_height": 3285,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license"
+    },
+    {
+      "id": "paper-cup",
+      "file": "img/paper-cup.webp",
+      "provider": "unsplash",
+      "author": "@fredrikohlander",
+      "source": "https://unsplash.com/photos/0Ikqmc7diPU",
+      "original_width": 4930,
+      "original_height": 7395,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license"
+    },
+    {
+      "id": "vanilla-pods",
+      "file": "img/vanilla-pods.webp",
+      "provider": "unsplash",
+      "author": "@molnj",
+      "source": "https://unsplash.com/photos/GA6WtJ7DtSo",
+      "original_width": 4836,
+      "original_height": 3247,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license"
+    },
+    {
+      "id": "sorbet-pans",
+      "file": "img/sorbet-pans.webp",
+      "provider": "unsplash",
+      "author": "@tommaomaoer",
+      "source": "https://unsplash.com/photos/mQa4faNuPu0",
+      "original_width": 3869,
+      "original_height": 5804,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license"
+    },
+    {
+      "id": "gelato-case",
+      "file": "img/gelato-case.webp",
+      "provider": "unsplash",
+      "author": "@hai_gea",
+      "source": "https://unsplash.com/photos/dcd4jdc8IYA",
+      "original_width": 2268,
+      "original_height": 3018,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license"
+    }
+  ]
+}

@@ -2,34 +2,34 @@
   "format": "fragments",
   "slug": "cafe-bakery",
   "name": "Crumb & Co",
-  "zh": "面包咖啡馆",
-  "tag": "A bakery printed like a butter wrapper: cobalt on butter yellow, a loaf you slice to the millimetre, and baking trays that empty as the day goes on.",
-  "line": "自己决定面包切多厚，烤盘会随着时间越来越空",
+  "zh": "面包店",
+  "tag": "A brick oven bakery told in big honest photographs: what comes out at which hour, and an order you can put together for tomorrow.",
+  "line": "老砖窑面包房：几点出炉什么，今晚订明天拿",
   "colors": {
-    "primary": "#1636a8",
-    "secondary": "#ffe06a",
-    "text": "#1636a8",
-    "accent": "#d1490c",
-    "surface": "#ffffff",
-    "border": "#c4cdea"
+    "primary": "#2e231d",
+    "secondary": "#ede5d8",
+    "text": "#2e231d",
+    "accent": "#8a4b22",
+    "surface": "#f7f3ec",
+    "border": "#d9cfc0"
   },
   "fonts": {
-    "head": "Corben",
-    "body": "Albert Sans"
+    "head": "Tenor Sans",
+    "body": "Karla"
   },
   "tok": {
-    "radius": "6px",
-    "hlh": "1.05",
-    "hw": "700",
+    "radius": "0px",
+    "hlh": "1.2",
+    "hw": "400",
     "hcase": "none",
-    "hls": "-.02em",
-    "h1": "120px",
-    "h2": "72px",
-    "h3": "30px",
-    "pad": "104px",
+    "hls": "0",
+    "h1": "62px",
+    "h2": "40px",
+    "h3": "22px",
+    "pad": "92px",
     "ew": "700",
     "stat": "var(--c-primary)",
-    "fsb": "19px"
+    "fsb": "17px"
   },
   "types": [
     "company"
@@ -44,67 +44,22 @@
   "pages": [
     {
       "slug": "home",
-      "label": "What is out now",
-      "group": "Buy"
-    },
-    {
-      "slug": "menu",
-      "label": "Price list",
-      "group": "Buy"
-    },
-    {
-      "slug": "shop",
-      "label": "Order ahead",
-      "group": "Buy"
-    },
-    {
-      "slug": "product",
-      "label": "One thing",
-      "group": "Buy"
-    },
-    {
-      "slug": "cart",
-      "label": "Your bag",
-      "group": "Buy"
-    },
-    {
-      "slug": "checkout",
-      "label": "Pick a time",
-      "group": "Buy"
-    },
-    {
-      "slug": "club",
-      "label": "Bread club",
-      "group": "Buy"
-    },
-    {
-      "slug": "catering",
-      "label": "For a crowd",
-      "group": "Buy"
-    },
-    {
-      "slug": "about",
-      "label": "Our oven",
-      "group": "Bread"
-    },
-    {
-      "slug": "keeping",
-      "label": "Keeping bread",
-      "group": "Bread"
-    },
-    {
-      "slug": "contact",
-      "label": "Find us",
+      "label": "Home",
       "group": "The shop"
     },
     {
-      "slug": "faq",
-      "label": "Questions",
+      "slug": "breads",
+      "label": "Breads & pre-order",
       "group": "The shop"
     },
     {
-      "slug": "careers",
-      "label": "Work here",
+      "slug": "diary",
+      "label": "Bake diary",
+      "group": "The shop"
+    },
+    {
+      "slug": "visit",
+      "label": "Visit us",
       "group": "The shop"
     },
     {
@@ -115,11 +70,6 @@
     {
       "slug": "404",
       "label": "Page not found",
-      "group": "More"
-    },
-    {
-      "slug": "coming-soon",
-      "label": "Second oven",
       "group": "More"
     }
   ]

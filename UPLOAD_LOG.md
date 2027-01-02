@@ -1,5 +1,13 @@
 # Design Library 上传记录（流水账）
 
+## 2027-01-02 · 重做模板：cafe-bakery、kissa-showa；sejuk 换成 velvet-churn
+
+- 先在 Figma 定稿，再写成网页。Crumb & Co 16 页减到 6 页，Kissa Maruyo 14 页减到 7 页，两套网址没变。Sejuk 整套拿掉，换成高级冰淇淋店 Velvet Churn（`/food/velvet-churn`，7 页）。`/food/sejuk` 推送后打不开；删掉的内页旧链接也一样。旧版在推送前的提交里有。
+- 会动的部分：Crumb 面包预订（加减数量、取货时间、袋子数目跨页），Kissa 日文／英文标题切换，Velvet 自己装一盒。表单只是示范，什么都不寄出。
+- 26 张照片（Unsplash，逐张记来源和原图尺寸，每张不到 300 KB）。Kissa 门面照片的招牌改成「まるよ」。店名、地址、价钱、文章都是虚构示范。
+- 缩略图、整页长图、首页作品墙的手机图一起换。`tools/check/acts/` 加三份操作测试；`tools/check/site.mjs` 里写死的旧页面改成 `cafe-bakery/diary`。
+- 验证：三套模板检查错误 0（操作测试在 390、1440px 和库的预览通过）；全站操作测试、模板升级、收藏状态测试通过。没有试：Safari、Firefox、真手机、Elementor 包导入；店名没查商标。
+
 ## 2027-01-02 · 重做模板：restaurant-warm（Kopi & Kaya 改成 Ban Hock 万福茶室）
 
 - 先在 Figma 定稿，再写成网页。旧的 20 页和旧图换掉，现在 15 页；网址 `/food/restaurant-warm` 没变。需要旧版时，在提交 `3ea381a` 里有完整的一份。
