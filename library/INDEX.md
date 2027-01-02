@@ -20,7 +20,7 @@
 | [Boutique Rose](./templates/boutique-rose/TEMPLATE.md)（`boutique-rose`） | 24 | Fashion & Beauty | Elegant & Luxury | 完整可定制 |
 | [Bold Studio](./templates/bold-studio/TEMPLATE.md)（`bold-studio`） | 24 | Agency & Studio | Bold & Loud | 完整可定制 |
 | [Magazine Classic](./templates/magazine-classic/TEMPLATE.md)（`magazine-classic`） | 25 | News & Magazine | Editorial & Magazine | 完整可定制 |
-| [Kopi & Kaya](./templates/restaurant-warm/TEMPLATE.md)（`restaurant-warm`） | 20 | Restaurant & Cafe | Warm & Natural | 完整可定制 |
+| [Ban Hock](./templates/restaurant-warm/TEMPLATE.md)（`restaurant-warm`） | 15 | Restaurant & Cafe | Warm & Natural | 完整可定制 |
 | [Construction Pro](./templates/construction-pro/TEMPLATE.md)（`construction-pro`） | 21 | Construction & Trades | Bold & Loud | 完整可定制 |
 | [Fitness Energy](./templates/fitness-energy/TEMPLATE.md)（`fitness-energy`） | 24 | Fitness & Sports | Bold & Loud | 完整可定制 |
 | [Nexus AI](./templates/neon-nexus/TEMPLATE.md)（`neon-nexus`） | 22 | IT & Technology | Minimal & Clean | 完整可定制 |

@@ -1,35 +1,35 @@
 {
   "format": "fragments",
   "slug": "restaurant-warm",
-  "name": "Kopi & Kaya",
-  "zh": "温暖餐饮",
-  "tag": "A kopitiam seen from above: every section is a table top and the plates stand straight on it. The flowers come off the old coffee cup and go on the walls, the footer and the gift cards.",
-  "line": "马来西亚老咖啡店：每一段是一张桌面，可以自己点一杯 kopi、自己配一盘椰浆饭，马上看到样子和价钱",
+  "name": "Ban Hock",
+  "zh": "万福茶室",
+  "tag": "A Malaysian kopitiam with a gold-lettered signboard, a striped awning and green planks. Put a kopi together and learn what to say at the counter, and read the newspaper cuttings framed on the wall.",
+  "line": "马来西亚老茶室：金字招牌、红白布篷，自己配一杯 kopi 就知道怎么开口叫，墙上的剪报每张都能读",
   "colors": {
-    "primary": "#2b140c",
-    "secondary": "#8fc1de",
-    "text": "#2b140c",
-    "accent": "#cf2f1b",
-    "surface": "#f3f3f1",
-    "border": "#cfd3d4"
+    "primary": "#0e3b2c",
+    "secondary": "#ffd23f",
+    "text": "#1f1a14",
+    "accent": "#b3201f",
+    "surface": "#f4ecdb",
+    "border": "#c8922e"
   },
   "fonts": {
-    "head": "Bowlby One",
-    "body": "Anek Latin"
+    "head": "Bevan",
+    "body": "Mukta Malar"
   },
   "tok": {
-    "radius": "8px",
-    "hlh": "1",
+    "radius": "0px",
+    "hlh": "1.16",
     "hw": "400",
     "hcase": "none",
-    "hls": "-.005em",
-    "h1": "124px",
-    "h2": "76px",
-    "h3": "30px",
-    "pad": "112px",
+    "hls": "0em",
+    "h1": "34px",
+    "h2": "33px",
+    "h3": "26px",
+    "pad": "84px",
     "ew": "700",
     "stat": "var(--c-accent)",
-    "fsb": "18.5px"
+    "fsb": "20px"
   },
   "types": [
     "booking"
@@ -40,7 +40,7 @@
   "styles": [
     "warm"
   ],
-  "license": "库内自有",
+  "license": "版面、程式和材质图是自己做的；照片来自 Unsplash、Pexels、Wikimedia Commons 和几个网站，逐张写在 images.json，有几张没有查到授权。",
   "pages": [
     {
       "slug": "home",
@@ -58,89 +58,64 @@
       "group": "Eat and drink"
     },
     {
-      "slug": "reservations",
-      "label": "Keep a table",
+      "slug": "book",
+      "label": "Book a table",
       "group": "Eat and drink"
     },
     {
-      "slug": "catering",
-      "label": "Catering",
-      "group": "Eat and drink"
-    },
-    {
-      "slug": "shop",
-      "label": "To take away",
-      "group": "Take away"
-    },
-    {
-      "slug": "product",
-      "label": "Dish",
-      "group": "Take away"
-    },
-    {
-      "slug": "cart",
-      "label": "Your order",
-      "group": "Take away"
-    },
-    {
-      "slug": "checkout",
-      "label": "Pick-up",
-      "group": "Take away"
-    },
-    {
-      "slug": "pricing",
-      "label": "Kopi cards",
-      "group": "Take away"
-    },
-    {
-      "slug": "about",
+      "slug": "story",
       "label": "Our story",
       "group": "The shop"
     },
     {
-      "slug": "gallery",
-      "label": "A day at the shop",
-      "group": "The shop"
-    },
-    {
-      "slug": "contact",
+      "slug": "visit",
       "label": "Find us",
       "group": "The shop"
     },
     {
-      "slug": "blog",
-      "label": "Stories",
-      "group": "The shop"
+      "slug": "notes",
+      "label": "Notes",
+      "group": "Notes"
     },
     {
-      "slug": "post",
-      "label": "Story",
-      "group": "The shop"
+      "slug": "sock",
+      "label": "Why the coffee goes through a sock",
+      "group": "Notes"
     },
     {
-      "slug": "faq",
-      "label": "Questions",
-      "group": "The shop"
+      "slug": "words",
+      "label": "Kopi O, Kopi C",
+      "group": "Notes"
     },
     {
-      "slug": "careers",
-      "label": "Work with us",
-      "group": "The shop"
+      "slug": "wok",
+      "label": "Three cooks, one wok",
+      "group": "Notes"
     },
     {
-      "slug": "privacy",
-      "label": "Privacy",
-      "group": "More"
+      "slug": "off-day",
+      "label": "Where we eat on our day off",
+      "group": "Notes"
     },
     {
-      "slug": "404",
-      "label": "Page not found",
-      "group": "More"
+      "slug": "toast",
+      "label": "Charcoal or gas for the toast",
+      "group": "Notes"
     },
     {
-      "slug": "coming-soon",
-      "label": "Second shop",
-      "group": "More"
+      "slug": "cham",
+      "label": "Cham means mixed",
+      "group": "Notes"
+    },
+    {
+      "slug": "walk",
+      "label": "A slow walk under the five-foot ways",
+      "group": "Notes"
+    },
+    {
+      "slug": "chairs",
+      "label": "The chairs are older than we are",
+      "group": "Notes"
     }
   ]
 }

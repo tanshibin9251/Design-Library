@@ -1,7 +1,7 @@
 {
   "purpose": "Pictures stored with this template, in img/. The dishes, people and rooms in them have no connection with this invented shop: replace them with the client’s own before launch.",
-  "license_note": "Photographs: Unsplash License and Pexels License, commercial use allowed, credit not required but given. Patterns: public domain.",
-  "checked_at": "2026-12-24",
+  "license_note": "Photographs from Unsplash, Pexels and Wikimedia Commons under the licences written beside each one; the Commons CC BY photographs need the credit kept. Entries with provider \"web\" have no licence on record. Surfaces were made for this template.",
+  "checked_at": "2027-01-02",
   "images": [
     {
       "id": "apam",
@@ -18,34 +18,6 @@
       "edit": "cropped and compressed"
     },
     {
-      "id": "banana-leaf-curry",
-      "file": "img/banana-leaf-curry.webp",
-      "provider": "pexels",
-      "author": "Rich Vijay",
-      "source": "https://www.pexels.com/photo/11638817/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "Rice on banana leaf",
-      "original_width": 2600,
-      "original_height": 1950,
-      "edit": "cropped and compressed"
-    },
-    {
-      "id": "beef-noodles",
-      "file": "img/beef-noodles.webp",
-      "provider": "unsplash",
-      "author": "@le_y0u",
-      "source": "https://unsplash.com/photos/wDVQNxo2bRE",
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
-      "kind": "photo",
-      "alt": "A blue bowl of beef noodles with beef balls",
-      "original_width": 2600,
-      "original_height": 1733,
-      "edit": "cropped and compressed"
-    },
-    {
       "id": "bingka",
       "file": "img/bingka.webp",
       "provider": "pexels",
@@ -57,20 +29,6 @@
       "alt": "Bingka ubi",
       "original_width": 2600,
       "original_height": 3900,
-      "edit": "cropped and compressed"
-    },
-    {
-      "id": "blue-table",
-      "file": "img/blue-table.webp",
-      "provider": "pexels",
-      "author": "Aqeel Haqimie",
-      "source": "https://www.pexels.com/photo/13107505/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "A blue plastic table from above: chee cheong fun on blue plates, fried snacks, iced tea and hands reaching in",
-      "original_width": 2600,
-      "original_height": 2600,
       "edit": "cropped and compressed"
     },
     {
@@ -116,18 +74,17 @@
       "edit": "cut out from the table"
     },
     {
-      "id": "breakfast-table",
-      "file": "img/breakfast-table.webp",
-      "provider": "pexels",
-      "author": "Aqeel Haqimie",
-      "source": "https://www.pexels.com/photo/18048549/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
+      "id": "breakfast",
+      "file": "img/breakfast.webp",
+      "provider": "web",
+      "author": "AugustMan Malaysia",
+      "source": "https://www.augustman.com/my/dining/food/kopitiams-kl-pj-coffee-toast-noodles/",
+      "license": "没有查到授权；正式用在客户网站前请换成店里自己的照片",
       "kind": "photo",
-      "alt": "Friends sharing toast, fried snacks and tea around a dark table, seen from above",
-      "original_width": 2600,
-      "original_height": 3467,
-      "edit": "cropped and compressed"
+      "alt": "Kaya toast, two half-boiled eggs and black kopi on a marble table",
+      "original_width": 3600,
+      "original_height": 2590,
+      "edit": "cropped; the tea brand printed on the cup and bowl was painted out"
     },
     {
       "id": "cendol-red-table",
@@ -141,6 +98,19 @@
       "alt": "Two bowls of cendol with plastic spoons on a red painted table",
       "original_width": 2600,
       "original_height": 3319,
+      "edit": "cropped and compressed"
+    },
+    {
+      "id": "chairs",
+      "file": "img/chairs.webp",
+      "provider": "web",
+      "author": "Tanya Ruka",
+      "source": "http://tanyarukaart.blogspot.com/2010/10/kopi-coffee-kopitiam-aromas-scents-and.html",
+      "license": "没有查到授权；正式用在客户网站前请换成店里自己的照片",
+      "kind": "photo",
+      "alt": "Two bentwood chairs at a small marble table",
+      "original_width": 1600,
+      "original_height": 1200,
       "edit": "cropped and compressed"
     },
     {
@@ -158,31 +128,17 @@
       "edit": "cropped and compressed"
     },
     {
-      "id": "chicken-rice",
-      "file": "img/chicken-rice.webp",
+      "id": "cup",
+      "file": "img/cup.webp",
       "provider": "pexels",
-      "author": "Yafie Agha",
-      "source": "https://www.pexels.com/photo/36852245/",
+      "author": "Arief Setiawan",
+      "source": "https://www.pexels.com/photo/10066801/",
       "license": "Pexels License",
       "license_url": "https://www.pexels.com/license/",
       "kind": "photo",
-      "alt": "Poached chicken on rice with soup and chilli",
+      "alt": "A kopi cup with green flowers in front of the same pattern",
       "original_width": 2600,
-      "original_height": 1950,
-      "edit": "cropped and compressed"
-    },
-    {
-      "id": "cup-gloss",
-      "file": "img/cup-gloss.webp",
-      "provider": "pexels",
-      "author": "Towfiqu barbhuiya",
-      "source": "https://www.pexels.com/photo/13800737/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "cup gloss",
-      "original_width": 2600,
-      "original_height": 1735,
+      "original_height": 3900,
       "edit": "cut out from the table"
     },
     {
@@ -214,18 +170,18 @@
       "edit": "cropped and compressed"
     },
     {
-      "id": "cup",
-      "file": "img/cup.webp",
-      "provider": "pexels",
-      "author": "Arief Setiawan",
-      "source": "https://www.pexels.com/photo/10066801/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
+      "id": "cups",
+      "file": "img/cups.webp",
+      "provider": "web",
+      "author": "没查到作者名（Unsplash）",
+      "source": "https://images.unsplash.com/photo-1649301920380-54955644e025",
+      "license": "Unsplash License；只记到图片网址，没有照片页",
+      "license_url": "https://unsplash.com/license",
       "kind": "photo",
-      "alt": "A kopi cup with green flowers in front of the same pattern",
-      "original_width": 2600,
-      "original_height": 3900,
-      "edit": "cut out from the table"
+      "alt": "Glasses on a steel counter",
+      "original_width": 1630,
+      "original_height": 1080,
+      "edit": "cropped and compressed"
     },
     {
       "id": "curry-mee",
@@ -237,20 +193,6 @@
       "license_url": "https://unsplash.com/license",
       "kind": "photo",
       "alt": "A blue bowl of curry mee with prawns and coriander on a marble table",
-      "original_width": 2600,
-      "original_height": 1733,
-      "edit": "cropped and compressed"
-    },
-    {
-      "id": "curry-puff-open",
-      "file": "img/curry-puff-open.webp",
-      "provider": "pexels",
-      "author": "Kent Ng",
-      "source": "https://www.pexels.com/photo/5881013/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "curry puff open",
       "original_width": 2600,
       "original_height": 1733,
       "edit": "cropped and compressed"
@@ -270,45 +212,27 @@
       "edit": "cropped and compressed"
     },
     {
-      "id": "eggs-on-toast",
-      "file": "img/eggs-on-toast.webp",
-      "provider": "unsplash",
-      "author": "@oliverhafiz_",
-      "source": "https://unsplash.com/photos/WZzFyfZIdFo",
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
+      "id": "eggs",
+      "file": "img/eggs.webp",
+      "provider": "web",
+      "author": "没查到（原图在 cloudfront 上，文件名 singapore-kopitiam.jpeg）",
+      "source": "https://d3h1lg3ksw6i6b.cloudfront.net/media/image/2026/08/03/1e39bbbb2a694f568db56ac4646d1d4f_singapore-kopitiam.jpeg",
+      "license": "没有查到授权；正式用在客户网站前请换成店里自己的照片；拍的是新加坡的茶室",
       "kind": "photo",
-      "alt": "Soft eggs poured over squares of toast on an oval plate",
-      "original_width": 2600,
-      "original_height": 1300,
+      "alt": "Two brown eggs in an old bowl beside a cup of kopi",
       "edit": "cropped and compressed"
     },
     {
-      "id": "enamel-plates",
-      "file": "img/enamel-plates.webp",
-      "provider": "pexels",
-      "author": "Citra Dwi F",
-      "source": "https://www.pexels.com/photo/36851162/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
+      "id": "five-foot-way",
+      "file": "img/five-foot-way.webp",
+      "provider": "wikimedia-commons",
+      "author": "Deepak-nsk",
+      "source": "https://commons.wikimedia.org/wiki/File:Five-foot_way_with_patterned_tiles,_George_Town,_Penang.jpg",
+      "license": "CC0",
       "kind": "photo",
-      "alt": "Fried noodles, toast and dumplings on enamel plates seen from above",
-      "original_width": 2554,
-      "original_height": 3373,
-      "edit": "cropped and compressed"
-    },
-    {
-      "id": "fishball-soup",
-      "file": "img/fishball-soup.webp",
-      "provider": "unsplash",
-      "author": "@le_y0u",
-      "source": "https://unsplash.com/photos/HG0q7WcCKCQ",
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
-      "kind": "photo",
-      "alt": "A blue bowl of fish ball soup",
-      "original_width": 2600,
-      "original_height": 1733,
+      "alt": "A five-foot way with patterned tiles, George Town",
+      "original_width": 2872,
+      "original_height": 3953,
       "edit": "cropped and compressed"
     },
     {
@@ -340,17 +264,17 @@
       "edit": "cut out from the table"
     },
     {
-      "id": "glass-tall",
-      "file": "img/glass-tall.webp",
-      "provider": "unsplash",
-      "author": "@le_y0u",
-      "source": "https://unsplash.com/photos/jkASc0JDFaw",
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
+      "id": "glass-teh",
+      "file": "img/glass-teh.webp",
+      "provider": "pexels",
+      "author": "Aryan Kumar",
+      "source": "https://www.pexels.com/photo/34679033/",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
       "kind": "photo",
-      "alt": "Tall glass of iced kopi with foam running down the side",
+      "alt": "Teh tarik from above, covered in bubbles",
       "original_width": 2600,
-      "original_height": 3900,
+      "original_height": 3251,
       "edit": "cut out from the table"
     },
     {
@@ -368,18 +292,32 @@
       "edit": "cut out from the table"
     },
     {
-      "id": "glass-teh",
-      "file": "img/glass-teh.webp",
-      "provider": "pexels",
-      "author": "Aryan Kumar",
-      "source": "https://www.pexels.com/photo/34679033/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
+      "id": "hall",
+      "file": "img/hall.webp",
+      "provider": "web",
+      "author": "没查到作者名（Unsplash）",
+      "source": "https://images.unsplash.com/photo-1736656941624-b99c50a1d46d",
+      "license": "Unsplash License；只记到图片网址，没有照片页",
+      "license_url": "https://unsplash.com/license",
       "kind": "photo",
-      "alt": "Teh tarik from above, covered in bubbles",
-      "original_width": 2600,
-      "original_height": 3251,
-      "edit": "cut out from the table"
+      "alt": "A covered walkway with arches",
+      "original_width": 1080,
+      "original_height": 1620,
+      "edit": "cropped and compressed"
+    },
+    {
+      "id": "horfun",
+      "file": "img/horfun.webp",
+      "provider": "wikimedia-commons",
+      "author": "Sharon Hahn Darlin",
+      "source": "https://commons.wikimedia.org/wiki/File:Ipoh_Hor_Fun,_Yinzo_Kopi,_Ipoh,_Malaysia.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "kind": "photo",
+      "alt": "Flat rice noodles in clear soup, Ipoh",
+      "original_width": 3617,
+      "original_height": 2698,
+      "edit": "cropped and compressed"
     },
     {
       "id": "iced-kopi-marble",
@@ -396,31 +334,17 @@
       "edit": "cropped and compressed"
     },
     {
-      "id": "iced-kopi",
-      "file": "img/iced-kopi.webp",
-      "provider": "pexels",
-      "author": "Sóc Năng Động",
-      "source": "https://www.pexels.com/photo/38430657/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
+      "id": "kaya",
+      "file": "img/kaya.webp",
+      "provider": "wikimedia-commons",
+      "author": "Sharon Hahn Darlin",
+      "source": "https://commons.wikimedia.org/wiki/File:Kaya_toast,_Yinzo_Kopi,_Ipoh,_Malaysia.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "kind": "photo",
-      "alt": "A short glass of iced milk coffee on a wooden plank outdoors",
-      "original_width": 2600,
-      "original_height": 3900,
-      "edit": "cropped and compressed"
-    },
-    {
-      "id": "kaya-toast",
-      "file": "img/kaya-toast.webp",
-      "provider": "unsplash",
-      "author": "@le_y0u",
-      "source": "https://unsplash.com/photos/qDT4nqHZBNs",
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
-      "kind": "photo",
-      "alt": "Thick kaya toast stacked on a plate beside a small bowl",
-      "original_width": 2600,
-      "original_height": 1733,
+      "alt": "Kaya toast, Ipoh",
+      "original_width": 4032,
+      "original_height": 3024,
       "edit": "cropped and compressed"
     },
     {
@@ -438,31 +362,14 @@
       "edit": "cropped and compressed"
     },
     {
-      "id": "ketupat-tray",
-      "file": "img/ketupat-tray.webp",
-      "provider": "pexels",
-      "author": "Iskandar Al Imran",
-      "source": "https://www.pexels.com/photo/17134468/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
+      "id": "kosmo",
+      "file": "img/kosmo.webp",
+      "provider": "web",
+      "author": "kosmofoto.com",
+      "source": "https://i0.wp.com/kosmofoto.com/wp-content/uploads/2025/11/Malaysia02.jpeg",
+      "license": "没有查到授权；正式用在客户网站前请换成店里自己的照片",
       "kind": "photo",
-      "alt": "Ketupat palas",
-      "original_width": 2600,
-      "original_height": 1733,
-      "edit": "cropped and compressed"
-    },
-    {
-      "id": "ketupat",
-      "file": "img/ketupat.webp",
-      "provider": "pexels",
-      "author": "Din Aziz",
-      "source": "https://www.pexels.com/photo/25020309/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "ketupat",
-      "original_width": 2600,
-      "original_height": 1733,
+      "alt": "A kopitiam in black and white",
       "edit": "cropped and compressed"
     },
     {
@@ -536,34 +443,6 @@
       "edit": "cropped and compressed"
     },
     {
-      "id": "lontong",
-      "file": "img/lontong.webp",
-      "provider": "pexels",
-      "author": "N Sopyan",
-      "source": "https://www.pexels.com/photo/36075834/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "Lontong and curry",
-      "original_width": 2600,
-      "original_height": 1733,
-      "edit": "cropped and compressed"
-    },
-    {
-      "id": "mee-siam",
-      "file": "img/mee-siam.webp",
-      "provider": "pexels",
-      "author": "Theodore Nguyen",
-      "source": "https://www.pexels.com/photo/26741108/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "A plate of fried rice noodles with a wedge of lime",
-      "original_width": 2600,
-      "original_height": 3900,
-      "edit": "cropped and compressed"
-    },
-    {
       "id": "nasi-bungkus",
       "file": "img/nasi-bungkus.webp",
       "provider": "unsplash",
@@ -578,132 +457,6 @@
       "edit": "cropped and compressed"
     },
     {
-      "id": "nasi-kerabu",
-      "file": "img/nasi-kerabu.webp",
-      "provider": "unsplash",
-      "author": "@thejourneyofframes",
-      "source": "https://unsplash.com/photos/jMoSm62_8bM",
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
-      "kind": "photo",
-      "alt": "A tray of blue rice with egg, fried coconut, anchovies and vegetables",
-      "original_width": 2600,
-      "original_height": 3900,
-      "edit": "cropped and compressed"
-    },
-    {
-      "id": "nl-base",
-      "file": "img/nl-base.webp",
-      "provider": "pexels",
-      "author": "Kent Ng",
-      "source": "https://www.pexels.com/photo/5963877/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "A plate with rice on a banana leaf",
-      "original_width": 2600,
-      "original_height": 1733,
-      "edit": "cut out from the table, the parts hidden by the toppings are painted in"
-    },
-    {
-      "id": "nl-chicken",
-      "file": "img/nl-chicken.webp",
-      "provider": "pexels",
-      "author": "Kent Ng",
-      "source": "https://www.pexels.com/photo/5963877/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "nasi lemak: chicken",
-      "original_width": 2600,
-      "original_height": 1733,
-      "edit": "cut out from the table"
-    },
-    {
-      "id": "nl-cucumber",
-      "file": "img/nl-cucumber.webp",
-      "provider": "pexels",
-      "author": "Kent Ng",
-      "source": "https://www.pexels.com/photo/5963877/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "nasi lemak: cucumber",
-      "original_width": 2600,
-      "original_height": 1733,
-      "edit": "cut out from the table"
-    },
-    {
-      "id": "nl-egg",
-      "file": "img/nl-egg.webp",
-      "provider": "pexels",
-      "author": "Kent Ng",
-      "source": "https://www.pexels.com/photo/5963877/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "nasi lemak: egg",
-      "original_width": 2600,
-      "original_height": 1733,
-      "edit": "cut out from the table"
-    },
-    {
-      "id": "nl-ikan",
-      "file": "img/nl-ikan.webp",
-      "provider": "pexels",
-      "author": "Kent Ng",
-      "source": "https://www.pexels.com/photo/5963877/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "nasi lemak: ikan",
-      "original_width": 2600,
-      "original_height": 1733,
-      "edit": "cut out from the table"
-    },
-    {
-      "id": "nl-peanuts",
-      "file": "img/nl-peanuts.webp",
-      "provider": "pexels",
-      "author": "Kent Ng",
-      "source": "https://www.pexels.com/photo/5963877/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "nasi lemak: peanuts",
-      "original_width": 2600,
-      "original_height": 1733,
-      "edit": "cut out from the table"
-    },
-    {
-      "id": "nl-sambal",
-      "file": "img/nl-sambal.webp",
-      "provider": "pexels",
-      "author": "Kent Ng",
-      "source": "https://www.pexels.com/photo/5963877/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "nasi lemak: sambal",
-      "original_width": 2600,
-      "original_height": 1733,
-      "edit": "cut out from the table"
-    },
-    {
-      "id": "old-cup",
-      "file": "img/old-cup.webp",
-      "provider": "pexels",
-      "author": "Afiqah Ct",
-      "source": "https://www.pexels.com/photo/35352271/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "Black coffee in a flower-printed cup and saucer on a dark stone table",
-      "original_width": 2600,
-      "original_height": 3467,
-      "edit": "cropped and compressed"
-    },
-    {
       "id": "plate-ayam",
       "file": "img/plate-ayam.webp",
       "provider": "pexels",
@@ -715,48 +468,6 @@
       "alt": "Crispy chicken with rice, cucumber and chilli sauce",
       "original_width": 2600,
       "original_height": 3900,
-      "edit": "cut out from the table"
-    },
-    {
-      "id": "plate-ccf",
-      "file": "img/plate-ccf.webp",
-      "provider": "pexels",
-      "author": "Aqeel Haqimie",
-      "source": "https://www.pexels.com/photo/13107505/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "Steamed rice rolls in dark sauce on a blue plastic plate",
-      "original_width": 2600,
-      "original_height": 2600,
-      "edit": "cut out from the table"
-    },
-    {
-      "id": "plate-cendol-spoon",
-      "file": "img/plate-cendol-spoon.webp",
-      "provider": "pexels",
-      "author": "Aiman Baser",
-      "source": "https://www.pexels.com/photo/8306187/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "A nearly finished bowl of cendol with a pink spoon",
-      "original_width": 2600,
-      "original_height": 3319,
-      "edit": "cut out from the table"
-    },
-    {
-      "id": "plate-cendol",
-      "file": "img/plate-cendol.webp",
-      "provider": "pexels",
-      "author": "Aiman Baser",
-      "source": "https://www.pexels.com/photo/8306187/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "Cendol with a green spoon",
-      "original_width": 2600,
-      "original_height": 3319,
       "edit": "cut out from the table"
     },
     {
@@ -844,112 +555,6 @@
       "edit": "cropped and compressed"
     },
     {
-      "id": "print-birds",
-      "file": "img/print-birds.webp",
-      "provider": "wikimedia-commons",
-      "kind": "pattern",
-      "author": "Owen Jones, Examples of Chinese Ornament, London 1867",
-      "source": "https://commons.wikimedia.org/wiki/File:Examples_of_Chinese_ornament,_selected_from_objects_in_the_South_Kensington_Museum_and_other_collections_-_estampe_-_by_Owen_Jones_-_btv1b10546210h_(049_of_127).jpg",
-      "license": "Public domain",
-      "alt": "print birds",
-      "original_width": 3531,
-      "original_height": 5265,
-      "edit": "reduced to one colour"
-    },
-    {
-      "id": "print-lotus",
-      "file": "img/print-lotus.webp",
-      "provider": "wikimedia-commons",
-      "kind": "pattern",
-      "author": "Owen Jones, Examples of Chinese Ornament, London 1867",
-      "source": "https://commons.wikimedia.org/wiki/File:Examples_of_Chinese_ornament,_selected_from_objects_in_the_South_Kensington_Museum_and_other_collections_-_estampe_-_by_Owen_Jones_-_btv1b10546210h_(025_of_127).jpg",
-      "license": "Public domain",
-      "alt": "print lotus",
-      "original_width": 3615,
-      "original_height": 5280,
-      "edit": "reduced to one colour, mirrored into a repeat"
-    },
-    {
-      "id": "print-peony-light",
-      "file": "img/print-peony-light.webp",
-      "provider": "wikimedia-commons",
-      "kind": "pattern",
-      "author": "Owen Jones, Examples of Chinese Ornament, London 1867",
-      "source": "https://commons.wikimedia.org/wiki/File:Examples_of_Chinese_ornament,_selected_from_objects_in_the_South_Kensington_Museum_and_other_collections_-_estampe_-_by_Owen_Jones_-_btv1b10546210h_(097_of_127).jpg",
-      "license": "Public domain",
-      "alt": "print peony light",
-      "original_width": 3579,
-      "original_height": 5295,
-      "edit": "reduced to one colour, mirrored into a repeat"
-    },
-    {
-      "id": "print-peony",
-      "file": "img/print-peony.webp",
-      "provider": "wikimedia-commons",
-      "kind": "pattern",
-      "author": "Owen Jones, Examples of Chinese Ornament, London 1867",
-      "source": "https://commons.wikimedia.org/wiki/File:Examples_of_Chinese_ornament,_selected_from_objects_in_the_South_Kensington_Museum_and_other_collections_-_estampe_-_by_Owen_Jones_-_btv1b10546210h_(097_of_127).jpg",
-      "license": "Public domain",
-      "alt": "print peony",
-      "original_width": 3579,
-      "original_height": 5295,
-      "edit": "reduced to one colour, mirrored into a repeat"
-    },
-    {
-      "id": "print-sprig-a",
-      "file": "img/print-sprig-a.webp",
-      "provider": "wikimedia-commons",
-      "kind": "pattern",
-      "author": "Owen Jones, Examples of Chinese Ornament, London 1867",
-      "source": "https://commons.wikimedia.org/wiki/File:Examples_of_Chinese_ornament,_selected_from_objects_in_the_South_Kensington_Museum_and_other_collections_-_estampe_-_by_Owen_Jones_-_btv1b10546210h_(043_of_127).jpg",
-      "license": "Public domain",
-      "alt": "print sprig a",
-      "original_width": 3558,
-      "original_height": 5298,
-      "edit": "reduced to one colour"
-    },
-    {
-      "id": "print-vine",
-      "file": "img/print-vine.webp",
-      "provider": "wikimedia-commons",
-      "kind": "pattern",
-      "author": "Owen Jones, Examples of Chinese Ornament, London 1867",
-      "source": "https://commons.wikimedia.org/wiki/File:Examples_of_Chinese_ornament,_selected_from_objects_in_the_South_Kensington_Museum_and_other_collections_-_estampe_-_by_Owen_Jones_-_btv1b10546210h_(044_of_127).jpg",
-      "license": "Public domain",
-      "alt": "print vine",
-      "original_width": 3552,
-      "original_height": 5259,
-      "edit": "reduced to one colour, mirrored into a repeat"
-    },
-    {
-      "id": "putu-bambu",
-      "file": "img/putu-bambu.webp",
-      "provider": "unsplash",
-      "author": "@zyteng",
-      "source": "https://unsplash.com/photos/g6BjS-FXrkQ",
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
-      "kind": "photo",
-      "alt": "Putu bambu",
-      "original_width": 2600,
-      "original_height": 1733,
-      "edit": "cropped and compressed"
-    },
-    {
-      "id": "rice-packet",
-      "file": "img/rice-packet.webp",
-      "provider": "unsplash",
-      "author": "@0x00kevin",
-      "source": "https://unsplash.com/photos/LCaBh7QSGr8",
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
-      "kind": "photo",
-      "alt": "rice packet",
-      "original_width": 2600,
-      "original_height": 1733,
-      "edit": "cropped and compressed"
-    },
-    {
       "id": "roti-and-curry",
       "file": "img/roti-and-curry.webp",
       "provider": "pexels",
@@ -975,20 +580,6 @@
       "alt": "Stacks of pale roti dough resting on a steel counter beside a bowl of ghee",
       "original_width": 2600,
       "original_height": 3900,
-      "edit": "cropped and compressed"
-    },
-    {
-      "id": "roti-folding",
-      "file": "img/roti-folding.webp",
-      "provider": "pexels",
-      "author": "Gerald Enright",
-      "source": "https://www.pexels.com/photo/40845111/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "Hands folding roti on a hot steel plate",
-      "original_width": 2600,
-      "original_height": 1733,
       "edit": "cropped and compressed"
     },
     {
@@ -1034,17 +625,52 @@
       "edit": "cropped and compressed"
     },
     {
-      "id": "skewers",
-      "file": "img/skewers.webp",
-      "provider": "pexels",
-      "author": "Theodore Nguyen",
-      "source": "https://www.pexels.com/photo/26990166/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
+      "id": "shop-table",
+      "file": "img/shop-table.webp",
+      "provider": "web",
+      "author": "The Food Bunny",
+      "source": "https://thefoodbunny.com/2019/07/17/kafei-dian-petaling-street-new-kopitiam-in-town-pork-free/",
+      "license": "没有查到授权；正式用在客户网站前请换成店里自己的照片",
       "kind": "photo",
-      "alt": "Lok-lok skewers",
-      "original_width": 2600,
-      "original_height": 3900,
+      "alt": "A round marble table and bentwood chairs in a Kuala Lumpur kopitiam",
+      "original_width": 1600,
+      "original_height": 1200,
+      "edit": "cropped and compressed"
+    },
+    {
+      "id": "shutters",
+      "file": "img/shutters.webp",
+      "provider": "wikimedia-commons",
+      "author": "Sharon Hahn Darlin",
+      "source": "https://commons.wikimedia.org/wiki/File:Ipoh,_Malaysia_March_2023_Shutters_and_Solar_Pollo.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "kind": "photo",
+      "alt": "A corner shophouse in Ipoh",
+      "original_width": 3781,
+      "original_height": 2836,
+      "edit": "cropped and compressed"
+    },
+    {
+      "id": "sock",
+      "file": "img/sock.webp",
+      "provider": "web",
+      "author": "alliancecoffee.sg",
+      "source": "https://www.alliancecoffee.sg/wp-content/uploads/2021/10/kopi-in-kopi-pot-and-coffee-sock.jpeg",
+      "license": "没有查到授权；正式用在客户网站前请换成店里自己的照片",
+      "kind": "photo",
+      "alt": "Coffee in a cotton sock",
+      "edit": "cropped and compressed"
+    },
+    {
+      "id": "sock2",
+      "file": "img/sock2.webp",
+      "provider": "web",
+      "author": "yongsengcoffee.com",
+      "source": "https://yongsengcoffee.com/cdn/shop/articles/coffee_sock_blog_post_image_cropped_3719x.jpg",
+      "license": "没有查到授权；正式用在客户网站前请换成店里自己的照片",
+      "kind": "photo",
+      "alt": "Coffee poured through a sock",
       "edit": "cropped and compressed"
     },
     {
@@ -1059,20 +685,6 @@
       "alt": "Steam rising from tall aluminium steamers in a dark kitchen",
       "original_width": 2600,
       "original_height": 2099,
-      "edit": "cropped and compressed"
-    },
-    {
-      "id": "sweet-chicken",
-      "file": "img/sweet-chicken.webp",
-      "provider": "pexels",
-      "author": "Gabriel Bodhi",
-      "source": "https://www.pexels.com/photo/28399709/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "Sticky chicken with sesame on rice in a painted enamel bowl",
-      "original_width": 2600,
-      "original_height": 4621,
       "edit": "cropped and compressed"
     },
     {
@@ -1104,48 +716,6 @@
       "edit": "cropped and compressed"
     },
     {
-      "id": "top-marble",
-      "file": "img/top-marble.webp",
-      "provider": "unsplash",
-      "author": "@le_y0u",
-      "source": "https://unsplash.com/photos/jkASc0JDFaw",
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
-      "kind": "photo",
-      "alt": "top marble",
-      "original_width": 2600,
-      "original_height": 3900,
-      "edit": "cropped to the table top"
-    },
-    {
-      "id": "top-mat",
-      "file": "img/top-mat.webp",
-      "provider": "pexels",
-      "author": "Sora Kim",
-      "source": "https://www.pexels.com/photo/37272500/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "top mat",
-      "original_width": 2600,
-      "original_height": 1950,
-      "edit": "cropped to the table top"
-    },
-    {
-      "id": "top-red",
-      "file": "img/top-red.webp",
-      "provider": "pexels",
-      "author": "Aiman Baser",
-      "source": "https://www.pexels.com/photo/8306187/",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "kind": "photo",
-      "alt": "top red",
-      "original_width": 2600,
-      "original_height": 3319,
-      "edit": "cropped to the table top"
-    },
-    {
       "id": "yellow-chairs",
       "file": "img/yellow-chairs.webp",
       "provider": "pexels",
@@ -1158,6 +728,44 @@
       "original_width": 2600,
       "original_height": 3900,
       "edit": "cropped and compressed"
+    }
+  ],
+  "made": [
+    {
+      "file": "img/awning-cloth.webp",
+      "what": "布篷的褶皱，灰阶（自己做的，没有用别人的照片）"
+    },
+    {
+      "file": "img/awning-stripe.webp",
+      "what": "布篷的条纹，当遮罩用（自己做的，没有用别人的照片）"
+    },
+    {
+      "file": "img/cream-pattern.webp",
+      "what": "米色旧花纸（自己做的，没有用别人的照片）"
+    },
+    {
+      "file": "img/floor.webp",
+      "what": "六角马赛克地砖（自己做的，没有用别人的照片）"
+    },
+    {
+      "file": "img/grain-paper.webp",
+      "what": "旧报纸的纸纹（自己做的，没有用别人的照片）"
+    },
+    {
+      "file": "img/grain-plank.webp",
+      "what": "绿木板的明暗，颜色由网页变量给（自己做的，没有用别人的照片）"
+    },
+    {
+      "file": "img/grain-sign.webp",
+      "what": "招牌木纹的明暗（自己做的，没有用别人的照片）"
+    },
+    {
+      "file": "img/grain-wood.webp",
+      "what": "红木牌的明暗（自己做的，没有用别人的照片）"
+    },
+    {
+      "file": "img/tiles.webp",
+      "what": "薄荷绿和白色的墙砖（自己做的，没有用别人的照片）"
     }
   ]
 }

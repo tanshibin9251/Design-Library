@@ -1,5 +1,15 @@
 # Design Library 上传记录（流水账）
 
+## 2027-01-02 · 重做模板：restaurant-warm（Kopi & Kaya 改成 Ban Hock 万福茶室）
+
+- 先在 Figma 定稿，再写成网页。旧的 20 页和旧图换掉，现在 15 页；网址 `/food/restaurant-warm` 没变。需要旧版时，在提交 `3ea381a` 里有完整的一份。
+- 首页是老茶室门面：金字招牌、红白布篷、瓷砖墙上的八道菜。咖啡页点选后直接显示怎样开口叫和价钱，可以加成一张单；八张剪报各有自己的文章，能分类；订位、今天的营业时间、手机菜单都会动。
+- 首页首屏两张照片换成本地茶室的（AugustMan Malaysia、The Food Bunny），两张都没查到授权。每张图的来源写在 `images.json`；CC BY 的三张在页尾署名。
+- 设计说明、缩略图、整页长图一起换，旧的 faq 区块图拿掉。
+- `tools/check/acts/restaurant-warm.mjs` 是新的操作测试；`tools/check/site.mjs` 和 `tools/test_template_upgrades.py` 里写死旧页面的检查改成新的。
+- 验证：下载包 30 页没有错误和死链接；操作测试在 390、1440px 和库的预览通过；没有脚本、减少动画都查过；390、768px 没有横向溢出；模板升级、收藏状态、全站操作测试通过。没有试：Safari、Firefox、真手机、Elementor 包导入；店名没查商标。
+- 使用者确认后推送到 main。未运行 FTP、deploy.py 或 --mark-uploaded。
+
 ## 2027-01-02 · fine-dining：补齐其余八篇文章
 
 - 原来九张卡片都打开大蒜那一篇，现在各开各的；页面从 9 页变 17 页。大蒜那篇的日期从 2027 年 5 月改成 2026 年 12 月 26 日。

@@ -922,18 +922,16 @@
   }
  },
  "restaurant-warm": {
-  "v": "094f5b3b",
+  "v": "467cf73d",
   "h": 5200,
   "sec": {
-   "footer": 516,
+   "footer": 436,
    "price": 1000,
-   "faq": 1000,
    "contact": 1000
   },
   "pg": {
-   "price": "pricing",
-   "faq": "faq",
-   "contact": "contact"
+   "price": "menu",
+   "contact": "book"
   }
  },
  "retro-diner": {

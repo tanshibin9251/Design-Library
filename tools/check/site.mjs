@@ -63,7 +63,7 @@ if(part==='make'){
  await click('[data-unit="w:%"]');await sl(200);ok('宽度换百分比',/%$/.test(await fr(`getComputedStyle(d.documentElement).getPropertyValue('--w').trim()`)));await click('[data-unit="w:px"]');
  await set('[data-t=surface]','#112233');await sl(150);ok('字看不清楚会提醒',await t.ev(`document.querySelector('#warn').classList.contains('bad')`));await set('[data-t=surface]','#fff8ec');ok('提醒会消失',!(await t.ev(`document.querySelector('#warn').classList.contains('bad')`)));
  await set('[data-pt]',await t.ev(`document.querySelector('[data-pt]').options[2].value`),'change');await sl(400);ok('换页动画有套上',(await fr(`d.getElementById('ptcss').textContent.length`))>50);
- await click('[data-page=contact]');await sl(900);ok('换页',await fr(`d.querySelector('main.on').dataset.page`)==='contact'&&/\/contact$/.test(await t.ev('location.hash')));
+ await click('[data-page=visit]');await sl(900);ok('换页',await fr(`d.querySelector('main.on').dataset.page`)==='visit'&&/\/visit$/.test(await t.ev('location.hash')));
  for(const d of['tablet','mobile','desktop']){await click(`[data-dev=${d}]`);await sl(200);const w=await fr(`w.innerWidth`);ok('预览宽度 '+d+' '+w,w===({tablet:820,mobile:390,desktop:1440})[d])}
  ok('页面列表',await count('.plist [data-page]')>5);await click('[data-tab=out]');
  await t.ev(`navigator.clipboard.writeText=x=>(window.__c=x,Promise.resolve())`);

@@ -104,11 +104,9 @@ class TemplateUpgrades(unittest.TestCase):
         self.assertIn('demo',{p['slug'] for p in x['pagelist']})
         self.assertEqual(1,len([p for p in x['pagelist'] if p['label']=='Features']))
         x=dlib.load_template('restaurant-warm')
-        self.assertNotIn('var t=8,n=[]',x['pages']['home'])
-        self.assertNotIn('RM 579',x['pages']['checkout'])
-        self.assertNotIn('Card number',x['pages']['checkout'])
-        self.assertNotIn('Wash cold',x['pages']['product'])
-        for i in range(19): self.assertIn(f'data-kk-add="{i}"',x['pages']['shop'])
+        cuttings={'sock','words','wok','off-day','toast','cham','walk','chairs'}   # 2027-01-02 重做成万福茶室：没有外带和结账，每张剪报要有自己的一页
+        self.assertEqual(cuttings,set(re.findall(r'<a class="bh-clip"[^>]*href="\{\{p:([\w-]+)',x['pages']['notes'])))
+        self.assertLessEqual(cuttings,set(x['pages']))
         self.assertNotIn('Card number',''.join(x['pages'].values()))
 
 if __name__=='__main__':unittest.main()

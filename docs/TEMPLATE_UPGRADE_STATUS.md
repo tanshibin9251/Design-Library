@@ -35,7 +35,7 @@
 | Bold Studio<br>`bold-studio` | 24 | 2 个外链来源 | 共用导航 / 页脚 / 演示基础 |
 | Calm Spa<br>`calm-spa` | 25 | 2 个外链来源 | 共用导航 / 页脚 / 演示基础 |
 | Magazine Classic<br>`magazine-classic` | 25 | 2 个外链来源 | 共用导航 / 页脚 / 演示基础 |
-| Restaurant Warm<br>`restaurant-warm` | 25 | 2 个外链来源 | 米饭组合基础费、选菜/数量/购物车/结账、菜品文案 |
+| Ban Hock 万福茶室<br>`restaurant-warm` | 15 | 本地照片，见 `images.json` | 2027-01-02 整套重做：咖啡点选与单子、剪报分类、订位、今天营业时间 |
 | Construction Pro<br>`construction-pro` | 21 | 2 个外链来源 | 手机首屏/进度表裁切 |
 | Fitness Energy<br>`fitness-energy` | 24 | 1 个外链来源 | 共用导航 / 页脚 / 演示基础 |
 | Nexus AI<br>`neon-nexus` | 22 | 保留原插画 / 排版 | 共用导航 / 页脚 / 演示基础 |
